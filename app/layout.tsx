@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PasswordGate } from "./components/PasswordGate";
 import "./globals.css";
+import "./matches-custom.css";
 
 export const metadata: Metadata = {
   title: "Maç Tahminleri",
