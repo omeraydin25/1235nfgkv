@@ -1,0 +1,24 @@
+/* Sade Türkçe maç tahmin ekranı */
+.gate-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 0%,#183c31 0,#0b1512 48%,#080d0b 100%);color:#f4f7f5;font-family:Arial,sans-serif}
+.gate-card{width:min(100%,410px);padding:34px;border:1px solid #315648;border-radius:18px;background:#101e19;box-shadow:0 24px 80px #0008}
+.gate-mark{font-size:34px}.gate-eyebrow,.matches-kicker{font-size:11px;letter-spacing:.18em;color:#79d5a5;font-weight:700}
+.gate-card h1{font-size:34px;margin:8px 0}.gate-copy{color:#a9bdb3;margin:0 0 26px}.gate-label{display:block;font-size:13px;margin-bottom:8px;color:#c7d6ce}
+.gate-card input{width:100%;padding:14px;border:1px solid #426253;border-radius:9px;background:#09130f;color:white;outline:none}
+.gate-card input:focus{border-color:#79d5a5}.gate-card button{width:100%;margin-top:16px;padding:14px;border:0;border-radius:9px;background:#79d5a5;color:#092017;font-weight:800;cursor:pointer}
+.gate-error{color:#ff9c9c;font-size:13px}.gate-foot{font-size:11px;color:#789084;text-align:center;margin:18px 0 0}
+.matches-page{min-height:100vh;max-width:1080px;margin:auto;padding:38px 20px 70px;color:#edf5f0;font-family:Arial,sans-serif}
+.matches-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;padding-bottom:25px;border-bottom:1px solid #294238}
+.matches-heading h1{font-size:42px;margin:8px 0}.matches-subtitle{margin:0;color:#9eb3a8}.matches-count{padding:8px 12px;border:1px solid #365647;border-radius:99px;color:#9edbb9;font-size:13px;white-space:nowrap}
+.match-day{margin-top:30px}.match-day h2{font-size:18px;text-transform:capitalize;color:#9edbb9;margin:0 0 12px}
+.match-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.match-card{background:#12221b;border:1px solid #294238;border-radius:13px;padding:17px;min-width:0}
+.match-meta{display:flex;justify-content:space-between;gap:10px;color:#91a99c;font-size:11px}.match-meta time{color:#d8e8de}
+.match-teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:20px 0}
+.match-team{display:flex;align-items:center;gap:9px;min-width:0}.match-team img{object-fit:contain;flex:none}.match-team strong{font-size:14px;overflow-wrap:anywhere}.match-team.away{justify-content:flex-end;text-align:right}
+.match-vs{font-size:10px;color:#799487;font-weight:800}.probability-title{font-size:11px;color:#91a99c;margin-bottom:10px}
+.probabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.probability{background:#0b1712;border:1px solid #223a2e;border-radius:8px;padding:9px;min-width:0}
+.probability span{display:block;font-size:10px;color:#91a99c;min-height:25px}.probability strong{font-size:17px}.probability.is-top{border-color:#79d5a5}.probability.is-top strong{color:#8ee0b1}
+.probability-track{height:4px;background:#253a30;border-radius:4px;margin-top:8px;overflow:hidden}.probability-track i{display:block;height:100%;background:#79d5a5;border-radius:4px}
+.match-pick{font-size:12px;color:#9eb3a8;margin:13px 0 0}.match-pick strong{color:#e9f6ed}.matches-note{font-size:11px;color:#82988c;margin-top:30px;text-align:center}
+.empty-matches{padding:35px;background:#12221b;border-radius:12px;color:#a9bdb3;margin-top:24px}
+@media(max-width:700px){.matches-page{padding:26px 14px 50px}.matches-heading h1{font-size:34px}.match-list{grid-template-columns:1fr}.match-card{padding:15px}}
