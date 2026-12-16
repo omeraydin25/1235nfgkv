@@ -184,10 +184,12 @@ async function refreshLiveSnapshot() {
     throw new Error("Live refresh requires an existing api-football snapshot; run full mode first.");
   }
 
-  const today = formatDate(startedAt);
-  const tomorrow = formatDate(addUtcDays(startedAt, 1));
-  const todayResult = await fetchAllPages("/fixtures", { date: today, timezone: "UTC" });
-  const tomorrowResult = await fetchAllPages("/fixtures", { date: tomorrow, timezone: "UTC" });
+  const upcomingDates = Array.from({ length: 8 }, (_, index) => formatDate(addUtcDays(startedAt, index)));
+  const datedResults = [];
+  for (const date of upcomingDates) {
+    const result = await fetchAllPages("/fixtures", { date, timezone: "UTC" });
+    datedResults.push(...result.data);
+  }
   const warnings = [];
   let liveFixtures = [];
   try {
@@ -202,7 +204,7 @@ async function refreshLiveSnapshot() {
     const isToday = fixture.startTime?.slice(0, 10) === today;
     if (!isToday && !fixture.status?.isLive) fixtureById.set(portalFixtureKey(fixture), fixture);
   }
-  for (const fixture of [...todayResult.data, ...tomorrowResult.data, ...liveFixtures]) {
+  for (const fixture of [...datedResults, ...liveFixtures]) {
     if (!providerFixtureAllowed(fixture)) continue;
     const normalized = normalizeFixture(fixture);
     fixtureById.set(portalFixtureKey(normalized), normalized);
