@@ -2,7 +2,7 @@
 
 import { FormEvent, ReactNode, useEffect, useState } from "react";
 
-const PASSWORD_HASH = "9b46b1d956fc016bada7eeeb0b665ff5c31537144e68b85fc12996b0df8339eb";
+const PASSWORD_HASH = "cb953327ce3405043454375da223a444db9ff9160416aeb29fb0a41f96b2e887";
 const ACCESS_KEY = "mac-tahmin-giris";
 
 export function PasswordGate({ children }: { children: ReactNode }) {
