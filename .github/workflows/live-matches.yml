@@ -1,0 +1,36 @@
+name: Refresh live football scores
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-football-feed
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh live scores and fixtures
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          API_FOOTBALL_REFRESH_MODE: live
+        run: node scripts/fetch-api-football.mjs
+      - name: Build compact today/tomorrow feed
+        run: node scripts/build-match-feed.mjs
+      - name: Commit updated match feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/match-feed.json
+          git diff --cached --quiet || git commit -m "data: refresh live football scores"
+          git push
