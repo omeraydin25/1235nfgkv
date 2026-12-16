@@ -1,98 +1,98 @@
-import { upcomingFixtures } from "@/lib/fixtures";
-import { matchProb } from "@/lib/model";
+"use client";
 
-const LEAGUE_NAMES: Record<string, string> = {
-  "premier-league": "İngiltere Premier Lig",
-  "la-liga": "İspanya La Liga",
-  "serie-a": "İtalya Serie A",
-  bundesliga: "Almanya Bundesliga",
-  "ligue-1": "Fransa Ligue 1",
+import { useCallback, useEffect, useMemo, useState } from "react";
+
+type Fixture = {
+  id: string; date: string; league: string; status: string; statusName: string;
+  live: boolean; finished: boolean; minute: number | null;
+  home: { name: string; logo: string | null }; away: { name: string; logo: string | null };
+  score: { home: number | null; away: number | null };
+  halfTime: { home: number | null; away: number | null };
+  probabilities: { home: number; draw: number; away: number; xgHome: number; xgAway: number } | null;
+  events: { minute: number | null; type: string | null; player: string | null; team: string }[];
 };
+type Feed = { updatedAt: string; provider: string; dates: { today: string; tomorrow: string }; fixtures: Fixture[] };
 
-const dateFormat = new Intl.DateTimeFormat("tr-TR", {
-  weekday: "long", day: "numeric", month: "long",
-  timeZone: "Europe/Istanbul",
-});
-const timeFormat = new Intl.DateTimeFormat("tr-TR", {
-  hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul",
-});
-
-function percent(value: number) {
-  return (value * 100).toFixed(1).replace(".", ",") + "%";
+const leagueNames: Record<string,string> = {
+  "Premier League":"İngiltere Premier Lig", "La Liga":"İspanya La Liga",
+  "Serie A":"İtalya Serie A", "Bundesliga":"Almanya Bundesliga", "Ligue 1":"Fransa Ligue 1",
+};
+const dateLabel = (date: string) => new Intl.DateTimeFormat("tr-TR", { weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Istanbul" }).format(new Date(date));
+const timeLabel = (date: string) => new Intl.DateTimeFormat("tr-TR", { hour:"2-digit", minute:"2-digit", timeZone:"Europe/Istanbul" }).format(new Date(date));
+const pct = (n: number) => (n*100).toFixed(1).replace(".",",")+"%";
+const poisson = (k:number, l:number) => { let p=Math.exp(-l); for(let i=1;i<=k;i++) p*=l/i; return p; };
+function halfPrediction(f: Fixture, half: "first"|"second") {
+  if (!f.probabilities) return null;
+  const ratio = half === "first" ? 0.44 : 0.56;
+  const lh = Math.max(.08, f.probabilities.xgHome*ratio), la = Math.max(.08, f.probabilities.xgAway*ratio);
+  let h=0,d=0,a=0;
+  for(let x=0;x<=6;x++) for(let y=0;y<=6;y++) {
+    const p=poisson(x,lh)*poisson(y,la);
+    if(x>y)h+=p; else if(x===y)d+=p; else a+=p;
+  }
+  const sum=h+d+a;
+  return [h/sum,d/sum,a/sum];
+}
+function ResultBars({ values, home, away }: { values:number[]; home:string; away:string }) {
+  return <div className="live-probs">{[[home,values[0]],[ "Beraberlik",values[1] ],[away,values[2]]].map(([label,value]) => <div className="live-prob" key={String(label)}><span>{label}</span><b>{pct(Number(value))}</b><i><em style={{width:pct(Number(value))}} /></i></div>)}</div>;
 }
 
 export default function Home() {
-  const matches = upcomingFixtures(60);
-  const grouped = new Map<string, typeof matches>();
-  for (const match of matches) {
-    const key = match.date.slice(0, 10);
-    grouped.set(key, [...(grouped.get(key) ?? []), match]);
-  }
+  const [feed,setFeed]=useState<Feed|null>(null);
+  const [day,setDay]=useState<"today"|"tomorrow">("today");
+  const [query,setQuery]=useState("");
+  const [market,setMarket]=useState<"match"|"first"|"second">("match");
+  const [loading,setLoading]=useState(true);
+  const [error,setError]=useState("");
+  const [lastChecked,setLastChecked]=useState<Date|null>(null);
+  const refresh=useCallback(async()=>{
+    try {
+      const response=await fetch("./data/match-feed.json?t="+Date.now(),{cache:"no-store"});
+      if(!response.ok) throw new Error("Maç verisi şu anda alınamıyor.");
+      const data=await response.json() as Feed;
+      setFeed(data); setError(""); setLastChecked(new Date());
+    } catch(e) { setError(e instanceof Error?e.message:"Veri alınamadı."); }
+    finally { setLoading(false); }
+  },[]);
+  useEffect(()=>{ void refresh(); const timer=window.setInterval(()=>void refresh(),60000); return ()=>window.clearInterval(timer); },[refresh]);
 
-  return (
-    <main className="matches-page">
-      <header className="matches-heading">
-        <div>
-          <p className="matches-kicker">FUTBOL • İSTATİSTİKSEL TAHMİN</p>
-          <h1>Maçlar</h1>
-          <p className="matches-subtitle">Yaklaşan maçlar ve modelin sonuç olasılıkları.</p>
-        </div>
-        <span className="matches-count">{matches.length} maç</span>
-      </header>
+  const matches=useMemo(()=>{
+    if(!feed) return [];
+    const target=feed.dates[day];
+    return feed.fixtures.filter(f=>{
+      const sameDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(f.date))===target;
+      const q=query.trim().toLocaleLowerCase("tr-TR");
+      return sameDay && (!q || [f.home.name,f.away.name,f.league].some(v=>v.toLocaleLowerCase("tr-TR").includes(q)));
+    });
+  },[feed,day,query]);
 
-      {matches.length === 0 ? (
-        <section className="empty-matches">Şu anda listelenecek yaklaşan maç bulunamadı.</section>
-      ) : (
-        <div className="match-days">
-          {[...grouped.entries()].map(([date, dayMatches]) => (
-            <section className="match-day" key={date}>
-              <h2>{dateFormat.format(new Date(date + "T12:00:00Z"))}</h2>
-              <div className="match-list">
-                {dayMatches.map((match) => {
-                  const p = matchProb(match.home.elo, match.away.elo);
-                  const outcomes = [
-                    { label: match.home.club, value: p.home, key: "home" },
-                    { label: "Beraberlik", value: p.draw, key: "draw" },
-                    { label: match.away.club, value: p.away, key: "away" },
-                  ];
-                  const pick = outcomes.reduce((best, item) => item.value > best.value ? item : best);
-                  return (
-                    <article className="match-card" key={match.id}>
-                      <div className="match-meta">
-                        <span>{LEAGUE_NAMES[match.league.slug] ?? match.league.name}</span>
-                        <time dateTime={match.date}>{timeFormat.format(new Date(match.date))}</time>
-                      </div>
-                      <div className="match-teams">
-                        <div className="match-team">
-                          {match.home.logo && <img src={match.home.logo} alt="" width="34" height="34" />}
-                          <strong>{match.home.club}</strong>
-                        </div>
-                        <span className="match-vs">VS</span>
-                        <div className="match-team away">
-                          {match.away.logo && <img src={match.away.logo} alt="" width="34" height="34" />}
-                          <strong>{match.away.club}</strong>
-                        </div>
-                      </div>
-                      <div className="probability-title">Maç sonucu olasılıkları</div>
-                      <div className="probabilities">
-                        {outcomes.map((item) => (
-                          <div className={`probability ${item.key === pick.key ? "is-top" : ""}`} key={item.key}>
-                            <span>{item.key === "home" ? "Ev sahibi" : item.key === "away" ? "Deplasman" : "Beraberlik"}</span>
-                            <strong>{percent(item.value)}</strong>
-                            <div className="probability-track"><i style={{ width: percent(item.value) }} /></div>
-                          </div>
-                        ))}
-                      </div>
-                      <p className="match-pick">Model tahmini: <strong>{pick.label}</strong> ({percent(pick.value)})</p>
-                    </article>
-                  );
-                })}
-              </div>
-            </section>
-          ))}
-        </div>
-      )}
-      <p className="matches-note">Olasılıklar istatistiksel model tahminidir; kesin sonuç garantisi değildir.</p>
-    </main>
-  );
+  const sourceLabel=feed?.provider==="api-football"?"API-Football canlı veri":"Son kayıtlı veri";
+  const updated=feed?.updatedAt?new Intl.DateTimeFormat("tr-TR",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"short",timeZone:"Europe/Istanbul"}).format(new Date(feed.updatedAt)):"—";
+
+  return <main className="pro-page">
+    <header className="pro-top"><div><div className="pro-brand"><span>⚽</span> MAÇ MERKEZİ <small>LIVE • ANALİZ</small></div><h1>Futbol maçları</h1><p>Gerçek fikstür, skor ve istatistiksel tahmin merkezi.</p></div><div className="pro-live-status"><i/> {sourceLabel}<small>Veri: {updated}</small></div></header>
+    <section className="pro-toolbar">
+      <div className="pro-tabs"><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın</button></div>
+      <label className="pro-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Takım veya lig ara..."/></label>
+      <button className="pro-refresh" onClick={()=>void refresh()}>↻ Yenile</button>
+    </section>
+    <section className="pro-marketbar"><span>Tahmin türü</span><div><button className={market==="match"?"active":""} onClick={()=>setMarket("match")}>Maç sonucu</button><button className={market==="first"?"active":""} onClick={()=>setMarket("first")}>İlk yarı</button><button className={market==="second"?"active":""} onClick={()=>setMarket("second")}>İkinci yarı</button></div></section>
+    <div className="pro-feed-meta"><span>{matches.length} maç bulundu</span><span>Son kontrol: {lastChecked?lastChecked.toLocaleTimeString("tr-TR"):"—"} • 60 sn'de kontrol</span></div>
+    {error&&<p className="pro-error">{error}</p>}
+    {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu tarihte listelenecek maç bulunamadı."}</div>:<div className="pro-list">{matches.map(f=>{
+      const half=market==="first"?halfPrediction(f,"first"):market==="second"?halfPrediction(f,"second"):null;
+      const values=market==="match"?(f.probabilities?[f.probabilities.home,f.probabilities.draw,f.probabilities.away]:null):half;
+      const isScore=f.score.home!==null&&f.score.away!==null;
+      const isHT=f.halfTime.home!==null&&f.halfTime.away!==null;
+      return <article className="pro-card" key={f.id}>
+        <div className="pro-card-head"><span>{leagueNames[f.league]||f.league}</span><span className={f.live?"live-tag":f.finished?"finished-tag":"time-tag"}>{f.live?"● CANLI":f.finished?"TAMAMLANDI":timeLabel(f.date)} {f.live&&f.minute!==null?f.minute+"’":""}</span></div>
+        <div className="pro-teams"><div className="pro-team">{f.home.logo&&<img src={f.home.logo} alt="" loading="lazy"/>}<b>{f.home.name}</b></div><div className="pro-score"><strong>{isScore?f.score.home+" - "+f.score.away:"VS"}</strong>{isHT&&<small>İY {f.halfTime.home} - {f.halfTime.away}</small>}</div><div className="pro-team away">{f.away.logo&&<img src={f.away.logo} alt="" loading="lazy"/>}<b>{f.away.name}</b></div></div>
+        <div className="pro-status">{f.statusName}{f.live?" • Anlık skor kaynağı":f.finished?" • Gerçekleşen sonuç":""}</div>
+        <div className="pro-pred-head"><b>{market==="match"?"Maç sonucu tahmini":market==="first"?"İlk yarı tahmini":"İkinci yarı tahmini"}</b>{!values&&<span>Model verisi yok</span>}</div>
+        {values&&<ResultBars values={values} home={f.home.name} away={f.away.name}/>}
+        {f.events.length>0&&<div className="pro-events">{f.events.map((e,i)=><span key={i}>{e.minute??"—"}’ {e.team}: {e.type||"Olay"} {e.player||""}</span>)}</div>}
+      </article>;
+    })}</div>}
+    <footer className="pro-footer">Skorlar veri sağlayıcısından alınır. İlk yarı ve ikinci yarı yüzdeleri model hesaplamasıdır; kesin sonuç değildir. Otomatik veri güncellemesi yaklaşık 30 dakikada bir yapılır.</footer>
+  </main>;
 }
