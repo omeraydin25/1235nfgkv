@@ -40,7 +40,7 @@ function ResultBars({ values, home, away }: { values:number[]; home:string; away
 
 export default function Home() {
   const [feed,setFeed]=useState<Feed|null>(null);
-  const [day,setDay]=useState<"today"|"tomorrow"|"next"|"upcoming">("today");
+  const [day,setDay]=useState<"today"|"tomorrow"|"next"|"upcoming">("upcoming");
   const [query,setQuery]=useState("");
   const [market,setMarket]=useState<"match"|"first"|"second">("match");
   const [loading,setLoading]=useState(true);
