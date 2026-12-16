@@ -102,7 +102,7 @@ if(!sorted.length){
     old.updatedAt=new Date().toISOString();
     old.dates={today,tomorrow,through};
     old.sourceErrors=errors;
-    writeFileSync(OUTPUT,JSON.stringify(old,null,2)+"\\n");
+    writeFileSync(OUTPUT,JSON.stringify(old,null,2)+"\n");
     console.warn("ESPN returned no fixtures; keeping the last known-good matches and refreshing the date labels.");
     process.exit(0);
   }
