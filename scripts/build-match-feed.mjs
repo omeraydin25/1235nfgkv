@@ -3,15 +3,26 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 const TZ = "Europe/Istanbul";
 const OUTPUT = "public/data/match-feed.json";
 const LEAGUES = [
-  ["eng.1", "İngiltere Premier Lig"], ["esp.1", "İspanya La Liga"],
-  ["ita.1", "İtalya Serie A"], ["ger.1", "Almanya Bundesliga"],
-  ["fra.1", "Fransa Ligue 1"], ["tur.1", "Türkiye Süper Lig"],
+  ["tur.1", "Türkiye Süper Lig"], ["tur.2", "Türkiye 1. Lig"],
+  ["eng.1", "İngiltere Premier Lig"], ["eng.2", "İngiltere Championship"],
+  ["esp.1", "İspanya La Liga"], ["esp.2", "İspanya Segunda División"],
+  ["ger.1", "Almanya Bundesliga"], ["ger.2", "Almanya 2. Bundesliga"],
+  ["ita.1", "İtalya Serie A"], ["ita.2", "İtalya Serie B"],
+  ["fra.1", "Fransa Ligue 1"], ["fra.2", "Fransa Ligue 2"],
+  ["ned.1", "Hollanda Eredivisie"], ["por.1", "Portekiz Primeira Liga"],
+  ["bel.1", "Belçika Pro League"], ["sco.1", "İskoçya Premiership"],
+  ["usa.1", "ABD MLS"], ["mex.1", "Meksika Liga MX"],
+  ["bra.1", "Brezilya Serie A"], ["arg.1", "Arjantin Primera División"],
+  ["aus.1", "Avustralya A-League"], ["jpn.1", "Japonya J1 League"],
+  ["kor.1", "Güney Kore K League 1"], ["saudi.1", "Suudi Arabistan Pro League"],
   ["uefa.champions", "UEFA Şampiyonlar Ligi"], ["uefa.europa", "UEFA Avrupa Ligi"],
+  ["uefa.europa.conf", "UEFA Konferans Ligi"],
+  ["conmebol.libertadores", "Copa Libertadores"],
+  ["conmebol.sudamericana", "Copa Sudamericana"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const today = dateKey(new Date());
 const endDate = new Date(Date.now()+7*86400000);
-const through = dateKey(endDate);
 const compact = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("en").replace(/[^a-z0-9]/g,"");
 const read = (p,f) => {try{return JSON.parse(readFileSync(p,"utf8"))}catch{return f}};
 const roster = read("data/leagues-2026.json",{});
@@ -38,9 +49,9 @@ function probabilities(home,away,ratio=1){
   const total=h+d+a;
   return {home:h/total,draw:d/total,away:a/total,xgHome:lh,xgAway:la};
 }
-async function fetchLeague(slug,label,day){
+async function fetchLeague(slug,label,startDay,endDay){
   const url=new URL(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard`);
-  url.searchParams.set("dates",day.replaceAll("-",""));
+  url.searchParams.set("dates",startDay.replaceAll("-","")+"-"+endDay.replaceAll("-",""));
   url.searchParams.set("limit","100");
   const response=await fetch(url,{headers:{"user-agent":"Mozilla/5.0 NEXCODE-MatchCenter/1.0"},signal:AbortSignal.timeout(20000)});
   if(!response.ok) throw new Error(`${slug} ${day}: HTTP ${response.status} ${ (await response.text()).slice(0,160) }`);
@@ -75,12 +86,9 @@ async function fetchLeague(slug,label,day){
     };
   }).filter(Boolean);
 }
-const days=Array.from({length:8},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
-const results=[];
-for(const [slug,label] of LEAGUES){
-  const daily=await Promise.allSettled(days.map(day=>fetchLeague(slug,label,day)));
-  results.push(...daily);
-}
+const days=Array.from({length:31},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+const through=days[days.length-1];
+const results=await Promise.allSettled(LEAGUES.map(([slug,label])=>fetchLeague(slug,label,days[0],through)));
 const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
 const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
 const unique=new Map();
@@ -100,4 +108,4 @@ writeFileSync(OUTPUT,JSON.stringify({
   dates:{today,tomorrow:dateKey(new Date(Date.now()+86400000)),through},
   fixtures:sorted,sourceErrors:errors,
 },null,2)+"\n");
-console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions. Source errors: ${errors.length}.`);
+console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 31 days. Source errors: ${errors.length}.`);
