@@ -1,72 +1,98 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const TZ = "Europe/Istanbul";
-const portalPath = "data/portal.json";
-const teamsPath = "data/leagues-2026.json";
-const outputPath = "public/data/match-feed.json";
-const dateKey = (value) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(value));
-const safeRead = (path, fallback) => { try { return JSON.parse(readFileSync(path, "utf8")); } catch { return fallback; } };
-const portal = safeRead(portalPath, { fixtures: [], updatedAt: null });
-const rosters = safeRead(teamsPath, {});
-const eloByTeamId = new Map(Object.values(rosters).flat().filter(t => Number.isFinite(t.apiId) && Number.isFinite(t.elo)).map(t => [Number(t.apiId), t.elo]));
-
-function poisson(k, lambda) {
-  let p = Math.exp(-lambda);
-  for (let i = 1; i <= k; i++) p *= lambda / i;
-  return p;
+const OUTPUT = "public/data/match-feed.json";
+const LEAGUES = [
+  ["eng.1", "İngiltere Premier Lig"], ["esp.1", "İspanya La Liga"],
+  ["ita.1", "İtalya Serie A"], ["ger.1", "Almanya Bundesliga"],
+  ["fra.1", "Fransa Ligue 1"], ["uefa.champions", "UEFA Şampiyonlar Ligi"],
+  ["uefa.europa", "UEFA Avrupa Ligi"],
+];
+const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
+const today = dateKey(new Date());
+const endDate = new Date(Date.now()+7*86400000);
+const through = dateKey(endDate);
+const compact = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("en").replace(/[^a-z0-9]/g,"");
+const read = (p,f) => {try{return JSON.parse(readFileSync(p,"utf8"))}catch{return f}};
+const roster = read("data/leagues-2026.json",{});
+const elo = new Map();
+for (const team of Object.values(roster).flat()) {
+  if (team?.club && Number.isFinite(team.elo)) elo.set(compact(team.club),team.elo);
 }
-function dcTau(h, a, lambda, mu) {
-  if (h === 0 && a === 0) return 1 - lambda * mu * -0.13;
-  if (h === 0 && a === 1) return 1 + lambda * -0.13;
-  if (h === 1 && a === 0) return 1 + mu * -0.13;
-  if (h === 1 && a === 1) return 1 - -0.13;
-  return 1;
+function teamElo(name) {
+  const key=compact(name);
+  if(elo.has(key)) return elo.get(key);
+  for(const [n,v] of elo) if(n.includes(key)||key.includes(n)) return v;
+  return 1600;
 }
-function predict(homeId, awayId) {
-  const homeElo = eloByTeamId.get(Number(homeId));
-  const awayElo = eloByTeamId.get(Number(awayId));
-  if (!Number.isFinite(homeElo) || !Number.isFinite(awayElo)) return null;
-  const lambda = Math.max(.3, Math.min(3.5, 1.35 + (homeElo + 65 - awayElo) / 400));
-  const mu = Math.max(.3, Math.min(3.5, 1.35 + (awayElo - 32.5 - homeElo) / 400));
-  let home = 0, draw = 0, away = 0;
-  for (let h = 0; h <= 8; h++) for (let a = 0; a <= 8; a++) {
-    const p = poisson(h, lambda) * poisson(a, mu) * dcTau(h, a, lambda, mu);
-    if (h > a) home += p; else if (h === a) draw += p; else away += p;
+function poisson(k,l){let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p;}
+function probabilities(home,away,ratio=1){
+  const diff=(teamElo(home)-teamElo(away))/400;
+  const lh=Math.max(.25,Math.min(3.5,(1.42+diff*1.15)*ratio));
+  const la=Math.max(.25,Math.min(3.5,(1.18-diff*1.15)*ratio));
+  let h=0,d=0,a=0;
+  for(let x=0;x<=8;x++)for(let y=0;y<=8;y++){
+    const p=poisson(x,lh)*poisson(y,la);
+    if(x>y)h+=p;else if(x===y)d+=p;else a+=p;
   }
-  const total = home + draw + away;
-  return { home: home / total, draw: draw / total, away: away / total, xgHome: lambda, xgAway: mu, model: "ClubElo + Dixon-Coles" };
+  const total=h+d+a;
+  return {home:h/total,draw:d/total,away:a/total,xgHome:lh,xgAway:la};
 }
-
-const now = Date.now();
-const today = dateKey(now);
-const tomorrow = dateKey(now + 86400000);
-const through = dateKey(now + 7 * 86400000);
-const fixtures = (Array.isArray(portal.fixtures) ? portal.fixtures : [])
-  .filter(f => {
-    const kickoff = new Date(f.startTime).getTime();
-    return Number.isFinite(kickoff) && kickoff > now && kickoff <= now + 7 * 86400000
-      && !f.status?.isFinished && !f.status?.isLive;
-  })
-  .map(f => {
-    const home = f.participants?.find(p => p.role === "home") || f.participants?.[0] || {};
-    const away = f.participants?.find(p => p.role === "away") || f.participants?.[1] || {};
+async function fetchLeague(slug,label){
+  const url=new URL(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard`);
+  url.searchParams.set("dates",today.replaceAll("-","")+"-"+through.replaceAll("-",""));
+  url.searchParams.set("limit","500");
+  const response=await fetch(url,{headers:{"user-agent":"Mozilla/5.0 NEXCODE-MatchCenter/1.0"},signal:AbortSignal.timeout(20000)});
+  if(!response.ok) throw new Error(`${slug}: HTTP ${response.status}`);
+  const data=await response.json();
+  return (data.events||[]).map(event=>{
+    const comp=event.competitions?.[0];
+    const home=comp?.competitors?.find(c=>c.homeAway==="home");
+    const away=comp?.competitors?.find(c=>c.homeAway==="away");
+    if(!home||!away||!event.date) return null;
+    const status=event.status||comp.status||{};
+    const type=status.type||{};
+    const state=type.state||"pre";
+    const date=new Date(event.date);
+    const hs=home.score==null?null:Number(home.score), as=away.score==null?null:Number(away.score);
+    const isLive=state==="in", finished=state==="post"||type.completed===true;
+    const lines=home.linescores||[];
+    const halfTimeHome=lines.length?Number(lines[0].value??lines[0].displayValue):null;
+    const awayLines=away.linescores||[];
+    const halfTimeAway=awayLines.length?Number(awayLines[0].value??awayLines[0].displayValue):null;
+    const homeName=home.team?.displayName||home.team?.name||"Ev sahibi";
+    const awayName=away.team?.displayName||away.team?.name||"Deplasman";
+    const model=probabilities(homeName,awayName);
     return {
-      id: f.id, date: f.startTime, day: dateKey(f.startTime), league: f.league?.name || "Futbol",
-      status: f.status?.shortName || "NS", statusName: f.status?.name || "Başlamadı",
-      live: false, finished: false,
-      home: { id: home.id ?? null, name: home.name || "Ev sahibi", logo: home.imageUrl || null },
-      away: { id: away.id ?? null, name: away.name || "Deplasman", logo: away.imageUrl || null },
-      score: { home: null, away: null }, halfTime: { home: null, away: null }, minute: null,
-      probabilities: predict(home.id, away.id), events: [],
+      id:`espn:${event.id}`,date:date.toISOString(),day:dateKey(date),
+      league:label,status:type.name||"Scheduled",statusName:type.shortDetail||type.detail||"Başlamadı",
+      live:isLive,finished,minute:isLive&&Number.isFinite(Number(status.displayClock?.split(":")[0]))?Number(status.displayClock.split(":")[0]):null,
+      home:{name:homeName,logo:home.team?.logo||home.team?.logos?.[0]?.href||null},
+      away:{name:awayName,logo:away.team?.logo||away.team?.logos?.[0]?.href||null},
+      score:{home:hs,away:as},
+      halfTime:{home:Number.isFinite(halfTimeHome)?halfTimeHome:null,away:Number.isFinite(halfTimeAway)?halfTimeAway:null},
+      probabilities:model,events:(comp.details||[]).map(e=>({minute:e.clock?.displayValue?Number.parseInt(e.clock.displayValue,10):null,type:e.type?.text||e.type?.description||"Olay",player:e.athletesInvolved?.[0]?.displayName||null,team:e.team?.displayName||""})),
     };
-  })
-  .sort((a,b) => a.date.localeCompare(b.date));
-
-writeFileSync(outputPath, JSON.stringify({
-  updatedAt: portal.updatedAt || new Date().toISOString(),
-  provider: portal.provider || "unknown",
-  timezone: TZ,
-  dates: { today, tomorrow, through },
-  fixtures,
-}, null, 2));
-console.log(`Wrote ${fixtures.length} upcoming fixtures for the next 7 days; ${fixtures.filter(f => f.probabilities).length} have model predictions.`);
+  }).filter(Boolean);
+}
+const results=await Promise.allSettled(LEAGUES.map(([slug,label])=>fetchLeague(slug,label)));
+const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
+const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
+const unique=new Map();
+for(const f of fixtures) if(f.day>=today&&f.day<=through) unique.set(f.id,f);
+const sorted=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date));
+if(!sorted.length){
+  const old=read(OUTPUT,null);
+  if(old?.fixtures?.length) {
+    console.error("No new ESPN fixture results; keeping the last known-good feed.");
+    process.exit(errors.length===LEAGUES.length?1:0);
+  }
+  if(errors.length) throw new Error("No fixture feed available: "+errors.join("; "));
+}
+mkdirSync("public/data",{recursive:true});
+writeFileSync(OUTPUT,JSON.stringify({
+  updatedAt:new Date().toISOString(),provider:"ESPN scoreboard",
+  dates:{today,tomorrow:dateKey(new Date(Date.now()+86400000)),through},
+  fixtures:sorted,sourceErrors:errors,
+},null,2)+"\n");
+console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions. Source errors: ${errors.length}.`);
