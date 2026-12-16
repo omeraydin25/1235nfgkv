@@ -11,7 +11,7 @@ type Fixture = {
   probabilities: { home: number; draw: number; away: number; xgHome: number; xgAway: number } | null;
   events: { minute: number | null; type: string | null; player: string | null; team: string }[];
 };
-type Feed = { updatedAt: string; provider: string; dates: { today: string; tomorrow: string }; fixtures: Fixture[] };
+type Feed = { updatedAt: string; provider: string; dates: { today: string; tomorrow: string; through?: string }; fixtures: Fixture[] };
 
 const leagueNames: Record<string,string> = {
   "Premier League":"İngiltere Premier Lig", "La Liga":"İspanya La Liga",
@@ -40,7 +40,7 @@ function ResultBars({ values, home, away }: { values:number[]; home:string; away
 
 export default function Home() {
   const [feed,setFeed]=useState<Feed|null>(null);
-  const [day,setDay]=useState<"today"|"tomorrow">("today");
+  const [day,setDay]=useState<"today"|"tomorrow"|"upcoming">("upcoming");
   const [query,setQuery]=useState("");
   const [market,setMarket]=useState<"match"|"first"|"second">("match");
   const [loading,setLoading]=useState(true);
@@ -60,11 +60,12 @@ export default function Home() {
 
   const matches=useMemo(()=>{
     if(!feed) return [];
-    const target=feed.dates[day];
     return feed.fixtures.filter(f=>{
-      const sameDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(f.date))===target;
+      const fixtureDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(f.date));
+      const isUpcoming=day==="upcoming" && new Date(f.date).getTime()>Date.now();
+      const dateMatches=day==="upcoming"?isUpcoming:fixtureDay===feed.dates[day];
       const q=query.trim().toLocaleLowerCase("tr-TR");
-      return sameDay && (!q || [f.home.name,f.away.name,f.league].some(v=>v.toLocaleLowerCase("tr-TR").includes(q)));
+      return dateMatches && (!q || [f.home.name,f.away.name,f.league].some(v=>v.toLocaleLowerCase("tr-TR").includes(q)));
     });
   },[feed,day,query]);
 
@@ -74,14 +75,14 @@ export default function Home() {
   return <main className="pro-page">
     <header className="pro-top"><div><div className="pro-brand"><span>⚽</span> MAÇ MERKEZİ <small>LIVE • ANALİZ</small></div><h1>Futbol maçları</h1><p>Gerçek fikstür, skor ve istatistiksel tahmin merkezi.</p></div><div className="pro-live-status"><i/> {sourceLabel}<small>Veri: {updated}</small></div></header>
     <section className="pro-toolbar">
-      <div className="pro-tabs"><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın</button></div>
+      <div className="pro-tabs"><button className={day==="upcoming"?"active":""} onClick={()=>setDay("upcoming")}>Gelecek 7 gün</button><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın</button></div>
       <label className="pro-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Takım veya lig ara..."/></label>
       <button className="pro-refresh" onClick={()=>void refresh()}>↻ Yenile</button>
     </section>
     <section className="pro-marketbar"><span>Tahmin türü</span><div><button className={market==="match"?"active":""} onClick={()=>setMarket("match")}>Maç sonucu</button><button className={market==="first"?"active":""} onClick={()=>setMarket("first")}>İlk yarı</button><button className={market==="second"?"active":""} onClick={()=>setMarket("second")}>İkinci yarı</button></div></section>
-    <div className="pro-feed-meta"><span>{matches.length} maç bulundu</span><span>Son kontrol: {lastChecked?lastChecked.toLocaleTimeString("tr-TR"):"—"} • 60 sn'de kontrol</span></div>
+    <div className="pro-feed-meta"><span>{matches.length} maç bulundu</span><span>Son kontrol: {lastChecked?lastChecked.toLocaleTimeString("tr-TR"):"—"} • 30 sn'de kontrol</span></div>
     {error&&<p className="pro-error">{error}</p>}
-    {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu tarihte listelenecek maç bulunamadı."}</div>:<div className="pro-list">{matches.map(f=>{
+    {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu aralıkta gelecek maç bulunamadı. Gerçek fikstür verisi yenilenince maçlar otomatik eklenecek."}</div>:<div className="pro-list">{matches.map(f=>{
       const half=market==="first"?halfPrediction(f,"first"):market==="second"?halfPrediction(f,"second"):null;
       const values=market==="match"?(f.probabilities?[f.probabilities.home,f.probabilities.draw,f.probabilities.away]:null):half;
       const mins=minutesToKickoff(f.date);
@@ -97,6 +98,6 @@ export default function Home() {
         {f.events.length>0&&<div className="pro-events">{f.events.map((e,i)=><span key={i}>{e.minute??"—"}’ {e.team}: {e.type||"Olay"} {e.player||""}</span>)}</div>}
       </article>;
     })}</div>}
-    <footer className="pro-footer">Skorlar veri sağlayıcısından alınır. İlk yarı ve ikinci yarı yüzdeleri model hesaplamasıdır; kesin sonuç değildir. Maç verileri otomatik yenilenir; sayfa canlı veriyi 30 saniyede bir kontrol eder. Başlamasına 60 dakika kalan maçlar ayrıca işaretlenir.</footer>
+    <footer className="pro-footer">Skorlar veri sağlayıcısından alınır. İlk yarı ve ikinci yarı yüzdeleri model hesaplamasıdır; kesin sonuç değildir. Yalnızca henüz başlamamış gerçek fikstürler gösterilir. Tahminler mevcut ClubElo takım puanları ve Dixon-Coles gol modeliyle hesaplanır; kesin sonuç değildir. Tanımlı takım puanı bulunmayan maçlarda tahmin gösterilmez. Sayfa veriyi 30 saniyede bir kontrol eder.</footer>
   </main>;
 }
