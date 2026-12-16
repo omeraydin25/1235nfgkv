@@ -74,7 +74,12 @@ async function fetchLeague(slug,label,day){
     };
   }).filter(Boolean);
 }
-const results=await Promise.allSettled(LEAGUES.map(([slug,label])=>fetchLeague(slug,label)));
+const days=Array.from({length:8},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+const results=[];
+for(const [slug,label] of LEAGUES){
+  const daily=await Promise.allSettled(days.map(day=>fetchLeague(slug,label,day)));
+  results.push(...daily);
+}
 const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
 const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
 const unique=new Map();
