@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T20:49:59.325Z",
+  "updatedAt": "2026-12-16T21:05:48.569Z",
   "provider": "ESPN scoreboard",
   "dates": {
-    "today": "2026-12-16",
-    "tomorrow": "2026-12-17",
-    "through": "2026-12-23"
+    "today": "2026-12-17",
+    "tomorrow": "2026-12-18",
+    "through": "2027-01-16"
   },
   "fixtures": [
     {
@@ -1688,5 +1688,35 @@
       "events": []
     }
   ],
-  "sourceErrors": []
+  "sourceErrors": [
+    "tur.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "tur.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "eng.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "eng.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "esp.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "esp.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ger.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ger.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ita.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ita.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "fra.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "fra.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ned.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "por.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "bel.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "sco.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "usa.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "mex.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "bra.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "arg.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "aus.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "jpn.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "kor.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "uefa.champions: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "uefa.europa: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "uefa.europa.conf: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "conmebol.libertadores: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "conmebol.sudamericana: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  ]
 }
