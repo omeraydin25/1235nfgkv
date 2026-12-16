@@ -5,7 +5,8 @@ const OUTPUT = "public/data/match-feed.json";
 const LEAGUES = [
   ["eng.1", "İngiltere Premier Lig"], ["esp.1", "İspanya La Liga"],
   ["ita.1", "İtalya Serie A"], ["ger.1", "Almanya Bundesliga"],
-  ["fra.1", "Fransa Ligue 1"], ["tur.1", "Türkiye Süper Lig"],\n  ["uefa.champions", "UEFA Şampiyonlar Ligi"], ["uefa.europa", "UEFA Avrupa Ligi"],
+  ["fra.1", "Fransa Ligue 1"], ["tur.1", "Türkiye Süper Lig"],
+  ["uefa.champions", "UEFA Şampiyonlar Ligi"], ["uefa.europa", "UEFA Avrupa Ligi"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const today = dateKey(new Date());
