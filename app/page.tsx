@@ -81,6 +81,7 @@ export default function Home() {
     <div className="pro-feed-meta"><span>{matches.length} maç bulundu</span><span>Son kontrol: {lastChecked?lastChecked.toLocaleTimeString("tr-TR"):"—"} • 30 sn'de kontrol</span></div>
     {error&&<p className="pro-error">{error}</p>}
     {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu aralıkta gelecek maç bulunamadı. Gerçek fikstür verisi yenilenince maçlar otomatik eklenecek."}</div>:<div className="pro-list">{matches.map(f=>{
+      const market=markets[f.id]??"match";
       const half=market==="first"?halfPrediction(f,"first"):market==="second"?halfPrediction(f,"second"):null;
       const values=market==="match"?(f.probabilities?[f.probabilities.home,f.probabilities.draw,f.probabilities.away]:null):half;
       const mins=minutesToKickoff(f.date);
