@@ -5,8 +5,7 @@ const OUTPUT = "public/data/match-feed.json";
 const LEAGUES = [
   ["eng.1", "İngiltere Premier Lig"], ["esp.1", "İspanya La Liga"],
   ["ita.1", "İtalya Serie A"], ["ger.1", "Almanya Bundesliga"],
-  ["fra.1", "Fransa Ligue 1"], ["uefa.champions", "UEFA Şampiyonlar Ligi"],
-  ["uefa.europa", "UEFA Avrupa Ligi"],
+  ["fra.1", "Fransa Ligue 1"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const today = dateKey(new Date());
@@ -38,12 +37,12 @@ function probabilities(home,away,ratio=1){
   const total=h+d+a;
   return {home:h/total,draw:d/total,away:a/total,xgHome:lh,xgAway:la};
 }
-async function fetchLeague(slug,label){
+async function fetchLeague(slug,label,day){
   const url=new URL(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard`);
-  url.searchParams.set("dates",today.replaceAll("-","")+"-"+through.replaceAll("-",""));
-  url.searchParams.set("limit","500");
+  url.searchParams.set("dates",day.replaceAll("-",""));
+  url.searchParams.set("limit","100");
   const response=await fetch(url,{headers:{"user-agent":"Mozilla/5.0 NEXCODE-MatchCenter/1.0"},signal:AbortSignal.timeout(20000)});
-  if(!response.ok) throw new Error(`${slug}: HTTP ${response.status}`);
+  if(!response.ok) throw new Error(`${slug} ${day}: HTTP ${response.status} ${ (await response.text()).slice(0,160) }`);
   const data=await response.json();
   return (data.events||[]).map(event=>{
     const comp=event.competitions?.[0];
