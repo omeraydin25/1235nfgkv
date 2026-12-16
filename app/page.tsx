@@ -47,8 +47,9 @@ export default function Home() {
   const [lastChecked,setLastChecked]=useState<Date|null>(null);
   const refresh=useCallback(async()=>{
     try {
-      const response=await fetch("./data/match-feed.json?t="+Date.now(),{cache:"no-store"});
-      if(!response.ok) throw new Error("Maç verisi şu anda alınamıyor.");
+      let response=await fetch("https://raw.githubusercontent.com/omeraydin25/1235nfgkv/main/public/data/match-feed.json?t="+Date.now(),{cache:"no-store"});
+      if(!response.ok) response=await fetch("./data/match-feed.json?t="+Date.now(),{cache:"no-store"});
+      if(!response.ok) throw new Error("Maç verisi henüz yayınlanmadı. İlk otomatik veri yenilemesi bekleniyor.");
       const data=await response.json() as Feed;
       setFeed(data); setError(""); setLastChecked(new Date());
     } catch(e) { setError(e instanceof Error?e.message:"Veri alınamadı."); }
