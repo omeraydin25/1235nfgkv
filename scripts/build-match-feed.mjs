@@ -54,7 +54,7 @@ async function fetchLeague(slug,label,startDay,endDay){
   url.searchParams.set("dates",startDay.replaceAll("-","")+"-"+endDay.replaceAll("-",""));
   url.searchParams.set("limit","100");
   const response=await fetch(url,{headers:{"user-agent":"Mozilla/5.0 NEXCODE-MatchCenter/1.0"},signal:AbortSignal.timeout(20000)});
-  if(!response.ok) throw new Error(`${slug} ${day}: HTTP ${response.status} ${ (await response.text()).slice(0,160) }`);
+  if(!response.ok) throw new Error(`${slug}: HTTP ${response.status} ${ (await response.text()).slice(0,160) }`);
   const data=await response.json();
   return (data.events||[]).map(event=>{
     const comp=event.competitions?.[0];
