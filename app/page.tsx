@@ -62,7 +62,7 @@ export default function Home() {
     if(!feed) return [];
     return feed.fixtures.filter(f=>{
       const fixtureDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(f.date));
-      const dateMatches=day==="next"?fixtureDay>feed.dates.tomorrow&&fixtureDay<=feed.dates.through:fixtureDay===feed.dates[day];
+      const dateMatches=day==="next"?fixtureDay>(feed.dates.tomorrow??feed.dates.today)&&fixtureDay<=(feed.dates.through??"9999-12-31"):fixtureDay===feed.dates[day];
       const q=query.trim().toLocaleLowerCase("tr-TR");
       return dateMatches && (!q || [f.home.name,f.away.name,f.league].some(v=>v.toLocaleLowerCase("tr-TR").includes(q)));
     });
