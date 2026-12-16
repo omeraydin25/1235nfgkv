@@ -42,7 +42,7 @@ export default function Home() {
   const [feed,setFeed]=useState<Feed|null>(null);
   const [day,setDay]=useState<"today"|"tomorrow"|"next"|"upcoming">("upcoming");
   const [query,setQuery]=useState("");
-  const [market,setMarket]=useState<"match"|"first"|"second">("match");
+  const [markets,setMarkets]=useState<Record<string,"match"|"first"|"second">>({});
   const [loading,setLoading]=useState(true);
   const [error,setError]=useState("");
   const [lastChecked,setLastChecked]=useState<Date|null>(null);
@@ -78,7 +78,6 @@ export default function Home() {
       <label className="pro-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Takım veya lig ara..."/></label>
       <button className="pro-refresh" onClick={()=>void refresh()}>↻ Yenile</button>
     </section>
-    <section className="pro-marketbar"><span>Tahmin türü</span><div><button className={market==="match"?"active":""} onClick={()=>setMarket("match")}>Maç sonucu</button><button className={market==="first"?"active":""} onClick={()=>setMarket("first")}>İlk yarı</button><button className={market==="second"?"active":""} onClick={()=>setMarket("second")}>İkinci yarı</button></div></section>
     <div className="pro-feed-meta"><span>{matches.length} maç bulundu</span><span>Son kontrol: {lastChecked?lastChecked.toLocaleTimeString("tr-TR"):"—"} • 30 sn'de kontrol</span></div>
     {error&&<p className="pro-error">{error}</p>}
     {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu aralıkta gelecek maç bulunamadı. Gerçek fikstür verisi yenilenince maçlar otomatik eklenecek."}</div>:<div className="pro-list">{matches.map(f=>{
@@ -90,6 +89,7 @@ export default function Home() {
       const isHT=f.halfTime.home!==null&&f.halfTime.away!==null;
       return <article className="pro-card" key={f.id}>
         <div className="pro-card-head"><span>{leagueNames[f.league]||f.league}</span><span className={f.live?"live-tag":f.finished?"finished-tag":kickoffSoon?"live-tag":"time-tag"}>{f.live?"● CANLI":f.finished?"TAMAMLANDI":kickoffSoon?`BAŞLAMASINA ${mins} DK`:timeLabel(f.date)} {f.live&&f.minute!==null?f.minute+"’":""}</span></div>
+        <div className="pro-card-market"><span>Tahmin türü</span><div><button className={market==="match"?"active":""} onClick={()=>setMarkets(current=>({...current,[f.id]:"match"}))}>Maç sonucu</button><button className={market==="first"?"active":""} onClick={()=>setMarkets(current=>({...current,[f.id]:"first"}))}>İlk yarı</button><button className={market==="second"?"active":""} onClick={()=>setMarkets(current=>({...current,[f.id]:"second"}))}>İkinci yarı</button></div></div>
         <div className="pro-teams"><div className="pro-team">{f.home.logo&&<img src={f.home.logo} alt="" loading="lazy"/>}<b>{f.home.name}</b></div><div className="pro-score"><strong>{isScore?f.score.home+" - "+f.score.away:"VS"}</strong>{isHT&&<small>İY {f.halfTime.home} - {f.halfTime.away}</small>}</div><div className="pro-team away">{f.away.logo&&<img src={f.away.logo} alt="" loading="lazy"/>}<b>{f.away.name}</b></div></div>
         <div className="pro-status">{f.statusName}{f.live?" • Anlık skor kaynağı":f.finished?" • Gerçekleşen sonuç":""}</div>
         <div className="pro-pred-head"><b>{market==="match"?"Maç sonucu tahmini":market==="first"?"İlk yarı tahmini":"İkinci yarı tahmini"}</b>{!values&&<span>Model verisi yok</span>}</div>
