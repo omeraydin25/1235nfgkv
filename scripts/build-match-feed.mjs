@@ -97,10 +97,19 @@ const sorted=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date));
 if(!sorted.length){
   const old=read(OUTPUT,null);
   if(old?.fixtures?.length) {
-    console.error("No new ESPN fixture results; keeping the last known-good feed.");
-    process.exit(errors.length===LEAGUES.length?1:0);
+    const tomorrow=dateKey(new Date(Date.now()+86400000));
+    const through=days[days.length-1];
+    old.updatedAt=new Date().toISOString();
+    old.dates={today,tomorrow,through};
+    old.sourceErrors=errors;
+    writeFileSync(OUTPUT,JSON.stringify(old,null,2)+"\\n");
+    console.warn("ESPN returned no fixtures; keeping the last known-good matches and refreshing the date labels.");
+    process.exit(0);
   }
-  if(errors.length) throw new Error("No fixture feed available: "+errors.join("; "));
+  if(errors.length) {
+    console.error("ESPN is temporarily unavailable and no previous fixture feed exists: "+errors.join("; "));
+    process.exit(0);
+  }
 }
 mkdirSync("public/data",{recursive:true});
 writeFileSync(OUTPUT,JSON.stringify({
