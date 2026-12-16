@@ -1,6 +1,12 @@
 name: Saatlik gerçek maç verisi
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch-api-football.mjs"
+      - "scripts/build-match-feed.mjs"
+      - ".github/workflows/football-live-refresh.yml"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
