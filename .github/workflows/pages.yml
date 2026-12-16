@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - "public/data/match-feed.json"
   workflow_dispatch:
 
 permissions:
