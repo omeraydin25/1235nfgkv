@@ -20,6 +20,7 @@ const leagueNames: Record<string,string> = {
 const dateLabel = (date: string) => new Intl.DateTimeFormat("tr-TR", { weekday:"long", day:"numeric", month:"long", timeZone:"Europe/Istanbul" }).format(new Date(date));
 const timeLabel = (date: string) => new Intl.DateTimeFormat("tr-TR", { hour:"2-digit", minute:"2-digit", timeZone:"Europe/Istanbul" }).format(new Date(date));
 const pct = (n: number) => (n*100).toFixed(1).replace(".",",")+"%";
+const minutesToKickoff = (date: string) => Math.ceil((new Date(date).getTime()-Date.now())/60000);
 const poisson = (k:number, l:number) => { let p=Math.exp(-l); for(let i=1;i<=k;i++) p*=l/i; return p; };
 function halfPrediction(f: Fixture, half: "first"|"second") {
   if (!f.probabilities) return null;
@@ -55,7 +56,7 @@ export default function Home() {
     } catch(e) { setError(e instanceof Error?e.message:"Veri alınamadı."); }
     finally { setLoading(false); }
   },[]);
-  useEffect(()=>{ void refresh(); const timer=window.setInterval(()=>void refresh(),60000); return ()=>window.clearInterval(timer); },[refresh]);
+  useEffect(()=>{ void refresh(); const timer=window.setInterval(()=>void refresh(),30000); return ()=>window.clearInterval(timer); },[refresh]);
 
   const matches=useMemo(()=>{
     if(!feed) return [];
@@ -83,10 +84,12 @@ export default function Home() {
     {loading?<div className="pro-empty">Gerçek maç verileri yükleniyor…</div>:matches.length===0?<div className="pro-empty">{query?"Aramana uygun maç bulunamadı.":"Bu tarihte listelenecek maç bulunamadı."}</div>:<div className="pro-list">{matches.map(f=>{
       const half=market==="first"?halfPrediction(f,"first"):market==="second"?halfPrediction(f,"second"):null;
       const values=market==="match"?(f.probabilities?[f.probabilities.home,f.probabilities.draw,f.probabilities.away]:null):half;
+      const mins=minutesToKickoff(f.date);
+      const kickoffSoon=!f.live&&!f.finished&&mins>=0&&mins<=60;
       const isScore=f.score.home!==null&&f.score.away!==null;
       const isHT=f.halfTime.home!==null&&f.halfTime.away!==null;
       return <article className="pro-card" key={f.id}>
-        <div className="pro-card-head"><span>{leagueNames[f.league]||f.league}</span><span className={f.live?"live-tag":f.finished?"finished-tag":"time-tag"}>{f.live?"● CANLI":f.finished?"TAMAMLANDI":timeLabel(f.date)} {f.live&&f.minute!==null?f.minute+"’":""}</span></div>
+        <div className="pro-card-head"><span>{leagueNames[f.league]||f.league}</span><span className={f.live?"live-tag":f.finished?"finished-tag":kickoffSoon?"live-tag":"time-tag"}>{f.live?"● CANLI":f.finished?"TAMAMLANDI":kickoffSoon?`BAŞLAMASINA ${mins} DK`:timeLabel(f.date)} {f.live&&f.minute!==null?f.minute+"’":""}</span></div>
         <div className="pro-teams"><div className="pro-team">{f.home.logo&&<img src={f.home.logo} alt="" loading="lazy"/>}<b>{f.home.name}</b></div><div className="pro-score"><strong>{isScore?f.score.home+" - "+f.score.away:"VS"}</strong>{isHT&&<small>İY {f.halfTime.home} - {f.halfTime.away}</small>}</div><div className="pro-team away">{f.away.logo&&<img src={f.away.logo} alt="" loading="lazy"/>}<b>{f.away.name}</b></div></div>
         <div className="pro-status">{f.statusName}{f.live?" • Anlık skor kaynağı":f.finished?" • Gerçekleşen sonuç":""}</div>
         <div className="pro-pred-head"><b>{market==="match"?"Maç sonucu tahmini":market==="first"?"İlk yarı tahmini":"İkinci yarı tahmini"}</b>{!values&&<span>Model verisi yok</span>}</div>
@@ -94,6 +97,6 @@ export default function Home() {
         {f.events.length>0&&<div className="pro-events">{f.events.map((e,i)=><span key={i}>{e.minute??"—"}’ {e.team}: {e.type||"Olay"} {e.player||""}</span>)}</div>}
       </article>;
     })}</div>}
-    <footer className="pro-footer">Skorlar veri sağlayıcısından alınır. İlk yarı ve ikinci yarı yüzdeleri model hesaplamasıdır; kesin sonuç değildir. Otomatik veri güncellemesi yaklaşık 30 dakikada bir yapılır.</footer>
+    <footer className="pro-footer">Skorlar veri sağlayıcısından alınır. İlk yarı ve ikinci yarı yüzdeleri model hesaplamasıdır; kesin sonuç değildir. Maç verileri otomatik yenilenir; sayfa canlı veriyi 30 saniyede bir kontrol eder. Başlamasına 60 dakika kalan maçlar ayrıca işaretlenir.</footer>
   </main>;
 }
