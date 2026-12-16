@@ -1,0 +1,1377 @@
+{
+  "updatedAt": "2026-12-16T20:26:44.195Z",
+  "provider": "ESPN scoreboard",
+  "dates": {
+    "today": "2026-12-16",
+    "tomorrow": "2026-12-17",
+    "through": "2026-12-23"
+  },
+  "fixtures": [
+    {
+      "id": "espn:401875016",
+      "date": "2026-12-18T17:30:00.000Z",
+      "day": "2026-12-18",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Frosinone",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      },
+      "away": {
+        "name": "Lazio",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.24540362850931216,
+        "draw": 0.2519290542274531,
+        "away": 0.5026673172632348,
+        "xgHome": 1.0218125,
+        "xgAway": 1.5781874999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884700",
+      "date": "2026-12-18T19:30:00.000Z",
+      "day": "2026-12-18",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bayern Munich",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+      },
+      "away": {
+        "name": "Werder Bremen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.8710584885523063,
+        "draw": 0.10589445968803739,
+        "away": 0.023047051759656326,
+        "xgHome": 2.5553375000000003,
+        "xgAway": 0.25
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874996",
+      "date": "2026-12-18T19:45:00.000Z",
+      "day": "2026-12-18",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Lecce",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+      },
+      "away": {
+        "name": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.07523281316075259,
+        "draw": 0.17501039561063242,
+        "away": 0.7497567912286149,
+        "xgHome": 0.49827500000000025,
+        "xgAway": 2.1017249999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879203",
+      "date": "2026-12-19T12:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Brentford",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+      },
+      "away": {
+        "name": "Newcastle United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.42400322293822684,
+        "draw": 0.26175558954003425,
+        "away": 0.31424118752173896,
+        "xgHome": 1.4174124999999997,
+        "xgAway": 1.1825875000000001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882758",
+      "date": "2026-12-19T13:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Sevilla",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      },
+      "away": {
+        "name": "Racing Santander",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4870653442420698,
+        "draw": 0.25447348963231625,
+        "away": 0.258461166125614,
+        "xgHome": 1.5465,
+        "xgAway": 1.0534999999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874973",
+      "date": "2026-12-19T14:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Sassuolo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
+      },
+      "away": {
+        "name": "Parma",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.45617212065779283,
+        "draw": 0.25865391258146003,
+        "away": 0.28517396676074713,
+        "xgHome": 1.4835374999999997,
+        "xgAway": 1.1164625000000001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884698",
+      "date": "2026-12-19T14:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bayer Leverkusen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6223984536907861,
+        "draw": 0.22316444752970216,
+        "away": 0.15443709877951167,
+        "xgHome": 1.823075,
+        "xgAway": 0.7769249999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884696",
+      "date": "2026-12-19T14:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "FC Augsburg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
+      },
+      "away": {
+        "name": "SC Paderborn 07",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5817552423366051,
+        "draw": 0.234727210347469,
+        "away": 0.1835175473159259,
+        "xgHome": 1.739125,
+        "xgAway": 0.860875
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884695",
+      "date": "2026-12-19T14:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Mainz",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+      },
+      "away": {
+        "name": "FC Cologne",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5265798180633483,
+        "draw": 0.24747847959034552,
+        "away": 0.2259417023463062,
+        "xgHome": 1.6267125000000002,
+        "xgAway": 0.9732874999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884692",
+      "date": "2026-12-19T14:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "SV Elversberg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
+      },
+      "away": {
+        "name": "Hamburg SV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3192365916770947,
+        "draw": 0.2621460540387419,
+        "away": 0.4186173542841633,
+        "xgHome": 1.1937375000000006,
+        "xgAway": 1.4062624999999993
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878740",
+      "date": "2026-12-19T15:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "AFC Bournemouth",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "away": {
+        "name": "Coventry City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.7162869815488213,
+        "draw": 0.18945047830669934,
+        "away": 0.09426254014447923,
+        "xgHome": 2.0251875,
+        "xgAway": 0.5748125
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879201",
+      "date": "2026-12-19T15:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Leeds United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+      },
+      "away": {
+        "name": "Fulham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.40352210232488445,
+        "draw": 0.26303794235095856,
+        "away": 0.33343995532415693,
+        "xgHome": 1.3748625000000005,
+        "xgAway": 1.2251374999999993
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879199",
+      "date": "2026-12-19T15:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "away": {
+        "name": "Hull City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5197797299978008,
+        "draw": 0.2488112777264617,
+        "away": 0.2314089922757376,
+        "xgHome": 1.6129124999999997,
+        "xgAway": 0.9870875000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882757",
+      "date": "2026-12-19T15:15:00.000Z",
+      "day": "2026-12-19",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Valencia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+      },
+      "away": {
+        "name": "Espanyol",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5209131871175419,
+        "draw": 0.24859281208937145,
+        "away": 0.2304940007930867,
+        "xgHome": 1.6152125000000002,
+        "xgAway": 0.9847874999999997
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401875044",
+      "date": "2026-12-19T17:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "AC Milan",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+      },
+      "away": {
+        "name": "Como",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4113864083439359,
+        "draw": 0.2626107969082188,
+        "away": 0.32600279474784527,
+        "xgHome": 1.3912499999999999,
+        "xgAway": 1.20875
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879200",
+      "date": "2026-12-19T17:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Liverpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "away": {
+        "name": "Tottenham Hotspur",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6131347837054311,
+        "draw": 0.22596049654253242,
+        "away": 0.1609047197520366,
+        "xgHome": 1.8038124999999998,
+        "xgAway": 0.7961875
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882760",
+      "date": "2026-12-19T17:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Osasuna",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "away": {
+        "name": "Villarreal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.28093566105101087,
+        "draw": 0.2580787387918654,
+        "away": 0.4609856001571237,
+        "xgHome": 1.106625,
+        "xgAway": 1.493375
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884699",
+      "date": "2026-12-19T17:30:00.000Z",
+      "day": "2026-12-19",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "RB Leipzig",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+      },
+      "away": {
+        "name": "Borussia Dortmund",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.326754881623687,
+        "draw": 0.2626579488823276,
+        "away": 0.41058716949398544,
+        "xgHome": 1.2104125000000003,
+        "xgAway": 1.3895874999999995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874813",
+      "date": "2026-12-19T19:45:00.000Z",
+      "day": "2026-12-19",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "AS Roma",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+      },
+      "away": {
+        "name": "Juventus",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4549070703979915,
+        "draw": 0.2588003470041255,
+        "away": 0.28629258259788304,
+        "xgHome": 1.48095,
+        "xgAway": 1.1190499999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882762",
+      "date": "2026-12-19T20:00:00.000Z",
+      "day": "2026-12-19",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Barcelona",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      },
+      "away": {
+        "name": "Real Sociedad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.8029221288307967,
+        "draw": 0.1492847522283315,
+        "away": 0.04779311894087181,
+        "xgHome": 2.2310375,
+        "xgAway": 0.3689625000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874836",
+      "date": "2026-12-20T11:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Fiorentina",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
+      "away": {
+        "name": "Bologna",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.38244274687378815,
+        "draw": 0.26377162766458784,
+        "away": 0.35378562546162406,
+        "xgHome": 1.3305875000000003,
+        "xgAway": 1.2694124999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882759",
+      "date": "2026-12-20T13:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Rayo Vallecano",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+      },
+      "away": {
+        "name": "Málaga",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6203281526029428,
+        "draw": 0.22379754139874675,
+        "away": 0.15587430599831045,
+        "xgHome": 1.8187625,
+        "xgAway": 0.7812374999999998
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878739",
+      "date": "2026-12-20T14:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+      },
+      "away": {
+        "name": "Ipswich Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.705325742757634,
+        "draw": 0.19389714363106691,
+        "away": 0.10077711361129901,
+        "xgHome": 2.00075,
+        "xgAway": 0.59925
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879198",
+      "date": "2026-12-20T14:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Nottingham Forest",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+      },
+      "away": {
+        "name": "Everton",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.45153577345993623,
+        "draw": 0.25918093407050913,
+        "away": 0.2892832924695547,
+        "xgHome": 1.4740499999999999,
+        "xgAway": 1.12595
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878738",
+      "date": "2026-12-20T14:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Sunderland",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "away": {
+        "name": "Crystal Palace",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3332805682814381,
+        "draw": 0.2630296958495168,
+        "away": 0.4036897358690452,
+        "xgHome": 1.2247875000000004,
+        "xgAway": 1.3752124999999995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874785",
+      "date": "2026-12-20T14:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Torino",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+      },
+      "away": {
+        "name": "Cagliari",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4670119458840871,
+        "draw": 0.25731866965429134,
+        "away": 0.27566938446162154,
+        "xgHome": 1.5056749999999999,
+        "xgAway": 1.094325
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401875118",
+      "date": "2026-12-20T14:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Venezia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
+      },
+      "away": {
+        "name": "Monza",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5023532407790318,
+        "draw": 0.2519830953585078,
+        "away": 0.24566366386246047,
+        "xgHome": 1.5775499999999998,
+        "xgAway": 1.02245
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884697",
+      "date": "2026-12-20T14:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "SC Freiburg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+      },
+      "away": {
+        "name": "VfB Stuttgart",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.37187008103807734,
+        "draw": 0.263908334761533,
+        "away": 0.3642215842003896,
+        "xgHome": 1.3081625000000003,
+        "xgAway": 1.2918374999999995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882764",
+      "date": "2026-12-20T15:15:00.000Z",
+      "day": "2026-12-20",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Celta Vigo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+      },
+      "away": {
+        "name": "Atlético Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.25915358359134577,
+        "draw": 0.25459894021791396,
+        "away": 0.48624747619074027,
+        "xgHome": 1.0551624999999998,
+        "xgAway": 1.5448375000000003
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879204",
+      "date": "2026-12-20T16:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Arsenal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+      },
+      "away": {
+        "name": "Manchester United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.8903497826449517,
+        "draw": 0.09031462599575232,
+        "away": 0.019335591359296023,
+        "xgHome": 2.753425,
+        "xgAway": 0.25
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884694",
+      "date": "2026-12-20T16:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "1. FC Union Berlin",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
+      },
+      "away": {
+        "name": "TSG Hoffenheim",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.31627094303111325,
+        "draw": 0.26191913929345767,
+        "away": 0.4218099176754291,
+        "xgHome": 1.187125,
+        "xgAway": 1.4128749999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401875045",
+      "date": "2026-12-20T17:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Genoa",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+      },
+      "away": {
+        "name": "Udinese",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.38707409879489474,
+        "draw": 0.2636625539747035,
+        "away": 0.3492633472304017,
+        "xgHome": 1.3403625,
+        "xgAway": 1.2596375
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882766",
+      "date": "2026-12-20T17:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Alavés",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+      },
+      "away": {
+        "name": "Elche",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4414423420521963,
+        "draw": 0.2602358831458666,
+        "away": 0.29832177480193706,
+        "xgHome": 1.4533499999999997,
+        "xgAway": 1.1466500000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882761",
+      "date": "2026-12-20T17:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Getafe",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      },
+      "away": {
+        "name": "Levante",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4608142446031005,
+        "draw": 0.25809970243150493,
+        "away": 0.2810860529653946,
+        "xgHome": 1.4930249999999996,
+        "xgAway": 1.1069750000000003
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401884693",
+      "date": "2026-12-20T18:30:00.000Z",
+      "day": "2026-12-20",
+      "league": "Almanya Bundesliga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Schalke 04",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+      },
+      "away": {
+        "name": "Borussia Mönchengladbach",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.26613819859494864,
+        "draw": 0.25581238691679603,
+        "away": 0.47804941448825544,
+        "xgHome": 1.0718375000000002,
+        "xgAway": 1.5281624999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874777",
+      "date": "2026-12-20T19:45:00.000Z",
+      "day": "2026-12-20",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Atalanta",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+      },
+      "away": {
+        "name": "Napoli",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.40200808541905086,
+        "draw": 0.263110718940354,
+        "away": 0.3348811956405952,
+        "xgHome": 1.3717000000000001,
+        "xgAway": 1.2282999999999997
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882763",
+      "date": "2026-12-20T20:00:00.000Z",
+      "day": "2026-12-20",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Deportivo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.04195922080752657,
+        "draw": 0.14281459261960344,
+        "away": 0.81522618657287,
+        "xgHome": 0.33727499999999955,
+        "xgAway": 2.2627250000000005
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879202",
+      "date": "2026-12-21T20:00:00.000Z",
+      "day": "2026-12-21",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Chelsea",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "away": {
+        "name": "Aston Villa",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3048822898548989,
+        "draw": 0.26091364771917197,
+        "away": 0.434204062425929,
+        "xgHome": 1.1615374999999997,
+        "xgAway": 1.4384625000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882765",
+      "date": "2026-12-21T20:00:00.000Z",
+      "day": "2026-12-21",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Athletic Club",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+      },
+      "away": {
+        "name": "Real Betis",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.235404624229422,
+        "draw": 0.2497439633996456,
+        "away": 0.5148514123709323,
+        "xgHome": 0.9970875000000001,
+        "xgAway": 1.6029124999999997
+      },
+      "events": []
+    }
+  ],
+  "sourceErrors": []
+}
