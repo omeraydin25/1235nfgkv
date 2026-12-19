@@ -14,8 +14,6 @@ type Fixture = {
 type Feed = { updatedAt: string; provider: string; dates: { today: string; tomorrow: string; through: string }; fixtures: Fixture[] };
 type Result = { id: number; date: string; league: string; home: string; away: string; hg: number; ag: number };
 type History = { updated?: string; results: Record<string, Result> };
-type PredictionRow = { date: string; home: string; away: string; pick: "home" | "draw" | "away"; actual?: "home" | "draw" | "away"; correct?: boolean; hg?: number; ag?: number; lockedOn: string };
-type PredictionArchive = { scored: number; pending: number; rows: PredictionRow[] };
 type FormRow = { date: string; opponent: string; gf: number; ga: number; outcome: "G" | "B" | "M" };
 
 const pct = (n: number) => (n * 100).toFixed(1).replace(".", ",") + "%";
@@ -54,7 +52,6 @@ function Percentages({ values, home, away }: { values: number[]; home: string; a
 export default function AnalysisPage() {
   const [feed, setFeed] = useState<Feed | null>(null);
   const [history, setHistory] = useState<Result[]>([]);
-  const [archive, setArchive] = useState<PredictionArchive | null>(null);
   const [query, setQuery] = useState("");
   const [period, setPeriod] = useState<"today" | "tomorrow" | "30">("today");
   const [busy, setBusy] = useState(true);
@@ -63,10 +60,9 @@ export default function AnalysisPage() {
 
   async function load() {
     try {
-      const [f, h, p] = await Promise.all([
+      const [f, h] = await Promise.all([
         fetch("../data/match-feed.json?t=" + Date.now(), { cache: "no-store" }),
-        fetch("../data/results-2026.json?t=" + Date.now(), { cache: "no-store" }),
-        fetch("../data/predictions.json?t=" + Date.now(), { cache: "no-store" })
+        fetch("../data/results-2026.json?t=" + Date.now(), { cache: "no-store" })
       ]);
       if (!f.ok) throw new Error("Gerçek maç verisi şu anda alınamıyor.");
       const fd = await f.json() as Feed;
@@ -75,7 +71,6 @@ export default function AnalysisPage() {
         const hd = await h.json() as History;
         setHistory(Object.values(hd.results || {}));
       }
-      if (p.ok) setArchive(await p.json() as PredictionArchive);
       setUpdated(new Date().toLocaleTimeString("tr-TR"));
       setError("");
     } catch (e) { setError(e instanceof Error ? e.message : "Veri yüklenemedi."); }
@@ -99,28 +94,28 @@ export default function AnalysisPage() {
 
   return <main className="analysis-page">
     <style jsx global>{`
-      .analysis-page{max-width:1120px;margin:0 auto;padding:28px 18px 60px;color:#eef2ff}
+      .analysis-page{max-width:1040px;margin:0 auto;padding:30px 18px 64px;color:#eef2ff}
       .analysis-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap;margin-bottom:22px}
       .analysis-head h1{font-size:clamp(27px,4vw,40px);margin:8px 0}.analysis-head p,.analysis-muted{color:#9ca9c2}
       .analysis-back{color:#b9a6ff;text-decoration:none}.analysis-status{font-size:12px;color:#9ca9c2}
       .analysis-tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
       .analysis-tools button,.analysis-tools input{background:#151d31;border:1px solid #2c3852;color:#eef2ff;border-radius:10px;padding:11px 14px}
       .analysis-tools button.active{background:#7657ff;border-color:#7657ff}.analysis-tools input{flex:1;min-width:210px}
-      .analysis-card{background:#111a2c;border:1px solid #27344d;border-radius:16px;padding:17px;margin:12px 0}
+      .analysis-card{background:linear-gradient(145deg,#141f34,#101827);border:1px solid #2a3853;border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 12px 30px rgba(0,0,0,.12)}
       .analysis-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#9ca9c2;font-size:12px}
       .analysis-teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:18px 0}
       .analysis-team{display:flex;align-items:center;gap:9px;font-weight:700}.analysis-team.away{justify-content:flex-end;text-align:right}
       .analysis-team img{width:30px;height:30px;object-fit:contain}.analysis-vs{font-size:13px;color:#9ca9c2;text-align:center}
-      .analysis-section{border-top:1px solid #27344d;padding-top:14px;margin-top:14px}.analysis-section h3{font-size:14px;margin:0 0 10px}
-      .analysis-probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+      .analysis-section{border-top:1px solid #27344d;padding-top:16px;margin-top:16px}.analysis-section h3{font-size:14px;margin:0 0 10px}
+      .analysis-probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
       .analysis-probs>div>div{display:flex;justify-content:space-between;gap:6px;font-size:12px;margin-bottom:7px}
-      .analysis-probs i{display:block;height:7px;background:#26334c;border-radius:8px;overflow:hidden}.analysis-probs em{display:block;height:100%;background:#8b73ff;border-radius:8px}
+      .analysis-probs i{display:block;height:8px;background:#26334c;border-radius:8px;overflow:hidden}.analysis-probs em{display:block;height:100%;background:linear-gradient(90deg,#7657ff,#a995ff);border-radius:8px}
       .analysis-form{display:flex;gap:6px;flex-wrap:wrap}.analysis-form span{width:25px;height:25px;display:grid;place-items:center;border-radius:7px;font-size:11px;font-weight:800}
       .analysis-form .win{background:#145c45;color:#b5f5d7}.analysis-form .draw{background:#72551c;color:#ffe2a2}.analysis-form .loss{background:#713044;color:#ffc3d1}
       .analysis-note{font-size:12px;line-height:1.6;color:#9ca9c2;margin-top:24px}.analysis-error{padding:14px;background:#492536;border-radius:10px}
       @media(max-width:600px){.analysis-probs{grid-template-columns:1fr}.analysis-card{padding:14px}.analysis-team{font-size:13px}.analysis-team img{width:24px;height:24px}}
     `}</style>
-    <div className="analysis-head"><div><Link className="analysis-back" href="/">← Maç merkezine dön</Link><h1>Profesyonel maç analizi</h1><p>Gerçek fikstür, takım formu ve olasılık tabanlı tahminler.</p></div><div className="analysis-status">Veri: {feed?.provider || "—"}<br/>Son kontrol: {updated || "—"}</div></div>
+    <div className="analysis-head"><div><Link className="analysis-back" href="/">← Maç merkezine dön</Link><h1>Maç analizleri</h1><p>Maçları, tahmin yüzdelerini ve takımların son performansını kolayca incele.</p></div><div className="analysis-status">Veri: {feed?.provider || "—"}<br/>Son kontrol: {updated || "—"}</div></div>
     <div className="analysis-tools">
       <button className={period === "today" ? "active" : ""} onClick={() => setPeriod("today")}>Bugün</button>
       <button className={period === "tomorrow" ? "active" : ""} onClick={() => setPeriod("tomorrow")}>Yarın</button>
@@ -129,7 +124,6 @@ export default function AnalysisPage() {
       <button onClick={() => void load()}>↻ Yenile</button>
     </div>
     {error && <p className="analysis-error">{error}</p>}
-    {archive && <section className="analysis-card"><div className="analysis-meta"><span>Geçmiş tahmin performansı</span><span>Önceden kaydedilmiş tahmin arşivi</span></div><div style={{display:"flex",gap:24,flexWrap:"wrap",margin:"12px 0"}}><div><b style={{fontSize:26}}>{archive.scored ? Math.round(archive.rows.filter(r=>r.actual && r.correct).length / archive.scored * 1000) / 10 : 0}%</b><div className="analysis-muted">Doğru 1X2 seçimi</div></div><div><b style={{fontSize:26}}>{archive.scored}</b><div className="analysis-muted">Sonuçlanan maç</div></div><div><b style={{fontSize:26}}>{archive.pending}</b><div className="analysis-muted">Bekleyen tahmin</div></div></div><div className="analysis-section"><h3>Son kayıtlı tahminler</h3>{archive.rows.filter(r=>r.actual).slice(-8).reverse().map((r,i)=><div key={i} className="analysis-meta" style={{padding:"7px 0",borderBottom:"1px solid #27344d"}}><span>{r.home} – {r.away} · {r.lockedOn}</span><b style={{color:r.correct?"#79e2b2":"#ff9bab"}}>{r.correct?"DOĞRU":"YANLIŞ"} · {r.hg}-{r.ag}</b></div>)}</div><p className="analysis-muted">Yalnızca maç öncesi kilitlenmiş ve sonucu bulunan tahminler sayılır.</p></section>}
     {busy ? <p className="analysis-muted">Gerçek maçlar yükleniyor…</p> : <p className="analysis-muted">{fixtures.length} gerçek maç • {feed?.dates.through ? "Veri aralığı: " + feed.dates.through : ""}</p>}
     {fixtures.map(f => {
       const homeForm = recent(f.home.name, history), awayForm = recent(f.away.name, history);
@@ -139,13 +133,13 @@ export default function AnalysisPage() {
       return <article className="analysis-card" key={f.id}>
         <div className="analysis-meta"><span>{f.league}</span><span>{new Date(f.date).toLocaleString("tr-TR",{timeZone:"Europe/Istanbul",weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})} • {f.live ? "CANLI" : f.finished ? "BİTTİ" : f.statusName}</span></div>
         <div className="analysis-teams"><div className="analysis-team">{f.home.logo && <img src={f.home.logo} alt="" />}{f.home.name}</div><div className="analysis-vs">{isScore ? `${f.score.home} - ${f.score.away}` : "VS"}</div><div className="analysis-team away">{f.away.name}{f.away.logo && <img src={f.away.logo} alt="" />}</div></div>
-        <div className="analysis-section"><h3>Maç sonucu olasılığı</h3>{f.probabilities ? <Percentages values={[f.probabilities.home,f.probabilities.draw,f.probabilities.away]} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Bu maç için model verisi yok.</span>}<p className="analysis-muted">Modelin en yüksek olasılığı: {top ? top[0] + " (" + pct(top[1]) + ")" : "hesaplanamadı"} • xG: {f.probabilities ? f.probabilities.xgHome.toFixed(2) + " – " + f.probabilities.xgAway.toFixed(2) : "—"}</p></div>
-        <div className="analysis-section"><h3>İlk yarı tahmini</h3>{first ? <Percentages values={first} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Model verisi yok.</span>}</div>
-        <div className="analysis-section"><h3>İkinci yarı tahmini</h3>{second ? <Percentages values={second} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Model verisi yok.</span>}</div>
-        <div className="analysis-section"><h3>Son 10 maç formu</h3><p className="analysis-muted">{f.home.name}</p><Form rows={homeForm}/><p className="analysis-muted" style={{marginTop:10}}>{f.away.name}</p><Form rows={awayForm}/><p className="analysis-muted">G: Galibiyet • B: Beraberlik • M: Mağlubiyet. Mevcut geçmiş sonuç dosyasında bulunan maçlar gösterilir.</p></div>
+        <div className="analysis-section"><h3>Maç sonucu tahmini</h3>{f.probabilities ? <Percentages values={[f.probabilities.home,f.probabilities.draw,f.probabilities.away]} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Bu maç için model verisi yok.</span>}<p className="analysis-muted">{top ? "En yüksek ihtimal: " + top[0] + " (" + pct(top[1]) + ")" : "Bu maç için tahmin hesaplanamadı."}</p></div>
+        <div className="analysis-section"><h3>İlk yarı tahmini <small style={{fontWeight:400,color:"#9ca9c2"}}> · 45 dakika</small></h3>{first ? <Percentages values={first} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Model verisi yok.</span>}</div>
+        <div className="analysis-section"><h3>İkinci yarı tahmini <small style={{fontWeight:400,color:"#9ca9c2"}}> · 45 dakika</small></h3>{second ? <Percentages values={second} home={f.home.name} away={f.away.name}/> : <span className="analysis-muted">Model verisi yok.</span>}</div>
+        <div className="analysis-section"><h3>Takımların son maçları</h3><p className="analysis-muted">{f.home.name}</p><Form rows={homeForm}/><p className="analysis-muted" style={{marginTop:10}}>{f.away.name}</p><Form rows={awayForm}/><p className="analysis-muted">Son maçlardaki performans: G = Galibiyet, B = Beraberlik, M = Mağlubiyet.</p></div>
       </article>;
     })}
     {!busy && fixtures.length === 0 && !error && <p className="analysis-muted">Bu filtrede gerçek maç bulunamadı.</p>}
-    <p className="analysis-note">Veri kaynakları: ESPN gerçek fikstür/skor akışı ve depodaki geçmiş sonuç arşivi. Son 10 maç formu yalnızca arşivde bulunan tamamlanmış karşılaşmalardan hesaplanır. İlk ve ikinci yarı yüzdeleri, tam maç xG değerinin zaman dilimine bölünmesiyle elde edilen yaklaşık Poisson modelidir; gerçek devre istatistikleri değildir. Olasılıklar garanti veya kesin sonuç değildir. Modelin geçmiş doğruluğu, ayrı bir arşivlenmiş tahmin kaydı olmadan başarı yüzdesi olarak sunulmaz.</p>
+    <p className="analysis-note">Maç saatleri ve skorlar veri sağlayıcısından alınır. Yüzdeler istatistiksel model tahminidir; kesin sonuç değildir. İlk ve ikinci yarı tahminleri yaklaşık hesaplamadır. Bu sayfada tahminler için doğru/yanlış değerlendirmesi veya başarı yüzdesi gösterilmez.</p>
   </main>;
 }
