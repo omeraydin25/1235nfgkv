@@ -95,7 +95,10 @@ const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.me
 const unique=new Map();
 for(const f of fixtures) if(f.day>=today&&f.day<=through) unique.set(f.id,f);
 // Hide stale scheduled entries retained by some scoreboards after kickoff.
-const sorted=[...unique.values()].filter((f) => f.live || f.finished || new Date(f.date).getTime() >= Date.now() - 15 * 60_000).sort((a,b)=>a.date.localeCompare(b.date));
+const sorted=[...unique.values()]
+  .filter((f) => f.day >= today)
+  .filter((f) => f.live || f.finished || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
+  .sort((a,b)=>a.date.localeCompare(b.date));
 if(!sorted.length){
   const old=read(OUTPUT,null);
   if(old?.fixtures?.length) {
