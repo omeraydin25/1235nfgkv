@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { allFixtures, clubFixtures, fixtureBySlug } from "@/lib/fixtures";
 import { matchProb, scoreGrid, marketProbs } from "@/lib/model";
 import { formAdjustedRatings } from "@/lib/form";
+import { halfTimeForecast } from "@/lib/halftime";
 import { seasonOdds } from "@/lib/season";
 import { leagueClubs, flagUrl } from "@/lib/data";
 import { squadOf } from "@/lib/players";
@@ -43,6 +44,7 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
   const p = matchProb(form.homeElo, form.awayElo);
   const { grid, top } = scoreGrid(form.homeElo, form.awayElo);
   const mk = marketProbs(form.homeElo, form.awayElo);
+  const ht = halfTimeForecast(f.home.club, f.away.club, f.date);
   const odds = seasonOdds(f.league.slug, leagueClubs(f.league));
   const oH = odds.find((o) => o.slug === f.home.slug);
   const oA = odds.find((o) => o.slug === f.away.slug);
@@ -187,6 +189,23 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="panel" style={{ marginTop: 18 }}>
+        <span className="eyebrow plain">İlk yarı tahmini · tarihsel devre skorları</span>
+        {ht ? (
+          <>
+            <p className="foot-src">Son 10 maçın ilk yarı golleri; en az 3 doğrulanmış maç şartı. Verisi olmayan takım için tahmin üretilmez.</p>
+            <div className="problegend" style={{ marginTop: 12 }}>
+              <span className="k">{f.home.club} önde <b className="tnum">{pct(ht.homeWin)}</b></span>
+              <span className="k">İlk yarı beraberlik <b className="tnum">{pct(ht.draw)}</b></span>
+              <span className="k">{f.away.club} önde <b className="tnum">{pct(ht.awayWin)}</b></span>
+              <span className="k">0.5 üst <b className="tnum">{pct(ht.over05)}</b></span>
+              <span className="k">1.5 üst <b className="tnum">{pct(ht.over15)}</b></span>
+            </div>
+            <p className="foot-src">Beklenen ilk yarı golü: {ht.xgHome.toFixed(2)}–{ht.xgAway.toFixed(2)} · örneklem {ht.homeMatches}/{ht.awayMatches}</p>
+          </>
+        ) : <p className="foot-src">Bu iki takım için en az 3'er doğrulanmış ilk yarı skoru bulunmadığından tahmin gösterilmiyor.</p>}
       </section>
 
       {finalResult && (
