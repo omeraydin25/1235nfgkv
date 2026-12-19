@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 
 type Fixture = {
   id: string; date: string; league: string; status: string; statusName: string;
@@ -73,7 +74,7 @@ export default function Home() {
 
   return <main className="pro-page">
     <header className="pro-top"><div><div className="pro-brand"><span>⚽</span> MAÇ MERKEZİ <small>LIVE • ANALİZ</small></div><h1>Futbol maçları</h1><p>Gerçek fikstür, skor ve istatistiksel tahmin merkezi.</p></div><div className="pro-live-status"><i/> {sourceLabel}<small>Veri: {updated}</small></div></header>
-    <div style={{margin:"0 0 14px"}}><a href="/analiz/" style={{display:"inline-block",padding:"10px 15px",borderRadius:10,background:"#7657ff",color:"white",fontWeight:700,textDecoration:"none"}}>✦ Profesyonel detaylı analiz →</a></div>
+    <div style={{margin:"0 0 14px"}}><Link href="/analiz/" style={{display:"inline-block",padding:"10px 15px",borderRadius:10,background:"#7657ff",color:"white",fontWeight:700,textDecoration:"none"}}>✦ Profesyonel detaylı analiz →</Link></div>
     <section className="pro-toolbar">
       <div className="pro-tabs"><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün{feed?.dates.today?` • ${dateLabel(feed.dates.today+"T12:00:00")}`:""}</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın{feed?.dates.tomorrow?` • ${dateLabel(feed.dates.tomorrow+"T12:00:00")}`:""}</button><button className={day==="next"?"active":""} onClick={()=>setDay("next")}>Sonraki günler</button></div>
       <label className="pro-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Takım veya lig ara..."/></label>
