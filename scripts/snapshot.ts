@@ -7,6 +7,7 @@ import { LEAGUES, leagueClubs, topTeams } from "../lib/data";
 import { seasonOdds } from "../lib/season";
 import { allFixtures } from "../lib/fixtures";
 import { matchProb } from "../lib/model";
+import { formAdjustedRatings } from "../lib/form";
 import { portalFixtures } from "../lib/portal";
 import { predictionLedger } from "../lib/record";
 
@@ -34,7 +35,8 @@ const lockedMatches = allFixtures()
     return dt > 0 && dt < lockWindowMs;
   })
   .map((f) => {
-    const p = matchProb(f.home.elo, f.away.elo);
+    const form = formAdjustedRatings(f.home, f.away, f.league.slug, f.date);
+    const p = matchProb(form.homeElo, form.awayElo);
     return {
       id: f.id, slug: f.slug, league: f.league.slug, date: f.date,
       home: f.home.club, away: f.away.club,
