@@ -167,6 +167,28 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
         )}
       </section>
 
+      <section className="panel" style={{ marginTop: 18 }}>
+        <span className="eyebrow plain">Gerçek son maç formu · maç öncesi veriler</span>
+        <p className="foot-src">Yalnızca bu karşılaşmanın başlama saatinden önce tamamlanmış lig maçları kullanılır. Son 10 maç; iç saha/deplasman ayrımı, en az 3 maç yoksa genel form.</p>
+        <div className="grid cols-2" style={{ marginTop: 12 }}>
+          {[
+            { name: f.home.club, data: form.homeForm },
+            { name: f.away.club, data: form.awayForm },
+          ].map(({ name, data }) => (
+            <div key={name} style={{ border: "1px solid var(--rule-strong)", padding: 12 }}>
+              <b>{name}</b>
+              {data.played > 0 ? (
+                <div className="mono tnum" style={{ fontSize: 13, lineHeight: 1.9, marginTop: 6 }}>
+                  Son {data.played} maç · {data.ppg!.toFixed(2)} puan/maç<br />
+                  Attığı gol: {data.gf!.toFixed(2)} / maç<br />
+                  Yediği gol: {data.ga!.toFixed(2)} / maç
+                </div>
+              ) : <p className="foot-src">Yeterli doğrulanmış geçmiş maç verisi yok.</p>}
+            </div>
+          ))}
+        </div>
+      </section>
+
       {finalResult && (
         <section
           className="panel"
