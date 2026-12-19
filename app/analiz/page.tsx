@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 
 type Fixture = {
   id: string; date: string; league: string; live: boolean; finished: boolean;
@@ -60,8 +61,8 @@ export default function AnalysisPage() {
   async function load() {
     try {
       const [f, h] = await Promise.all([
-        fetch("/data/match-feed.json?t=" + Date.now(), { cache: "no-store" }),
-        fetch("/data/results-2026.json?t=" + Date.now(), { cache: "no-store" })
+        fetch("../data/match-feed.json?t=" + Date.now(), { cache: "no-store" }),
+        fetch("../data/results-2026.json?t=" + Date.now(), { cache: "no-store" })
       ]);
       if (!f.ok) throw new Error("Gerçek maç verisi şu anda alınamıyor.");
       const fd = await f.json() as Feed;
@@ -114,7 +115,7 @@ export default function AnalysisPage() {
       .analysis-note{font-size:12px;line-height:1.6;color:#9ca9c2;margin-top:24px}.analysis-error{padding:14px;background:#492536;border-radius:10px}
       @media(max-width:600px){.analysis-probs{grid-template-columns:1fr}.analysis-card{padding:14px}.analysis-team{font-size:13px}.analysis-team img{width:24px;height:24px}}
     `}</style>
-    <div className="analysis-head"><div><a className="analysis-back" href="/">← Maç merkezine dön</a><h1>Profesyonel maç analizi</h1><p>Gerçek fikstür, takım formu ve olasılık tabanlı tahminler.</p></div><div className="analysis-status">Veri: {feed?.provider || "—"}<br/>Son kontrol: {updated || "—"}</div></div>
+    <div className="analysis-head"><div><Link className="analysis-back" href="/">← Maç merkezine dön</Link><h1>Profesyonel maç analizi</h1><p>Gerçek fikstür, takım formu ve olasılık tabanlı tahminler.</p></div><div className="analysis-status">Veri: {feed?.provider || "—"}<br/>Son kontrol: {updated || "—"}</div></div>
     <div className="analysis-tools">
       <button className={period === "today" ? "active" : ""} onClick={() => setPeriod("today")}>Bugün</button>
       <button className={period === "tomorrow" ? "active" : ""} onClick={() => setPeriod("tomorrow")}>Yarın</button>
