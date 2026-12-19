@@ -13,7 +13,7 @@ type Fixture = {
 };
 type Feed = { updatedAt: string; provider: string; dates: { today: string; tomorrow: string; through: string }; fixtures: Fixture[] };
 type Result = { id: number; date: string; league: string; home: string; away: string; hg: number; ag: number };
-type History = { updated?: string; results: Record<string, Result> };
+type History = { updated?: string; results: Record<string, Result> };\ntype PredictionRow = { date: string; home: string; away: string; pick: "home" | "draw" | "away"; actual?: "home" | "draw" | "away"; correct?: boolean; hg?: number; ag?: number; lockedOn: string };\ntype PredictionArchive = { scored: number; pending: number; rows: PredictionRow[] };
 type FormRow = { date: string; opponent: string; gf: number; ga: number; outcome: "G" | "B" | "M" };
 
 const pct = (n: number) => (n * 100).toFixed(1).replace(".", ",") + "%";
@@ -51,7 +51,7 @@ function Percentages({ values, home, away }: { values: number[]; home: string; a
 
 export default function AnalysisPage() {
   const [feed, setFeed] = useState<Feed | null>(null);
-  const [history, setHistory] = useState<Result[]>([]);
+  const [history, setHistory] = useState<Result[]>([]);\n  const [archive, setArchive] = useState<PredictionArchive | null>(null);
   const [query, setQuery] = useState("");
   const [period, setPeriod] = useState<"today" | "tomorrow" | "30">("today");
   const [busy, setBusy] = useState(true);
@@ -123,7 +123,7 @@ export default function AnalysisPage() {
       <input value={query} onChange={e => setQuery(e.target.value)} placeholder="Takım veya lig ara..." />
       <button onClick={() => void load()}>↻ Yenile</button>
     </div>
-    {error && <p className="analysis-error">{error}</p>}
+    {error && <p className="analysis-error">{error}</p>}\n    {archive && <section className="analysis-card"><div className="analysis-meta"><span>Geçmiş tahmin performansı</span><span>Önceden kaydedilmiş tahmin arşivi</span></div><div style={{display:"flex",gap:24,flexWrap:"wrap",margin:"12px 0"}}><div><b style={{fontSize:26}}>{archive.scored ? Math.round(archive.rows.filter(r=>r.actual && r.correct).length / archive.scored * 1000) / 10 : 0}%</b><div className="analysis-muted">Doğru 1X2 seçimi</div></div><div><b style={{fontSize:26}}>{archive.scored}</b><div className="analysis-muted">Sonuçlanan maç</div></div><div><b style={{fontSize:26}}>{archive.pending}</b><div className="analysis-muted">Bekleyen tahmin</div></div></div><div className="analysis-section"><h3>Son kayıtlı tahminler</h3>{archive.rows.filter(r=>r.actual).slice(-8).reverse().map((r,i)=><div key={i} className="analysis-meta" style={{padding:"7px 0",borderBottom:"1px solid #27344d"}}><span>{r.home} – {r.away} · {r.lockedOn}</span><b style={{color:r.correct?"#79e2b2":"#ff9bab"}}>{r.correct?"DOĞRU":"YANLIŞ"} · {r.hg}-{r.ag}</b></div>)}</div><p className="analysis-muted">Yalnızca maç öncesi kilitlenmiş ve sonucu bulunan tahminler sayılır.</p></section>}
     {busy ? <p className="analysis-muted">Gerçek maçlar yükleniyor…</p> : <p className="analysis-muted">{fixtures.length} gerçek maç • {feed?.dates.through ? "Veri aralığı: " + feed.dates.through : ""}</p>}
     {fixtures.map(f => {
       const homeForm = recent(f.home.name, history), awayForm = recent(f.away.name, history);
