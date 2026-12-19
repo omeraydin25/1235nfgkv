@@ -21,7 +21,8 @@ const LEAGUES = [
   ["conmebol.sudamericana", "Copa Sudamericana"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
-const today = dateKey(new Date());
+const now = new Date();
+const today = dateKey(now);
 const endDate = new Date(Date.now()+7*86400000);
 const compact = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("en").replace(/[^a-z0-9]/g,"");
 const read = (p,f) => {try{return JSON.parse(readFileSync(p,"utf8"))}catch{return f}};
@@ -76,7 +77,7 @@ async function fetchLeague(slug,label,startDay,endDay){
     const model=probabilities(homeName,awayName);
     return {
       id:`espn:${event.id}`,date:date.toISOString(),day:dateKey(date),
-      league:label,status:type.name||"Scheduled",statusName:type.shortDetail||type.detail||"Başlamadı",
+      league:label,status:type.name||"Scheduled",statusName:state==="in"?"Canlı":finished?"Maç tamamlandı":type.shortDetail||type.detail||"Başlamadı",
       live:isLive,finished,minute:isLive&&Number.isFinite(Number(status.displayClock?.split(":")[0]))?Number(status.displayClock.split(":")[0]):null,
       home:{name:homeName,logo:home.team?.logo||home.team?.logos?.[0]?.href||null},
       away:{name:awayName,logo:away.team?.logo||away.team?.logos?.[0]?.href||null},
@@ -93,7 +94,8 @@ const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
 const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
 const unique=new Map();
 for(const f of fixtures) if(f.day>=today&&f.day<=through) unique.set(f.id,f);
-const sorted=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date));
+// Hide stale scheduled entries retained by some scoreboards after kickoff.
+const sorted=[...unique.values()].filter((f) => f.live || f.finished || new Date(f.date).getTime() >= Date.now() - 15 * 60_000).sort((a,b)=>a.date.localeCompare(b.date));
 if(!sorted.length){
   const old=read(OUTPUT,null);
   if(old?.fixtures?.length) {
