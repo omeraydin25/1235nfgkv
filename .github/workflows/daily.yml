@@ -43,6 +43,10 @@ jobs:
           NEXT_PUBLIC_KIT_FORM_ID: ${{ vars.KIT_FORM_ID }}
         run: npm run build
 
+      # Publish the refreshed historical results archive for the match-analysis form panel.
+      - name: Publish recent-results archive to the static site
+        run: cp data/results-2026.json public/data/results-2026.json
+
       # Temporarily continue-on-error while API_FOOTBALL_KEY is on the free plan
       # (portal.json age check would otherwise block deploying ClubElo & SEO updates).
       - name: Check data freshness
