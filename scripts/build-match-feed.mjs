@@ -88,7 +88,7 @@ async function fetchLeague(slug,label,day){
     };
   }).filter(Boolean);
 }
-const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+const days=Array.from({length:7},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
 const requests=LEAGUES.flatMap(([slug,label])=>days.map(day=>({slug,label,day})));
 const results=await Promise.allSettled(requests.map(({slug,label,day})=>fetchLeague(slug,label,day)));
@@ -99,7 +99,7 @@ for(const f of fixtures) if(f.day>=today&&f.day<=through) unique.set(f.id,f);
 // Hide stale scheduled entries retained by some scoreboards after kickoff.
 const sorted=[...unique.values()]
   .filter((f) => f.day >= today)
-  .filter((f) => f.live || f.finished || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
+  .filter((f) => !f.finished)\n  .filter((f) => f.live || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
   .sort((a,b)=>a.date.localeCompare(b.date));
 mkdirSync("public/data",{recursive:true});
 writeFileSync(OUTPUT,JSON.stringify({
@@ -107,4 +107,4 @@ writeFileSync(OUTPUT,JSON.stringify({
   dates:{today,tomorrow:dateKey(new Date(Date.now()+86400000)),through},
   fixtures:sorted,sourceErrors:errors,
 },null,2)+"\n");
-console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 3 days. Source errors: ${errors.length}.`);
+console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 7 days. Source errors: ${errors.length}.`);
