@@ -41,7 +41,7 @@ function ResultBars({ values, home, away }: { values:number[]; home:string; away
 
 export default function Home() {
   const [feed,setFeed]=useState<Feed|null>(null);
-  const [day,setDay]=useState<"today"|"tomorrow"|"next">("today");
+  const [day,setDay]=useState<"all"|"today"|"tomorrow"|"next">("all");
   const [query,setQuery]=useState("");
   const [markets,setMarkets]=useState<Record<string,"match"|"first"|"second">>({});
   const [loading,setLoading]=useState(true);
@@ -63,7 +63,7 @@ export default function Home() {
     if(!feed) return [];
     return feed.fixtures.filter(f=>{
       const fixtureDay=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(f.date));
-      const dateMatches=day==="next"?fixtureDay>(feed.dates.tomorrow??feed.dates.today)&&fixtureDay<=(feed.dates.through??"9999-12-31"):fixtureDay===feed.dates[day];
+      const dateMatches=day==="all"?fixtureDay>=feed.dates.today&&fixtureDay<=(feed.dates.through??feed.dates.today):day==="next"?fixtureDay>(feed.dates.tomorrow??feed.dates.today)&&fixtureDay<=(feed.dates.through??"9999-12-31"):fixtureDay===feed.dates[day];
       const q=query.trim().toLocaleLowerCase("tr-TR");
       return dateMatches && (!q || [f.home.name,f.away.name,f.league].some(v=>v.toLocaleLowerCase("tr-TR").includes(q)));
     });
@@ -76,7 +76,7 @@ export default function Home() {
     <header className="pro-top"><div><div className="pro-brand"><span>⚽</span> MAÇ MERKEZİ <small>LIVE • ANALİZ</small></div><h1>Futbol maçları</h1><p>Gerçek fikstür, skor ve istatistiksel tahmin merkezi.</p></div><div className="pro-live-status"><i/> {sourceLabel}<small>Veri: {updated}</small></div></header>
     <div style={{margin:"0 0 14px"}}><Link href="/analiz/" style={{display:"inline-block",padding:"10px 15px",borderRadius:10,background:"#7657ff",color:"white",fontWeight:700,textDecoration:"none"}}>✦ Profesyonel detaylı analiz →</Link></div>
     <section className="pro-toolbar">
-      <div className="pro-tabs"><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün{feed?.dates.today?` • ${dateLabel(feed.dates.today+"T12:00:00")}`:""}</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın{feed?.dates.tomorrow?` • ${dateLabel(feed.dates.tomorrow+"T12:00:00")}`:""}</button><button className={day==="next"?"active":""} onClick={()=>setDay("next")}>Sonraki günler</button></div>
+      <div className="pro-tabs"><button className={day==="all"?"active":""} onClick={()=>setDay("all")}>Tümü • 3 gün</button><button className={day==="today"?"active":""} onClick={()=>setDay("today")}>Bugün{feed?.dates.today?` • ${dateLabel(feed.dates.today+"T12:00:00")}`:""}</button><button className={day==="tomorrow"?"active":""} onClick={()=>setDay("tomorrow")}>Yarın{feed?.dates.tomorrow?` • ${dateLabel(feed.dates.tomorrow+"T12:00:00")}`:""}</button><button className={day==="next"?"active":""} onClick={()=>setDay("next")}>Sonraki günler</button></div>
       <label className="pro-search"><span>⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Takım veya lig ara..."/></label>
       <button className="pro-refresh" onClick={()=>void refresh()}>↻ Yenile</button>
     </section>
