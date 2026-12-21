@@ -103,7 +103,8 @@ async function fetchLeague(slug,label,day){
     };
   }).filter(Boolean);
 }
-// A full rolling week is needed to include the busy weekend fixture rounds.\nconst days=Array.from({length:7},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+// Fetch today's, tomorrow's and the following day's real fixtures.
+const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
 const requests=LEAGUES.flatMap(([slug,label])=>days.map(day=>({slug,label,day})));
 const results=await Promise.allSettled(requests.map(({slug,label,day})=>fetchLeague(slug,label,day)));
