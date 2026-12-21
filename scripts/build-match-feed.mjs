@@ -1,3 +1,4 @@
+// Manual refresh trigger: fetch the current real-world fixture feed on this commit.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
 const TZ = "Europe/Istanbul";
