@@ -99,7 +99,8 @@ for(const f of fixtures) if(f.day>=today&&f.day<=through) unique.set(f.id,f);
 // Hide stale scheduled entries retained by some scoreboards after kickoff.
 const sorted=[...unique.values()]
   .filter((f) => f.day >= today)
-  .filter((f) => !f.finished)\n  .filter((f) => f.live || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
+  .filter((f) => !f.finished)
+  .filter((f) => f.live || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
   .sort((a,b)=>a.date.localeCompare(b.date));
 mkdirSync("public/data",{recursive:true});
 writeFileSync(OUTPUT,JSON.stringify({
