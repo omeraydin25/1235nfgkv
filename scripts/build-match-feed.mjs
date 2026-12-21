@@ -20,6 +20,15 @@ const LEAGUES = [
   ["uefa.europa.conf", "UEFA Konferans Ligi"],
   ["conmebol.libertadores", "Copa Libertadores"],
   ["conmebol.sudamericana", "Copa Sudamericana"],
+  ["eng.fa", "İngiltere FA Cup"],
+  ["eng.league_cup", "İngiltere EFL Cup"],
+  ["esp.copa_del_rey", "İspanya Kral Kupası"],
+  ["ita.coppa_italia", "İtalya Kupası"],
+  ["ger.dfb_pokal", "Almanya DFB-Pokal"],
+  ["fra.coupe_de_france", "Fransa Kupası"],
+  ["tur.cup", "Türkiye Kupası"],
+  ["ned.knvb_beker", "Hollanda Kupası"],
+  ["por.taca_de_portugal", "Portekiz Kupası"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const now = new Date();
@@ -88,7 +97,7 @@ async function fetchLeague(slug,label,day){
     };
   }).filter(Boolean);
 }
-const days=Array.from({length:7},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
 const requests=LEAGUES.flatMap(([slug,label])=>days.map(day=>({slug,label,day})));
 const results=await Promise.allSettled(requests.map(({slug,label,day})=>fetchLeague(slug,label,day)));
@@ -108,4 +117,4 @@ writeFileSync(OUTPUT,JSON.stringify({
   dates:{today,tomorrow:dateKey(new Date(Date.now()+86400000)),through},
   fixtures:sorted,sourceErrors:errors,
 },null,2)+"\n");
-console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 7 days. Source errors: ${errors.length}.`);
+console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 3 days. Source errors: ${errors.length}.`);
