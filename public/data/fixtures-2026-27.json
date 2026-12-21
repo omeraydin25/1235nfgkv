@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "rows": [
   {
@@ -9647,6 +9647,110 @@
    "xgHome": 0.63,
    "xgAway": 2.15,
    "url": "https://theopenmodel.com/match/lecce-vs-inter-2026-12-20/"
+  },
+  {
+   "date": "2026-12-21T17:00:00.000Z",
+   "league": "feed-turkiye-super-lig",
+   "round": "Scheduled",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "pHome": 0.414,
+   "pDraw": 0.2826,
+   "pAway": 0.3034,
+   "xgHome": 1.51,
+   "xgAway": 1.27,
+   "url": "https://theopenmodel.com/match/trabzonspor-vs-kocaelispor-2026-12-21/"
+  },
+  {
+   "date": "2026-12-21T18:45:00.000Z",
+   "league": "feed-portekiz-primeira-liga",
+   "round": "Scheduled",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "pHome": 0.414,
+   "pDraw": 0.2826,
+   "pAway": 0.3034,
+   "xgHome": 1.51,
+   "xgAway": 1.27,
+   "url": "https://theopenmodel.com/match/rio-ave-vs-benfica-2026-12-21/"
+  },
+  {
+   "date": "2026-12-21T19:30:00.000Z",
+   "league": "feed-ispanya-segunda-division",
+   "round": "Scheduled",
+   "home": "Celta",
+   "away": "Eldense",
+   "pHome": 0.4797,
+   "pDraw": 0.2743,
+   "pAway": 0.2461,
+   "xgHome": 1.65,
+   "xgAway": 1.13,
+   "url": "https://theopenmodel.com/match/celta-vs-eldense-2026-12-21/"
+  },
+  {
+   "date": "2026-12-21T20:00:00.000Z",
+   "league": "premier-league",
+   "round": "Scheduled",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "pHome": 0.3458,
+   "pDraw": 0.2848,
+   "pAway": 0.3693,
+   "xgHome": 1.36,
+   "xgAway": 1.42,
+   "url": "https://theopenmodel.com/match/chelsea-vs-aston-villa-2026-12-21/"
+  },
+  {
+   "date": "2026-12-21T20:00:00.000Z",
+   "league": "la-liga",
+   "round": "Scheduled",
+   "home": "Athletic Club",
+   "away": "Betis",
+   "pHome": 0.2264,
+   "pDraw": 0.2698,
+   "pAway": 0.5039,
+   "xgHome": 1.08,
+   "xgAway": 1.7,
+   "url": "https://theopenmodel.com/match/athletic-club-vs-betis-2026-12-21/"
+  },
+  {
+   "date": "2026-12-21T20:45:00.000Z",
+   "league": "feed-portekiz-primeira-liga",
+   "round": "Scheduled",
+   "home": "FC Famalicao",
+   "away": "FC Porto",
+   "pHome": 0.414,
+   "pDraw": 0.2826,
+   "pAway": 0.3034,
+   "xgHome": 1.51,
+   "xgAway": 1.27,
+   "url": "https://theopenmodel.com/match/fc-famalicao-vs-fc-porto-2026-12-21/"
+  },
+  {
+   "date": "2026-12-22T18:45:00.000Z",
+   "league": "feed-portekiz-primeira-liga",
+   "round": "Scheduled",
+   "home": "Braga",
+   "away": "Académico de Viseu",
+   "pHome": 0.414,
+   "pDraw": 0.2826,
+   "pAway": 0.3034,
+   "xgHome": 1.51,
+   "xgAway": 1.27,
+   "url": "https://theopenmodel.com/match/braga-vs-academico-de-viseu-2026-12-22/"
+  },
+  {
+   "date": "2026-12-22T20:45:00.000Z",
+   "league": "feed-portekiz-primeira-liga",
+   "round": "Scheduled",
+   "home": "Sporting CP",
+   "away": "Estoril",
+   "pHome": 0.414,
+   "pDraw": 0.2826,
+   "pAway": 0.3034,
+   "xgHome": 1.51,
+   "xgAway": 1.27,
+   "url": "https://theopenmodel.com/match/sporting-cp-vs-estoril-2026-12-22/"
   },
   {
    "date": "2026-12-26T15:00:00+00:00",
