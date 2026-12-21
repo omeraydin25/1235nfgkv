@@ -15,13 +15,10 @@ const LEAGUES = [
   ["usa.1", "ABD MLS"], ["mex.1", "Meksika Liga MX"],
   ["bra.1", "Brezilya Serie A"], ["arg.1", "Arjantin Primera División"],
   ["aus.1", "Avustralya A-League"], ["jpn.1", "Japonya J1 League"],
-["saudi.1", "Suudi Arabistan Pro League"],
-  ["gre.1", "Yunanistan Super League"], ["gre.cup", "Yunanistan Kupası"],
+["ksa.1", "Suudi Arabistan Pro League"],
   ["rou.1", "Romanya Liga I"], ["idn.1", "Endonezya Liga 1"],
   ["ind.1", "Hindistan Super League"], ["cyp.1", "Kıbrıs 1. Lig"],
-["por.2", "Portekiz Liga Portugal 2"],
   ["eng.3", "İngiltere League One"], ["eng.4", "İngiltere League Two"],
-  ["jpn.emperor_cup", "Japonya İmparatorluk Kupası"],
   ["uefa.champions", "UEFA Şampiyonlar Ligi"], ["uefa.europa", "UEFA Avrupa Ligi"],
   ["uefa.europa.conf", "UEFA Konferans Ligi"],
   ["conmebol.libertadores", "Copa Libertadores"],
@@ -32,9 +29,6 @@ const LEAGUES = [
   ["ita.coppa_italia", "İtalya Kupası"],
   ["ger.dfb_pokal", "Almanya DFB-Pokal"],
   ["fra.coupe_de_france", "Fransa Kupası"],
-  ["tur.cup", "Türkiye Kupası"],
-  ["ned.knvb_beker", "Hollanda Kupası"],
-  ["por.taca_de_portugal", "Portekiz Kupası"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const now = new Date();
@@ -53,7 +47,7 @@ const aliases = {
   "AS Roma":"Roma", "FC Porto":"Porto",
 };
 try {
-  const csv = readFileSync("data/clubelo-latest.csv", "utf8").trim().split(/\\r?\\n/);
+  const csv = readFileSync("data/clubelo-latest.csv", "utf8").trim().split(/\r?\n/);
   for (const line of csv.slice(1)) {
     const fields = line.split(",");
     const club = fields[1];
