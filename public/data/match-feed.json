@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:43:04.225Z",
+  "updatedAt": "2026-12-21T12:52:28.359Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-21",
@@ -7,6 +7,41 @@
     "through": "2026-12-23"
   },
   "fixtures": [
+    {
+      "id": "espn:401925381",
+      "date": "2026-12-21T14:00:00.000Z",
+      "day": "2026-12-21",
+      "league": "Hindistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Mumbai City FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png"
+      },
+      "away": {
+        "name": "Inter Kashi",
+        "logo": null
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.09835992244208361,
+        "draw": 0.19227415541024664,
+        "away": 0.7093659221476698,
+        "xgHome": 0.5902750000000002,
+        "xgAway": 2.0097249999999995
+      },
+      "events": []
+    },
     {
       "id": "espn:401888220",
       "date": "2026-12-21T17:00:00.000Z",
@@ -218,6 +253,76 @@
       "events": []
     },
     {
+      "id": "espn:401925379",
+      "date": "2026-12-22T11:30:00.000Z",
+      "day": "2026-12-22",
+      "league": "Hindistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bengaluru FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png"
+      },
+      "away": {
+        "name": "Punjab FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401925378",
+      "date": "2026-12-22T14:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "Hindistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "FC GOA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png"
+      },
+      "away": {
+        "name": "Mohun Bagan Super Giant",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
       "id": "espn:401885363",
       "date": "2026-12-22T18:45:00.000Z",
       "day": "2026-12-22",
@@ -234,6 +339,41 @@
       "away": {
         "name": "Académico de Viseu",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880833",
+      "date": "2026-12-22T19:45:00.000Z",
+      "day": "2026-12-22",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Mansfield Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png"
+      },
+      "away": {
+        "name": "Leyton Orient",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
       },
       "score": {
         "home": 0,
@@ -286,6 +426,41 @@
         "xgAway": 1.18
       },
       "events": []
+    },
+    {
+      "id": "espn:401896717",
+      "date": "2026-12-23T18:00:00.000Z",
+      "day": "2026-12-23",
+      "league": "Yunanistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Olympiacos",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
+      },
+      "away": {
+        "name": "AEK Athens",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
     }
   ],
   "sourceErrors": [
@@ -295,6 +470,18 @@
     "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
