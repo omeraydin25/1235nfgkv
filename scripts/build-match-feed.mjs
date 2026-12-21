@@ -88,7 +88,7 @@ async function fetchLeague(slug,label,startDay,endDay){
     };
   }).filter(Boolean);
 }
-const days=Array.from({length:31},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
+const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
 const results=await Promise.allSettled(LEAGUES.map(([slug,label])=>fetchLeague(slug,label,days[0],through)));
 const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
