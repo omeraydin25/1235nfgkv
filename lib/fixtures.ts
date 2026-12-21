@@ -1,7 +1,7 @@
 // 2026-27 fixtures (API-Football) joined to our club records.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { LEAGUES, leagueClubs, type ClubRow, type League } from "./data";
+import { LEAGUES, leagueClubs, allClubs, slugify, type ClubRow, type League } from "./data";
 
 interface RawFixture {
   id: number; date: string; round: string;
@@ -22,6 +22,48 @@ export interface Fixture {
 }
 
 let cache: Fixture[] | null = null;
+
+interface FeedTeam { name: string; logo: string | null }
+interface FeedFixture {
+  id: string; date: string; day: string; league: string;
+  home: FeedTeam; away: FeedTeam;
+}
+interface MatchFeed { fixtures?: FeedFixture[] }
+
+function feedFixtures(): Fixture[] {
+  let feed: MatchFeed;
+  try {
+    feed = JSON.parse(readFileSync(join(process.cwd(), "public", "data", "match-feed.json"), "utf8"));
+  } catch {
+    return [];
+  }
+  const clubs = allClubs();
+  const compact = (s: string) => s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const known = (name: string): ClubRow | undefined => {
+    const key = compact(name);
+    return clubs.find(c => compact(c.club) === key)
+      ?? clubs.find(c => compact(c.club).includes(key) || key.includes(compact(c.club)));
+  };
+  const leagueFor = (name: string): League => {
+    const n = name.toLowerCase();
+    const existing = n.includes("premier") ? LEAGUES.find(l => l.slug === "premier-league")
+      : n.includes("la liga") ? LEAGUES.find(l => l.slug === "la-liga")
+      : n.includes("serie a") ? LEAGUES.find(l => l.slug === "serie-a")
+      : n.includes("bundesliga") ? LEAGUES.find(l => l.slug === "bundesliga")
+      : n.includes("ligue 1") ? LEAGUES.find(l => l.slug === "ligue-1") : undefined;
+    return existing ?? { slug: "feed-" + slugify(name), name, country: "INT", flag: "⚽", flagCode: "un" };
+  };
+  return (feed.fixtures ?? []).map((f) => {
+    const home = known(f.home.name) ?? { club: f.home.name, country: "INT", elo: 1600, slug: slugify(f.home.name), logo: f.home.logo ?? undefined };
+    const away = known(f.away.name) ?? { club: f.away.name, country: "INT", elo: 1600, slug: slugify(f.away.name), logo: f.away.logo ?? undefined };
+    return {
+      id: Number(f.id.replace(/\\D/g, "").slice(-9)) || Math.abs(slugify(f.home.name + f.away.name).split("").reduce((a, x) => a * 31 + x.charCodeAt(0) | 0, 7)),
+      slug: `${home.slug}-vs-${away.slug}-${f.date.slice(0, 10)}`,
+      date: f.date, round: "Scheduled", venue: null, city: null,
+      league: leagueFor(f.league), home, away,
+    };
+  });
+}
 
 export function allFixtures(): Fixture[] {
   if (cache) return cache;
