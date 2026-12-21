@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:52:28.359Z",
+  "updatedAt": "2026-12-21T12:58:21.999Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-21",
@@ -43,6 +43,41 @@
       "events": []
     },
     {
+      "id": "espn:401900900",
+      "date": "2026-12-21T14:45:00.000Z",
+      "day": "2026-12-21",
+      "league": "Suudi Arabistan Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Al Riyadh",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png"
+      },
+      "away": {
+        "name": "Al Hilal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
       "id": "espn:401888220",
       "date": "2026-12-21T17:00:00.000Z",
       "day": "2026-12-21",
@@ -59,6 +94,41 @@
       "away": {
         "name": "Kocaelispor",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6807249582515814,
+        "draw": 0.20338018399526273,
+        "away": 0.11589485775315583,
+        "xgHome": 1.9468437499999998,
+        "xgAway": 0.65315625
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401900903",
+      "date": "2026-12-21T17:00:00.000Z",
+      "day": "2026-12-21",
+      "league": "Suudi Arabistan Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Al Ittihad",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
+      },
+      "away": {
+        "name": "Al Shabab",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png"
       },
       "score": {
         "home": 0,
@@ -104,11 +174,11 @@
         "away": null
       },
       "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
+        "home": 0.04423766825180559,
+        "draw": 0.14539261391904465,
+        "away": 0.8103697178291497,
+        "xgHome": 0.3498753051937502,
+        "xgAway": 2.2501246948062494
       },
       "events": []
     },
@@ -139,11 +209,11 @@
         "away": null
       },
       "probabilities": {
-        "home": 0.5674201410763214,
-        "draw": 0.23836865030105428,
-        "away": 0.19421120862262428,
-        "xgHome": 1.7097999999999998,
-        "xgAway": 0.8902000000000001
+        "home": 0.8289067587464005,
+        "draw": 0.1353786773981844,
+        "away": 0.03571456385541513,
+        "xgHome": 2.29892477112625,
+        "xgAway": 0.3010752288737498
       },
       "events": []
     },
@@ -209,11 +279,11 @@
         "away": null
       },
       "probabilities": {
-        "home": 0.235404624229422,
-        "draw": 0.2497439633996456,
-        "away": 0.5148514123709323,
-        "xgHome": 0.9970875000000001,
-        "xgAway": 1.6029124999999997
+        "home": 0.331580014666613,
+        "draw": 0.2629392479440695,
+        "away": 0.40548073738931745,
+        "xgHome": 1.2210500000000004,
+        "xgAway": 1.3789499999999995
       },
       "events": []
     },
@@ -244,11 +314,11 @@
         "away": null
       },
       "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
+        "home": 0.16285771784752304,
+        "draw": 0.22677845214880077,
+        "away": 0.6103638300036762,
+        "xgHome": 0.8019329071,
+        "xgAway": 1.7980670928999998
       },
       "events": []
     },
@@ -349,11 +419,151 @@
         "away": null
       },
       "probabilities": {
+        "home": 0.5647596786157876,
+        "draw": 0.2390192560865641,
+        "away": 0.19622106529764827,
+        "xgHome": 1.7043695068287499,
+        "xgAway": 0.8956304931712499
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401936562",
+      "date": "2026-12-22T19:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "İngiltere EFL Trophy",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Barnet",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png"
+      },
+      "away": {
+        "name": "Leicester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
         "home": 0.4252548644121119,
         "draw": 0.2616594721094312,
         "away": 0.31308566347845695,
         "xgHome": 1.42,
         "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401936573",
+      "date": "2026-12-22T19:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "İngiltere EFL Trophy",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Luton Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png"
+      },
+      "away": {
+        "name": "Crystal Palace U21",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21033.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.1739839917679658,
+        "draw": 0.23121479406453024,
+        "away": 0.594801214167504,
+        "xgHome": 0.8340750000000001,
+        "xgAway": 1.7659249999999997
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401936575",
+      "date": "2026-12-22T19:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "İngiltere EFL Trophy",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Notts County",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
+      },
+      "away": {
+        "name": "Blackpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401936555",
+      "date": "2026-12-22T19:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "İngiltere EFL Trophy",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Wycombe Wanderers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
+      },
+      "away": {
+        "name": "Arsenal U21",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19299.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.02391996940756444,
+        "draw": 0.10951690639084113,
+        "away": 0.8665631242015944,
+        "xgHome": 0.25,
+        "xgAway": 2.5134250000000002
       },
       "events": []
     },
@@ -393,6 +603,41 @@
       "events": []
     },
     {
+      "id": "espn:401928184",
+      "date": "2026-12-22T20:00:00.000Z",
+      "day": "2026-12-22",
+      "league": "İtalya Süper Kupası",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+      },
+      "away": {
+        "name": "Lazio",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6835736550526863,
+        "draw": 0.20231699083477095,
+        "away": 0.11410935411254276,
+        "xgHome": 1.9530249999999993,
+        "xgAway": 0.6469750000000004
+      },
+      "events": []
+    },
+    {
       "id": "espn:401885358",
       "date": "2026-12-22T20:45:00.000Z",
       "day": "2026-12-22",
@@ -419,77 +664,30 @@
         "away": null
       },
       "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401896717",
-      "date": "2026-12-23T18:00:00.000Z",
-      "day": "2026-12-23",
-      "league": "Yunanistan Super League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Olympiacos",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
-      },
-      "away": {
-        "name": "AEK Athens",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
+        "home": 0.8580652926815492,
+        "draw": 0.11635677769607662,
+        "away": 0.025577929622374183,
+        "xgHome": 2.4378868713325,
+        "xgAway": 0.25
       },
       "events": []
     }
   ],
   "sourceErrors": [
-    "kor.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "kor.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "kor.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "saudi.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "gre.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ita.primavera.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.2: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "jpn.emperor_cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "tur.cup: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ned.knvb_beker: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ned.knvb_beker: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "ned.knvb_beker: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.taca_de_portugal: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.taca_de_portugal: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "por.taca_de_portugal: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+    "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "aze.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "aze.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "aze.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "tun.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "tun.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "tun.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "omn.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "omn.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "omn.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "alg.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "alg.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+    "alg.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
   ]
 }
