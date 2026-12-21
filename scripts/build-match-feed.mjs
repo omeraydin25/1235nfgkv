@@ -15,11 +15,11 @@ const LEAGUES = [
   ["usa.1", "ABD MLS"], ["mex.1", "Meksika Liga MX"],
   ["bra.1", "Brezilya Serie A"], ["arg.1", "Arjantin Primera División"],
   ["aus.1", "Avustralya A-League"], ["jpn.1", "Japonya J1 League"],
-  ["kor.1", "Güney Kore K League 1"], ["saudi.1", "Suudi Arabistan Pro League"],
+["saudi.1", "Suudi Arabistan Pro League"],
   ["gre.1", "Yunanistan Super League"], ["gre.cup", "Yunanistan Kupası"],
   ["rou.1", "Romanya Liga I"], ["idn.1", "Endonezya Liga 1"],
   ["ind.1", "Hindistan Super League"], ["cyp.1", "Kıbrıs 1. Lig"],
-  ["ita.primavera.1", "İtalya Primavera 1"], ["por.2", "Portekiz Liga Portugal 2"],
+["por.2", "Portekiz Liga Portugal 2"],
   ["eng.3", "İngiltere League One"], ["eng.4", "İngiltere League Two"],
   ["jpn.emperor_cup", "Japonya İmparatorluk Kupası"],
   ["uefa.champions", "UEFA Şampiyonlar Ligi"], ["uefa.europa", "UEFA Avrupa Ligi"],
@@ -44,11 +44,28 @@ const compact = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocal
 const read = (p,f) => {try{return JSON.parse(readFileSync(p,"utf8"))}catch{return f}};
 const roster = read("data/leagues-2026.json",{});
 const elo = new Map();
+const aliases = {
+  "Manchester City":"Man City", "Manchester United":"Man United",
+  "Athletic Club":"Bilbao", "Atletico Madrid":"Atletico",
+  "Real Betis":"Betis", "Real Sociedad":"Sociedad",
+  "Paris Saint-Germain":"Paris SG", "Bayern Munich":"Bayern",
+  "Borussia Dortmund":"Dortmund", "AC Milan":"Milan",
+  "AS Roma":"Roma", "FC Porto":"Porto",
+};
+try {
+  const csv = readFileSync("data/clubelo-latest.csv", "utf8").trim().split(/\\r?\\n/);
+  for (const line of csv.slice(1)) {
+    const fields = line.split(",");
+    const club = fields[1];
+    const rating = Number(fields[4]);
+    if (club && Number.isFinite(rating)) elo.set(compact(club), rating);
+  }
+} catch { /* Keep roster-based ratings if the global ClubElo file is unavailable. */ }
 for (const team of Object.values(roster).flat()) {
   if (team?.club && Number.isFinite(team.elo)) elo.set(compact(team.club),team.elo);
 }
 function teamElo(name) {
-  const key=compact(name);
+  const key=compact(aliases[name] || name);
   if(elo.has(key)) return elo.get(key);
   for(const [n,v] of elo) if(n.includes(key)||key.includes(n)) return v;
   return 1600;
@@ -107,7 +124,17 @@ async function fetchLeague(slug,label,day){
 const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
 const requests=LEAGUES.flatMap(([slug,label])=>days.map(day=>({slug,label,day})));
-const results=await Promise.allSettled(requests.map(({slug,label,day})=>fetchLeague(slug,label,day)));
+const results = new Array(requests.length);
+let cursor = 0;
+async function worker() {
+  while (cursor < requests.length) {
+    const index = cursor++;
+    const {slug,label,day} = requests[index];
+    try { results[index] = {status:"fulfilled", value:await fetchLeague(slug,label,day)}; }
+    catch (reason) { results[index] = {status:"rejected", reason}; }
+  }
+}
+await Promise.all(Array.from({length:8},()=>worker()));
 const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
 const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
 const unique=new Map();
