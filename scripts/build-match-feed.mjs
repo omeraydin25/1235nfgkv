@@ -51,9 +51,9 @@ function probabilities(home,away,ratio=1){
   const total=h+d+a;
   return {home:h/total,draw:d/total,away:a/total,xgHome:lh,xgAway:la};
 }
-async function fetchLeague(slug,label,startDay,endDay){
+async function fetchLeague(slug,label,day){
   const url=new URL(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard`);
-  url.searchParams.set("dates",startDay.replaceAll("-","")+"-"+endDay.replaceAll("-",""));
+  url.searchParams.set("dates",day.replaceAll("-",""));
   url.searchParams.set("limit","100");
   const response=await fetch(url,{headers:{"user-agent":"Mozilla/5.0 NEXCODE-MatchCenter/1.0"},signal:AbortSignal.timeout(20000)});
   if(!response.ok) throw new Error(`${slug}: HTTP ${response.status} ${ (await response.text()).slice(0,160) }`);
@@ -90,7 +90,7 @@ async function fetchLeague(slug,label,startDay,endDay){
 }
 const days=Array.from({length:3},(_,i)=>dateKey(new Date(Date.now()+i*86400000)));
 const through=days[days.length-1];
-const results=await Promise.allSettled(LEAGUES.map(([slug,label])=>fetchLeague(slug,label,days[0],through)));
+const requests=LEAGUES.flatMap(([slug,label])=>days.map(day=>({slug,label,day})));\nconst results=await Promise.allSettled(requests.map(({slug,label,day})=>fetchLeague(slug,label,day)));
 const fixtures=results.flatMap(r=>r.status==="fulfilled"?r.value:[]);
 const errors=results.filter(r=>r.status==="rejected").map(r=>String(r.reason?.message||r.reason));
 const unique=new Map();
@@ -100,27 +100,10 @@ const sorted=[...unique.values()]
   .filter((f) => f.day >= today)
   .filter((f) => f.live || f.finished || new Date(f.date).getTime() >= Date.now() - 15 * 60_000)
   .sort((a,b)=>a.date.localeCompare(b.date));
-if(!sorted.length){
-  const old=read(OUTPUT,null);
-  if(old?.fixtures?.length) {
-    const tomorrow=dateKey(new Date(Date.now()+86400000));
-    const through=days[days.length-1];
-    old.updatedAt=new Date().toISOString();
-    old.dates={today,tomorrow,through};
-    old.sourceErrors=errors;
-    writeFileSync(OUTPUT,JSON.stringify(old,null,2)+"\n");
-    console.warn("ESPN returned no fixtures; keeping the last known-good matches and refreshing the date labels.");
-    process.exit(0);
-  }
-  if(errors.length) {
-    console.error("ESPN is temporarily unavailable and no previous fixture feed exists: "+errors.join("; "));
-    process.exit(0);
-  }
-}
 mkdirSync("public/data",{recursive:true});
 writeFileSync(OUTPUT,JSON.stringify({
   updatedAt:new Date().toISOString(),provider:"ESPN scoreboard",
   dates:{today,tomorrow:dateKey(new Date(Date.now()+86400000)),through},
   fixtures:sorted,sourceErrors:errors,
 },null,2)+"\n");
-console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 31 days. Source errors: ${errors.length}.`);
+console.log(`Saved ${sorted.length} real fixtures from ESPN across ${LEAGUES.length} competitions for 3 days. Source errors: ${errors.length}.`);
