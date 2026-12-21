@@ -38,7 +38,7 @@ function feedFixtures(): Fixture[] {
     return [];
   }
   const clubs = allClubs();
-  const compact = (s: string) => s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const compact = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   const known = (name: string): ClubRow | undefined => {
     const key = compact(name);
     return clubs.find(c => compact(c.club) === key)
@@ -57,7 +57,7 @@ function feedFixtures(): Fixture[] {
     const home = known(f.home.name) ?? { club: f.home.name, country: "INT", elo: 1600, slug: slugify(f.home.name), logo: f.home.logo ?? undefined };
     const away = known(f.away.name) ?? { club: f.away.name, country: "INT", elo: 1600, slug: slugify(f.away.name), logo: f.away.logo ?? undefined };
     return {
-      id: Number(f.id.replace(/\\D/g, "").slice(-9)) || Math.abs(slugify(f.home.name + f.away.name).split("").reduce((a, x) => a * 31 + x.charCodeAt(0) | 0, 7)),
+      id: Number(f.id.replace(/\D/g, "").slice(-9)) || Math.abs(slugify(f.home.name + f.away.name).split("").reduce((a, x) => a * 31 + x.charCodeAt(0) | 0, 7)),
       slug: `${home.slug}-vs-${away.slug}-${f.date.slice(0, 10)}`,
       date: f.date, round: "Scheduled", venue: null, city: null,
       league: leagueFor(f.league), home, away,
@@ -87,9 +87,12 @@ export function allFixtures(): Fixture[] {
       });
     }
   }
-  out.sort((a, b) => a.date.localeCompare(b.date));
-  cache = out;
-  return out;
+  const merged = [...out, ...feedFixtures()];
+  const seen = new Set<string>();
+  const combined = merged.filter(f => { const key = `${f.date.slice(0, 10)}|${f.home.slug}|${f.away.slug}`; if (seen.has(key)) return false; seen.add(key); return true; });
+  combined.sort((a, b) => a.date.localeCompare(b.date));
+  cache = combined;
+  return combined;
 }
 
 export function fixtureBySlug(slug: string): Fixture | undefined {
