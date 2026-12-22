@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:42:27.228Z",
+  "updatedAt": "2026-12-22T17:00:45.034Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-22",
@@ -7,76 +7,6 @@
     "through": "2026-12-24"
   },
   "fixtures": [
-    {
-      "id": "espn:401925379",
-      "date": "2026-12-22T11:30:00.000Z",
-      "day": "2026-12-22",
-      "league": "Hindistan Super League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Bengaluru FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png"
-      },
-      "away": {
-        "name": "Punjab FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18894.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401925378",
-      "date": "2026-12-22T14:00:00.000Z",
-      "day": "2026-12-22",
-      "league": "Hindistan Super League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "FC GOA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png"
-      },
-      "away": {
-        "name": "Mohun Bagan Super Giant",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
     {
       "id": "espn:401885363",
       "date": "2026-12-22T18:45:00.000Z",
