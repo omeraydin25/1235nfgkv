@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:55:01.539Z",
+  "updatedAt": "2026-12-23T01:50:18.136Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-23",
@@ -8,7 +8,6 @@
   },
   "fixtures": [],
   "sourceErrors": [
-    "fetch failed",
     "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
