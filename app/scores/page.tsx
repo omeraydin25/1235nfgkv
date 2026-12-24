@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { portalFixtures, portalSnapshot } from "@/lib/portal";
 import { LiveScores } from "../components/LiveScores";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
+const dec24 = JSON.parse(readFileSync(join(process.cwd(), "data", "results-2026-12-24-manual.json"), "utf8")) as { date: string; results: { league: string; home: string; away: string; homeGoals: number; awayGoals: number; status: string }[] };
 
 // This page used to promise live, self-updating scores. Since the site moved to static
 // hosting the underlying feed is rebuilt once a day, so that promise was false — and a
@@ -28,6 +32,16 @@ export default function ScoresPage() {
         <Link href="/matches/">match centre</Link> has the upcoming ones, and the{" "}
         <Link href="/record/">track record</Link> scores them all.
       </p>
+      <section style={{ marginTop: 28 }}>
+        <h2>24 Aralık 2026 — tamamlanan maçlar</h2>
+        <p className="pagedesc">Kaynak fikstür/sonuç akışında tam zamanlı olarak işaretlenen maçlar. Bunlar canlı skor değildir; tamamlanmış sonuçlardır.</p>
+        <div className="panel" style={{ overflowX: "auto" }}>
+          <table className="data">
+            <thead><tr><th>Lig</th><th>Ev sahibi</th><th className="r">Skor</th><th>Deplasman</th><th>Durum</th></tr></thead>
+            <tbody>{dec24.results.map((r, i) => <tr key={`${r.home}-${i}`}><td>{r.league}</td><td>{r.home}</td><td className="num r"><b>{r.homeGoals}–{r.awayGoals}</b></td><td>{r.away}</td><td>MS</td></tr>)}</tbody>
+          </table>
+        </div>
+      </section>
       <LiveScores initial={initial} initialAsOf={initialAsOf} />
     </main>
   );
