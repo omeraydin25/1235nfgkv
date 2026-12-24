@@ -1,12 +1,1938 @@
 {
-  "updatedAt": "2026-12-23T20:49:21.231Z",
+  "updatedAt": "2026-12-24T00:58:22.029Z",
   "provider": "ESPN scoreboard",
   "dates": {
-    "today": "2026-12-23",
-    "tomorrow": "2026-12-24",
-    "through": "2026-12-25"
+    "today": "2026-12-24",
+    "tomorrow": "2026-12-25",
+    "through": "2026-12-26"
   },
-  "fixtures": [],
+  "fixtures": [
+    {
+      "id": "espn:401892116",
+      "date": "2026-12-26T08:40:00.000Z",
+      "day": "2026-12-26",
+      "league": "Avustralya A-League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Western Sydney Wanderers FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png"
+      },
+      "away": {
+        "name": "Newcastle Jets",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.1414892135418019,
+        "draw": 0.2171436577908846,
+        "away": 0.6413671286673135,
+        "xgHome": 0.7371875,
+        "xgAway": 1.8628125
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878737",
+      "date": "2026-12-26T12:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Aston Villa",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+      },
+      "away": {
+        "name": "Leeds United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5993747840808104,
+        "draw": 0.22993880952903822,
+        "away": 0.1706864063901515,
+        "xgHome": 1.7753499999999995,
+        "xgAway": 0.8246500000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880075",
+      "date": "2026-12-26T12:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bolton Wanderers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
+      },
+      "away": {
+        "name": "Burnley",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.18019455848427487,
+        "draw": 0.23353216325440143,
+        "away": 0.5862732782613237,
+        "xgHome": 0.8516070251662503,
+        "xgAway": 1.7483929748337497
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879681",
+      "date": "2026-12-26T12:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Sheffield United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
+      },
+      "away": {
+        "name": "Middlesbrough",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3671984738412399,
+        "draw": 0.26391830980777153,
+        "away": 0.3688832163509886,
+        "xgHome": 1.29820205689375,
+        "xgAway": 1.3017979431062499
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878906",
+      "date": "2026-12-26T12:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "Belçika Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Club Brugge",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+      },
+      "away": {
+        "name": "Royal Charleroi SC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3616.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.7683722205985712,
+        "draw": 0.16640258938571956,
+        "away": 0.0652251900157092,
+        "xgHome": 2.1457700958225,
+        "xgAway": 0.45422990417749987
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879197",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Everton",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+      },
+      "away": {
+        "name": "Sunderland",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5203464625032226,
+        "draw": 0.24870222891395571,
+        "away": 0.2309513085828217,
+        "xgHome": 1.6140625,
+        "xgAway": 0.9859374999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878734",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Fulham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3854379777101082,
+        "draw": 0.2637044788488762,
+        "away": 0.3508575434410157,
+        "xgHome": 1.3369124999999997,
+        "xgAway": 1.2630875000000001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879196",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Ipswich Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "away": {
+        "name": "Brentford",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.18132733239125,
+        "draw": 0.23394300720066052,
+        "away": 0.5847296604080895,
+        "xgHome": 0.8547750000000003,
+        "xgAway": 1.7452249999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878731",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Tottenham Hotspur",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      },
+      "away": {
+        "name": "AFC Bournemouth",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.29879932873088344,
+        "draw": 0.2602876919299377,
+        "away": 0.44091297933917883,
+        "xgHome": 1.1477374999999999,
+        "xgAway": 1.4522625
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880076",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Blackburn Rovers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
+      },
+      "away": {
+        "name": "Birmingham City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.40615816224552265,
+        "draw": 0.2629039224321691,
+        "away": 0.3309379153223082,
+        "xgHome": 1.380362762435,
+        "xgAway": 1.219637237565
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880074",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Cardiff City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+      },
+      "away": {
+        "name": "Millwall",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.24859695930605835,
+        "draw": 0.25258309301510784,
+        "away": 0.49881994767883375,
+        "xgHome": 1.0296225891275,
+        "xgAway": 1.5703774108725
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880073",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Charlton Athletic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
+      },
+      "away": {
+        "name": "Southampton",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.19518611977598888,
+        "draw": 0.238685544250065,
+        "away": 0.5661283359739461,
+        "xgHome": 0.8928372344799996,
+        "xgAway": 1.7071627655200001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880072",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Lincoln City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
+      },
+      "away": {
+        "name": "West Bromwich Albion",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.02544210005636131,
+        "draw": 0.11579834615994065,
+        "away": 0.8587595537836981,
+        "xgHome": 0.25,
+        "xgAway": 2.4438878326424995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880071",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Portsmouth",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
+      },
+      "away": {
+        "name": "Watford",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4830404989512679,
+        "draw": 0.25508317455594387,
+        "away": 0.2618763264927884,
+        "xgHome": 1.5383168487737497,
+        "xgAway": 1.0616831512262501
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880070",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Preston North End",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
+      },
+      "away": {
+        "name": "Derby County",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.34321116944636676,
+        "draw": 0.26346866100798766,
+        "away": 0.3933201695456456,
+        "xgHome": 1.2464980315937497,
+        "xgAway": 1.3535019684062501
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880069",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Queens Park Rangers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
+      },
+      "away": {
+        "name": "Bristol City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4811518527978603,
+        "draw": 0.2553626137767855,
+        "away": 0.2634855334253542,
+        "xgHome": 1.5344753265299995,
+        "xgAway": 1.0655246734700003
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879680",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Stoke City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
+      },
+      "away": {
+        "name": "Wrexham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3243798656101659,
+        "draw": 0.2625059901615669,
+        "away": 0.4131141442282672,
+        "xgHome": 1.20515832517375,
+        "xgAway": 1.3948416748262498
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879679",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "West Ham United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
+      },
+      "away": {
+        "name": "Norwich City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.7136430655836271,
+        "draw": 0.19053563793982606,
+        "away": 0.09582129647654686,
+        "xgHome": 2.0192672882124993,
+        "xgAway": 0.5807327117875006
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879678",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Championship",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Wolverhampton Wanderers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
+      },
+      "away": {
+        "name": "Swansea City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5149828149313536,
+        "draw": 0.24971945917822513,
+        "away": 0.23529772589042133,
+        "xgHome": 1.6031791229274999,
+        "xgAway": 0.9968208770725001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878903",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "Belçika Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "KV Kortrijk",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5786.png"
+      },
+      "away": {
+        "name": "Cercle Brugge KSV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.027639218317110626,
+        "draw": 0.12479084175631333,
+        "away": 0.847569939926576,
+        "xgHome": 0.25,
+        "xgAway": 2.3505461425637497
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878302",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Celtic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
+      },
+      "away": {
+        "name": "Motherwell",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6836378184740333,
+        "draw": 0.2022929388734991,
+        "away": 0.11406924265246768,
+        "xgHome": 1.9531643981987497,
+        "xgAway": 0.6468356018012502
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878301",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Dundee",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png"
+      },
+      "away": {
+        "name": "St Mirren",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.45721821211955227,
+        "draw": 0.2585313340882504,
+        "away": 0.2842504537921972,
+        "xgHome": 1.4856764831524998,
+        "xgAway": 1.1143235168475
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878300",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Falkirk",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png"
+      },
+      "away": {
+        "name": "Dundee United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4021932735335285,
+        "draw": 0.26310198200266216,
+        "away": 0.3347047444638094,
+        "xgHome": 1.3720869598487497,
+        "xgAway": 1.2279130401512501
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878297",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "St Johnstone",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
+      },
+      "away": {
+        "name": "Aberdeen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3639935374157462,
+        "draw": 0.26390704339278614,
+        "away": 0.3720994191914677,
+        "xgHome": 1.2913493652487498,
+        "xgAway": 1.30865063475125
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880049",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bradford City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
+      },
+      "away": {
+        "name": "Stockport County",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880048",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Burton Albion",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png"
+      },
+      "away": {
+        "name": "Sheffield Wednesday",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880047",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Doncaster Rovers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png"
+      },
+      "away": {
+        "name": "Wigan Athletic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880046",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Huddersfield Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png"
+      },
+      "away": {
+        "name": "Blackpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880045",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Leicester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
+      },
+      "away": {
+        "name": "AFC Wimbledon",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880044",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Luton Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png"
+      },
+      "away": {
+        "name": "Bromley",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880043",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Mansfield Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png"
+      },
+      "away": {
+        "name": "Barnsley",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880042",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Milton Keynes Dons",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png"
+      },
+      "away": {
+        "name": "Leyton Orient",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880041",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Notts County",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
+      },
+      "away": {
+        "name": "Cambridge United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/351.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880040",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Oxford United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png"
+      },
+      "away": {
+        "name": "Plymouth Argyle",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880039",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Peterborough United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png"
+      },
+      "away": {
+        "name": "Wycombe Wanderers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880038",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League One",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Stevenage",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png"
+      },
+      "away": {
+        "name": "Reading",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880700",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Barnet",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png"
+      },
+      "away": {
+        "name": "Colchester United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880699",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bristol Rovers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png"
+      },
+      "away": {
+        "name": "Walsall",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880698",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Cheltenham Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png"
+      },
+      "away": {
+        "name": "Port Vale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880697",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Chesterfield",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png"
+      },
+      "away": {
+        "name": "Northampton Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880696",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Crawley Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png"
+      },
+      "away": {
+        "name": "Gillingham",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880695",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Exeter City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png"
+      },
+      "away": {
+        "name": "Newport County",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880694",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Fleetwood Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png"
+      },
+      "away": {
+        "name": "Crewe Alexandra",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880693",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Oldham Athletic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png"
+      },
+      "away": {
+        "name": "York City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880692",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Rotherham United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png"
+      },
+      "away": {
+        "name": "Rochdale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880691",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Salford City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png"
+      },
+      "away": {
+        "name": "Grimsby Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880690",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Shrewsbury Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png"
+      },
+      "away": {
+        "name": "Swindon Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401880689",
+      "date": "2026-12-26T15:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Tranmere Rovers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png"
+      },
+      "away": {
+        "name": "Accrington Stanley",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401899478",
+      "date": "2026-12-26T16:15:00.000Z",
+      "day": "2026-12-26",
+      "league": "İtalya Serie B",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "US Avellino",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png"
+      },
+      "away": {
+        "name": "Juve Stabia",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.36525550963575165,
+        "draw": 0.26391324706088753,
+        "away": 0.37083124330336076,
+        "xgHome": 1.2940495910662495,
+        "xgAway": 1.3059504089337504
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878902",
+      "date": "2026-12-26T17:15:00.000Z",
+      "day": "2026-12-26",
+      "league": "Belçika Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "OH Leuven",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5579.png"
+      },
+      "away": {
+        "name": "KVC Westerlo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/606.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.35261708320561197,
+        "draw": 0.2637463561193529,
+        "away": 0.3836365606750351,
+        "xgHome": 1.266890106185,
+        "xgAway": 1.333109893815
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878733",
+      "date": "2026-12-26T17:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Hull City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+      },
+      "away": {
+        "name": "Liverpool",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.041293843411687986,
+        "draw": 0.14204873706047735,
+        "away": 0.8166574195278347,
+        "xgHome": 0.3335375000000005,
+        "xgAway": 2.2664624999999994
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878298",
+      "date": "2026-12-26T17:45:00.000Z",
+      "day": "2026-12-26",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Kilmarnock",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png"
+      },
+      "away": {
+        "name": "Rangers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.1580314375681185,
+        "draw": 0.2247350622696301,
+        "away": 0.6172335001622514,
+        "xgHome": 0.7876754760562499,
+        "xgAway": 1.81232452394375
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878899",
+      "date": "2026-12-26T19:45:00.000Z",
+      "day": "2026-12-26",
+      "league": "Belçika Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "RAAL La Louvière",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131235.png"
+      },
+      "away": {
+        "name": "Waasland-Beveren",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13450.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4507609006570498,
+        "draw": 0.25926642072288597,
+        "away": 0.28997267862006415,
+        "xgHome": 1.47246313475125,
+        "xgAway": 1.1275368652487499
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878898",
+      "date": "2026-12-26T19:45:00.000Z",
+      "day": "2026-12-26",
+      "league": "Belçika Pro League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Standard Liege",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/559.png"
+      },
+      "away": {
+        "name": "Union St.-Gilloise",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.29471866832591104,
+        "draw": 0.25983234537192407,
+        "away": 0.44544898630216495,
+        "xgHome": 1.1384251251337498,
+        "xgAway": 1.46157487486625
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878732",
+      "date": "2026-12-26T20:00:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Newcastle United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+      },
+      "away": {
+        "name": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.251412284323757,
+        "draw": 0.2531424919405503,
+        "away": 0.4954452237356927,
+        "xgHome": 1.0364749999999998,
+        "xgAway": 1.5635250000000003
+      },
+      "events": []
+    }
+  ],
   "sourceErrors": [
     "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
     "egy.1: HTTP 400 {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
