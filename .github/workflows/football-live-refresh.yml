@@ -1,10 +1,11 @@
-name: Gerçek futbol maçlarını otomatik yenile
+name: Gerçek futbol maçlarını ve sonuçlarını otomatik yenile
 
 on:
   push:
     branches: [main]
     paths:
       - "scripts/build-match-feed.mjs"
+      - "scripts/fetch-results-free.mjs"
       - ".github/workflows/football-live-refresh.yml"
   schedule:
     - cron: "*/15 * * * *"
@@ -29,17 +30,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Gerçek maç sonuçlarını senkronize et
+        run: node scripts/fetch-results-free.mjs
       - name: Gerçek maç fikstürü, canlı skor ve tahminleri yenile
         run: node scripts/build-match-feed.mjs
-      - name: Maç verisini depoya kaydet
+      - name: Maç verilerini depoya kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/match-feed.json
+          git add data/results-2026.json public/data/match-feed.json
           if git diff --cached --quiet; then
             echo "Maç verisi değişmedi."
           else
-            git commit -m "Gerçek maç fikstürünü ve skorları güncelle"
+            git commit -m "Gerçek maç sonuçlarını ve fikstürü güncelle"
             git pull --rebase origin main
             git push
           fi
