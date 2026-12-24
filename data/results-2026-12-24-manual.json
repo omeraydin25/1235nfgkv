@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-24",
+  "source": "Match Terminal 24 December 2026 live results",
+  "results": [
+    {
+      "league": "Jamaica Premier League",
+      "home": "Waterhouse",
+      "away": "Humble Lions",
+      "homeGoals": 6,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Kulüplerarası hazırlık",
+      "home": "Venados FC",
+      "away": "Club America",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FT"
+    },
+    {
+      "league": "Kosta Rika Primera División",
+      "home": "LD Alajuelense",
+      "away": "CS Cartagines",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Endonezya Liga 1",
+      "home": "Pusamania Borneo",
+      "away": "Arema FC",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Azerbaycan Birinci Dasta",
+      "home": "Baku Sportinq",
+      "away": "Cəbrayıl",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FT"
+    },
+    {
+      "league": "Azerbaycan Birinci Dasta",
+      "home": "Karvan",
+      "away": "Səbail",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Türkiye Kupası",
+      "home": "Gaziantep FK",
+      "away": "Balıkesirspor",
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Türkiye Kupası",
+      "home": "Keçiörengücü",
+      "away": "Kocaelispor",
+      "homeGoals": 2,
+      "awayGoals": 4,
+      "status": "FT"
+    },
+    {
+      "league": "Tayland Thai League 1",
+      "home": "Pattani",
+      "away": "Chonburi FC",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FT"
+    },
+    {
+      "league": "Tayland Thai League 1",
+      "home": "Lamphun Warrior",
+      "away": "Ratchaburi",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "status": "FT"
+    },
+    {
+      "league": "İran Persian Gulf Pro League",
+      "home": "ZOB Ahan",
+      "away": "Kheybar Khorramabad",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FT"
+    },
+    {
+      "league": "İran Persian Gulf Pro League",
+      "home": "Fajr Sepasi",
+      "away": "Shams Azar Qazvin",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FT"
+    },
+    {
+      "league": "Suudi Arabistan 2. Lig",
+      "home": "Al Taraji",
+      "away": "Al Rayan",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "status": "FT"
+    },
+    {
+      "league": "Ürdün Ligi",
+      "home": "Al Jazeera",
+      "away": "Al Arabi",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "status": "FT"
+    },
+    {
+      "league": "Mısır 2. Lig",
+      "home": "El Entag EL Harby",
+      "away": "Masar",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Mısır 2. Lig",
+      "home": "Ismaily SC",
+      "away": "Team",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FT"
+    },
+    {
+      "league": "Mısır 2. Lig",
+      "home": "Haras El Hodood",
+      "away": "Maleyet Kafr El Zayiat",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "status": "FT"
+    },
+    {
+      "league": "Mısır 2. Lig",
+      "home": "La Viena FC",
+      "away": "Baladiyyat Al Mehalla",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "status": "FT"
+    },
+    {
+      "league": "Mısır 2. Lig",
+      "home": "Tanta SC",
+      "away": "Kahraba Ismailia",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FT"
+    },
+    {
+      "league": "BAE Pro League U23",
+      "home": "Bani Yas U23",
+      "away": "Ittihad Kalba U23",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "status": "FT"
+    }
+  ]
+}
