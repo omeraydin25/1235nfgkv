@@ -29,6 +29,7 @@ interface FeedFixture {
   home: FeedTeam; away: FeedTeam;
 }
 interface MatchFeed { fixtures?: FeedFixture[] }
+interface ManualMatchFeed { fixtures?: FeedFixture[] }
 
 function feedFixtures(): Fixture[] {
   let feed: MatchFeed;
@@ -37,6 +38,7 @@ function feedFixtures(): Fixture[] {
   } catch {
     return [];
   }
+  const manual = (() => { try { return JSON.parse(readFileSync(join(process.cwd(), "data", "manual-fixtures-2026.json"), "utf8")) as ManualMatchFeed; } catch { return { fixtures: [] }; } })();
   const clubs = allClubs();
   const compact = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   const known = (name: string): ClubRow | undefined => {
@@ -53,7 +55,8 @@ function feedFixtures(): Fixture[] {
       : n.includes("ligue 1") ? LEAGUES.find(l => l.slug === "ligue-1") : undefined;
     return existing ?? { slug: "feed-" + slugify(name), name, country: "INT", flag: "⚽", flagCode: "un" };
   };
-  return (feed.fixtures ?? []).map((f) => {
+  const sourceFixtures = [...(feed.fixtures ?? []), ...(manual.fixtures ?? [])];
+  return sourceFixtures.map((f) => {
     const home = known(f.home.name) ?? { club: f.home.name, country: "INT", elo: 1600, slug: slugify(f.home.name), logo: f.home.logo ?? undefined };
     const away = known(f.away.name) ?? { club: f.away.name, country: "INT", elo: 1600, slug: slugify(f.away.name), logo: f.away.logo ?? undefined };
     return {
