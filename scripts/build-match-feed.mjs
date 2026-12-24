@@ -34,6 +34,14 @@ const LEAGUES = [
   ["ita.coppa_italia", "İtalya Kupası"],
   ["ger.dfb_pokal", "Almanya DFB-Pokal"],
   ["fra.coupe_de_france", "Fransa Kupası"],
+  // Additional competitions missing from the previous feed (holiday fixtures included).
+  ["tur.cup", "Türkiye Kupası"],
+  ["irn.1", "İran Pro Lig"], ["irq.1", "Irak Stars League"],
+  ["jor.1", "Ürdün Pro Lig"], ["mar.1", "Fas Botola Pro"],
+  ["uae.1", "BAE Pro Lig"], ["isr.1", "İsrail Ligleri"],
+  ["alb.1", "Arnavutluk Superliga"], ["lby.1", "Libya Premier Lig"],
+  ["vnm.1", "Vietnam V-League"], ["bfa.1", "Burkina Faso Premier Lig"],
+  ["tan.1", "Tanzanya Premier Lig"], ["egy.2", "Mısır 2. Lig"],
 ];
 const dateKey = (d) => new Intl.DateTimeFormat("en-CA", {timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const now = new Date();
