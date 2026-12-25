@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T19:57:50.944Z",
+  "updatedAt": "2026-12-25T23:39:53.522Z",
   "provider": "ESPN scoreboard",
   "dates": {
-    "today": "2026-12-25",
-    "tomorrow": "2026-12-26",
-    "through": "2026-12-27"
+    "today": "2026-12-26",
+    "tomorrow": "2026-12-27",
+    "through": "2026-12-28"
   },
   "fixtures": [
     {
@@ -2629,6 +2629,146 @@
         "away": 0.6717664875575965,
         "xgHome": 0.6724999999999993,
         "xgAway": 1.9275000000000007
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401892113",
+      "date": "2026-12-28T08:00:00.000Z",
+      "day": "2026-12-28",
+      "league": "Avustralya A-League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Sydney FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5327.png"
+      },
+      "away": {
+        "name": "Macarthur FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885354",
+      "date": "2026-12-28T18:00:00.000Z",
+      "day": "2026-12-28",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Maritimo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
+      },
+      "away": {
+        "name": "Braga",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.09034696363073895,
+        "draw": 0.1866633662177763,
+        "away": 0.7229896701514847,
+        "xgHome": 0.5597271423537497,
+        "xgAway": 2.0402728576462503
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885355",
+      "date": "2026-12-28T18:45:00.000Z",
+      "day": "2026-12-28",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Gil Vicente",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png"
+      },
+      "away": {
+        "name": "Arouca",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.43522213055964093,
+        "draw": 0.2608223274563272,
+        "away": 0.3039555419840319,
+        "xgHome": 1.4405587768662502,
+        "xgAway": 1.1594412231337496
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885352",
+      "date": "2026-12-28T20:45:00.000Z",
+      "day": "2026-12-28",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "FC Porto",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+      },
+      "away": {
+        "name": "C.D. Nacional",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.8583531249013555,
+        "draw": 0.11612526678340714,
+        "away": 0.025521608315237292,
+        "xgHome": 2.4403712615849997,
+        "xgAway": 0.25
       },
       "events": []
     }
