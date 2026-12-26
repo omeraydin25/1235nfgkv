@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:24:06.976Z",
+  "updatedAt": "2026-12-26T16:31:04.514Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-26",
@@ -8,243 +8,13 @@
   },
   "fixtures": [
     {
-      "id": "espn:401892116",
-      "date": "2026-12-26T08:40:00.000Z",
-      "day": "2026-12-26",
-      "league": "Avustralya A-League",
-      "status": "STATUS_SECOND_HALF",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Western Sydney Wanderers FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png"
-      },
-      "away": {
-        "name": "Newcastle Jets",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
-      },
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.1414892135418019,
-        "draw": 0.2171436577908846,
-        "away": 0.6413671286673135,
-        "xgHome": 0.7371875,
-        "xgAway": 1.8628125
-      },
-      "events": [
-        {
-          "minute": 4,
-          "type": "Goal",
-          "player": "Brandon Borrello",
-          "team": ""
-        },
-        {
-          "minute": 12,
-          "type": "Own Goal",
-          "player": "German Ferreyra",
-          "team": ""
-        },
-        {
-          "minute": 29,
-          "type": "Yellow Card",
-          "player": "Miguel Di Pizio",
-          "team": ""
-        },
-        {
-          "minute": 32,
-          "type": "Yellow Card",
-          "player": "Joe Shaughnessy",
-          "team": ""
-        },
-        {
-          "minute": 42,
-          "type": "Goal",
-          "player": "Brandon Borrello",
-          "team": ""
-        },
-        {
-          "minute": 47,
-          "type": "Yellow Card",
-          "player": "Alexander Badolato",
-          "team": ""
-        },
-        {
-          "minute": 49,
-          "type": "Yellow Card",
-          "player": "Dylan Scicluna",
-          "team": ""
-        },
-        {
-          "minute": 74,
-          "type": "Goal",
-          "player": "Joe Lolley",
-          "team": ""
-        },
-        {
-          "minute": 85,
-          "type": "Goal",
-          "player": "William Gillion",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401878737",
-      "date": "2026-12-26T12:30:00.000Z",
-      "day": "2026-12-26",
-      "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Aston Villa",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-      },
-      "away": {
-        "name": "Leeds United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.5993747840808104,
-        "draw": 0.22993880952903822,
-        "away": 0.1706864063901515,
-        "xgHome": 1.7753499999999995,
-        "xgAway": 0.8246500000000002
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401880075",
-      "date": "2026-12-26T12:30:00.000Z",
-      "day": "2026-12-26",
-      "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Bolton Wanderers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
-      },
-      "away": {
-        "name": "Burnley",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.18019455848427487,
-        "draw": 0.23353216325440143,
-        "away": 0.5862732782613237,
-        "xgHome": 0.8516070251662503,
-        "xgAway": 1.7483929748337497
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401879681",
-      "date": "2026-12-26T12:30:00.000Z",
-      "day": "2026-12-26",
-      "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Sheffield United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
-      },
-      "away": {
-        "name": "Middlesbrough",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.3671984738412399,
-        "draw": 0.26391830980777153,
-        "away": 0.3688832163509886,
-        "xgHome": 1.29820205689375,
-        "xgAway": 1.3017979431062499
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401878906",
-      "date": "2026-12-26T12:30:00.000Z",
-      "day": "2026-12-26",
-      "league": "Belçika Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Club Brugge",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
-      },
-      "away": {
-        "name": "Royal Charleroi SC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3616.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.7683722205985712,
-        "draw": 0.16640258938571956,
-        "away": 0.0652251900157092,
-        "xgHome": 2.1457700958225,
-        "xgAway": 0.45422990417749987
-      },
-      "events": []
-    },
-    {
       "id": "espn:401879197",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -257,7 +27,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -270,16 +40,53 @@
         "xgHome": 1.6140625,
         "xgAway": 0.9859374999999999
       },
-      "events": []
+      "events": [
+        {
+          "minute": 31,
+          "type": "Yellow Card",
+          "player": "Jack Grealish",
+          "team": ""
+        },
+        {
+          "minute": 37,
+          "type": "Yellow Card",
+          "player": "Nilson Angulo",
+          "team": ""
+        },
+        {
+          "minute": 41,
+          "type": "Goal",
+          "player": "Nilson Angulo",
+          "team": ""
+        },
+        {
+          "minute": 58,
+          "type": "Yellow Card",
+          "player": "Trai Hume",
+          "team": ""
+        },
+        {
+          "minute": 62,
+          "type": "Yellow Card",
+          "player": "Jake O'Brien",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Goal",
+          "player": "Noah Sadiki",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878734",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -292,7 +99,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 3
       },
       "halfTime": {
         "home": null,
@@ -305,16 +112,53 @@
         "xgHome": 1.3369124999999997,
         "xgAway": 1.2630875000000001
       },
-      "events": []
+      "events": [
+        {
+          "minute": 6,
+          "type": "Goal",
+          "player": "Jack Hinshelwood",
+          "team": ""
+        },
+        {
+          "minute": 33,
+          "type": "Yellow Card",
+          "player": "Diego Gómez",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Yellow Card",
+          "player": "Rodrigo Muniz",
+          "team": ""
+        },
+        {
+          "minute": 50,
+          "type": "Goal",
+          "player": "Jack Hinshelwood",
+          "team": ""
+        },
+        {
+          "minute": 57,
+          "type": "Goal - Volley",
+          "player": "Charalambos Kostoulas",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Yellow Card",
+          "player": "Chema Andrés",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401879196",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -340,16 +184,23 @@
         "xgHome": 0.8547750000000003,
         "xgAway": 1.7452249999999996
       },
-      "events": []
+      "events": [
+        {
+          "minute": 3,
+          "type": "Yellow Card",
+          "player": "Leif Davis",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878731",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -361,7 +212,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "halfTime": {
@@ -375,16 +226,35 @@
         "xgHome": 1.1477374999999999,
         "xgAway": 1.4522625
       },
-      "events": []
+      "events": [
+        {
+          "minute": 12,
+          "type": "Goal",
+          "player": "James Maddison",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Yellow Card",
+          "player": "Sandro Tonali",
+          "team": ""
+        },
+        {
+          "minute": 61,
+          "type": "Yellow Card",
+          "player": "Adrien Truffert",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880076",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -397,7 +267,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -410,16 +280,53 @@
         "xgHome": 1.380362762435,
         "xgAway": 1.219637237565
       },
-      "events": []
+      "events": [
+        {
+          "minute": 28,
+          "type": "Yellow Card",
+          "player": "Bright Osayi-Samuel",
+          "team": ""
+        },
+        {
+          "minute": 34,
+          "type": "Yellow Card",
+          "player": "Jay Stansfield",
+          "team": ""
+        },
+        {
+          "minute": 36,
+          "type": "Yellow Card",
+          "player": "Jhon Solís",
+          "team": ""
+        },
+        {
+          "minute": 39,
+          "type": "Goal",
+          "player": "Carlos Vicente",
+          "team": ""
+        },
+        {
+          "minute": 43,
+          "type": "Yellow Card",
+          "player": "Tomoki Iwata",
+          "team": ""
+        },
+        {
+          "minute": 44,
+          "type": "Yellow Card",
+          "player": "Christoph Klarer",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880074",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -432,7 +339,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -445,16 +352,23 @@
         "xgHome": 1.0296225891275,
         "xgAway": 1.5703774108725
       },
-      "events": []
+      "events": [
+        {
+          "minute": 18,
+          "type": "Goal - Volley",
+          "player": "Mathis Servais",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880073",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -466,8 +380,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -480,16 +394,59 @@
         "xgHome": 0.8928372344799996,
         "xgAway": 1.7071627655200001
       },
-      "events": []
+      "events": [
+        {
+          "minute": 22,
+          "type": "Yellow Card",
+          "player": "Keven Schlotterbeck",
+          "team": ""
+        },
+        {
+          "minute": 24,
+          "type": "Goal",
+          "player": "Matthew Godden",
+          "team": ""
+        },
+        {
+          "minute": 45,
+          "type": "Goal",
+          "player": "Finn Azaz",
+          "team": ""
+        },
+        {
+          "minute": 56,
+          "type": "Yellow Card",
+          "player": "Cameron Bragg",
+          "team": ""
+        },
+        {
+          "minute": 64,
+          "type": "Goal - Header",
+          "player": "Matthew Godden",
+          "team": ""
+        },
+        {
+          "minute": 66,
+          "type": "Yellow Card",
+          "player": "Lloyd Jones",
+          "team": ""
+        },
+        {
+          "minute": 68,
+          "type": "Yellow Card",
+          "player": "Ryan Manning",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880072",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -515,16 +472,41 @@
         "xgHome": 0.25,
         "xgAway": 2.4438878326424995
       },
-      "events": []
+      "events": [
+        {
+          "minute": 24,
+          "type": "Yellow Card",
+          "player": "Tammer Bany",
+          "team": ""
+        },
+        {
+          "minute": 39,
+          "type": "Yellow Card",
+          "player": "Felix Horn Myhre",
+          "team": ""
+        },
+        {
+          "minute": 41,
+          "type": "Yellow Card",
+          "player": "Andrei Coubis",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Yellow Card",
+          "player": "Rabby Nzingoula",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880071",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -536,8 +518,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 3,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -550,16 +532,77 @@
         "xgHome": 1.5383168487737497,
         "xgAway": 1.0616831512262501
       },
-      "events": []
+      "events": [
+        {
+          "minute": 8,
+          "type": "Goal",
+          "player": "Odin Bailey",
+          "team": ""
+        },
+        {
+          "minute": 11,
+          "type": "Goal",
+          "player": "Zak Swanson",
+          "team": ""
+        },
+        {
+          "minute": 16,
+          "type": "Yellow Card",
+          "player": "Iyad Mohamed",
+          "team": ""
+        },
+        {
+          "minute": 30,
+          "type": "Yellow Card",
+          "player": "Myron Boadu",
+          "team": ""
+        },
+        {
+          "minute": 44,
+          "type": "Goal",
+          "player": "Tyrese Shade",
+          "team": ""
+        },
+        {
+          "minute": 45,
+          "type": "Goal",
+          "player": "Iker Bravo",
+          "team": ""
+        },
+        {
+          "minute": 48,
+          "type": "Goal",
+          "player": "Myron Boadu",
+          "team": ""
+        },
+        {
+          "minute": 51,
+          "type": "Yellow Card",
+          "player": "Iker Bravo",
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Yellow Card",
+          "player": "Branimir Mlacic",
+          "team": ""
+        },
+        {
+          "minute": 56,
+          "type": "Yellow Card",
+          "player": "Edoardo Bove",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880070",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -585,16 +628,23 @@
         "xgHome": 1.2464980315937497,
         "xgAway": 1.3535019684062501
       },
-      "events": []
+      "events": [
+        {
+          "minute": 54,
+          "type": "Yellow Card",
+          "player": "Eiran Cashin",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880069",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -620,16 +670,29 @@
         "xgHome": 1.5344753265299995,
         "xgAway": 1.0655246734700003
       },
-      "events": []
+      "events": [
+        {
+          "minute": 66,
+          "type": "Yellow Card",
+          "player": "Jason Knight",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Yellow Card",
+          "player": "Glen Kamara",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401879680",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -641,8 +704,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -655,16 +718,35 @@
         "xgHome": 1.20515832517375,
         "xgAway": 1.3948416748262498
       },
-      "events": []
+      "events": [
+        {
+          "minute": 36,
+          "type": "Goal",
+          "player": "Nathan Broadhead",
+          "team": ""
+        },
+        {
+          "minute": 42,
+          "type": "Goal",
+          "player": "Jacques Ekomie",
+          "team": ""
+        },
+        {
+          "minute": 59,
+          "type": "Goal",
+          "player": "Million Manhoef",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401879679",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -676,8 +758,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -690,16 +772,47 @@
         "xgHome": 2.0192672882124993,
         "xgAway": 0.5807327117875006
       },
-      "events": []
+      "events": [
+        {
+          "minute": 22,
+          "type": "Goal - Header",
+          "player": "Valentín Castellanos",
+          "team": ""
+        },
+        {
+          "minute": 26,
+          "type": "Yellow Card",
+          "player": "Morato",
+          "team": ""
+        },
+        {
+          "minute": 36,
+          "type": "Goal",
+          "player": "Anthony Musaba",
+          "team": ""
+        },
+        {
+          "minute": 48,
+          "type": "Yellow Card",
+          "player": "Harry Darling",
+          "team": ""
+        },
+        {
+          "minute": 65,
+          "type": "Yellow Card",
+          "player": "Andre Brooks",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401879678",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -711,8 +824,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -725,16 +838,59 @@
         "xgHome": 1.6031791229274999,
         "xgAway": 0.9968208770725001
       },
-      "events": []
+      "events": [
+        {
+          "minute": 20,
+          "type": "Yellow Card",
+          "player": "Eom Ji-Sung",
+          "team": ""
+        },
+        {
+          "minute": 23,
+          "type": "Goal",
+          "player": "Adam Armstrong",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Yellow Card",
+          "player": "Ross Stewart",
+          "team": ""
+        },
+        {
+          "minute": 50,
+          "type": "Yellow Card",
+          "player": "Hugo Bueno",
+          "team": ""
+        },
+        {
+          "minute": 51,
+          "type": "Yellow Card",
+          "player": "Melker Widell",
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Yellow Card",
+          "player": "Adam Armstrong",
+          "team": ""
+        },
+        {
+          "minute": 72,
+          "type": "Goal - Header",
+          "player": "Ross Stewart",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878903",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "Belçika Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -747,7 +903,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -760,16 +916,53 @@
         "xgHome": 0.25,
         "xgAway": 2.3505461425637497
       },
-      "events": []
+      "events": [
+        {
+          "minute": 20,
+          "type": "Yellow Card",
+          "player": "Geoffrey Kondo",
+          "team": ""
+        },
+        {
+          "minute": 40,
+          "type": "Yellow Card",
+          "player": "Gary Magnée",
+          "team": ""
+        },
+        {
+          "minute": 40,
+          "type": "Yellow Card",
+          "player": "Matthew Anderson",
+          "team": ""
+        },
+        {
+          "minute": 40,
+          "type": "Yellow Card",
+          "player": null,
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Yellow Card",
+          "player": "Axel Drouhin",
+          "team": ""
+        },
+        {
+          "minute": 63,
+          "type": "Goal",
+          "player": "Babatunde Akinsola",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878302",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İskoçya Premiership",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -802,9 +995,9 @@
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İskoçya Premiership",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -816,8 +1009,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -830,16 +1023,53 @@
         "xgHome": 1.4856764831524998,
         "xgAway": 1.1143235168475
       },
-      "events": []
+      "events": [
+        {
+          "minute": 39,
+          "type": "Own Goal",
+          "player": "Ashley Hay",
+          "team": ""
+        },
+        {
+          "minute": 44,
+          "type": "Yellow Card",
+          "player": "Paul Nsio",
+          "team": ""
+        },
+        {
+          "minute": 45,
+          "type": "Goal",
+          "player": "Joe Westley",
+          "team": ""
+        },
+        {
+          "minute": 48,
+          "type": "Yellow Card",
+          "player": "Jake Young",
+          "team": ""
+        },
+        {
+          "minute": 53,
+          "type": "Yellow Card",
+          "player": "Calvin Ramsay",
+          "team": ""
+        },
+        {
+          "minute": 62,
+          "type": "Goal",
+          "player": "Ashley Hay",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878300",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İskoçya Premiership",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -852,7 +1082,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -865,16 +1095,41 @@
         "xgHome": 1.3720869598487497,
         "xgAway": 1.2279130401512501
       },
-      "events": []
+      "events": [
+        {
+          "minute": 30,
+          "type": "Goal",
+          "player": "Bert Esselink",
+          "team": ""
+        },
+        {
+          "minute": 45,
+          "type": "Yellow Card",
+          "player": "Jesse Randall",
+          "team": ""
+        },
+        {
+          "minute": 50,
+          "type": "Yellow Card",
+          "player": "Kevin Ciubotaru",
+          "team": ""
+        },
+        {
+          "minute": 64,
+          "type": "Yellow Card",
+          "player": "Joshua Rawlins",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401878297",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İskoçya Premiership",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -886,8 +1141,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -900,16 +1155,53 @@
         "xgHome": 1.2913493652487498,
         "xgAway": 1.30865063475125
       },
-      "events": []
+      "events": [
+        {
+          "minute": 6,
+          "type": "Goal",
+          "player": "Kevin Nisbet",
+          "team": ""
+        },
+        {
+          "minute": 10,
+          "type": "Own Goal",
+          "player": "Mats Knoester",
+          "team": ""
+        },
+        {
+          "minute": 34,
+          "type": "Goal",
+          "player": "Cheick Diabaté",
+          "team": ""
+        },
+        {
+          "minute": 43,
+          "type": "Yellow Card",
+          "player": "Josh Fowler",
+          "team": ""
+        },
+        {
+          "minute": 45,
+          "type": "Yellow Card",
+          "player": "Jason Holt",
+          "team": ""
+        },
+        {
+          "minute": 61,
+          "type": "Goal",
+          "player": "Tony Yogane",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880049",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -922,7 +1214,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -935,16 +1227,35 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 20,
+          "type": "Goal",
+          "player": "Ryan Glover",
+          "team": ""
+        },
+        {
+          "minute": 25,
+          "type": "Goal",
+          "player": "Kyle Wootton",
+          "team": ""
+        },
+        {
+          "minute": 67,
+          "type": "Yellow Card",
+          "player": "Callum Connolly",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880048",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -956,7 +1267,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png"
       },
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "halfTime": {
@@ -970,16 +1281,41 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 31,
+          "type": "Yellow Card",
+          "player": "Jordi Liongola",
+          "team": ""
+        },
+        {
+          "minute": 46,
+          "type": "Yellow Card",
+          "player": "Barry Bannan",
+          "team": ""
+        },
+        {
+          "minute": 61,
+          "type": "Yellow Card",
+          "player": "George Evans",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Goal",
+          "player": "Gbemi Kingslyn Arubi",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880047",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -991,7 +1327,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png"
       },
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "halfTime": {
@@ -1005,16 +1341,41 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 19,
+          "type": "Yellow Card",
+          "player": "Matty Pearson",
+          "team": ""
+        },
+        {
+          "minute": 27,
+          "type": "Goal",
+          "player": "Alfie May",
+          "team": ""
+        },
+        {
+          "minute": 43,
+          "type": "Yellow Card",
+          "player": "Fraser Murray",
+          "team": ""
+        },
+        {
+          "minute": 58,
+          "type": "Yellow Card",
+          "player": "Tommi O'Reilly",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880046",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1027,7 +1388,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1040,16 +1401,35 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 19,
+          "type": "Goal",
+          "player": "Jerry Yates",
+          "team": ""
+        },
+        {
+          "minute": 26,
+          "type": "Yellow Card",
+          "player": "Jerry Yates",
+          "team": ""
+        },
+        {
+          "minute": 34,
+          "type": "Yellow Card",
+          "player": "Joseph Taylor",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880045",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1061,8 +1441,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1075,16 +1455,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 49,
+          "type": "Yellow Card",
+          "player": "Andy Yiadom",
+          "team": ""
+        },
+        {
+          "minute": 56,
+          "type": "Yellow Card",
+          "player": "Harry Souttar",
+          "team": ""
+        },
+        {
+          "minute": 58,
+          "type": "Penalty - Scored",
+          "player": "Myles Hippolyte",
+          "team": ""
+        },
+        {
+          "minute": 64,
+          "type": "Goal",
+          "player": "Conor Chaplin",
+          "team": ""
+        },
+        {
+          "minute": 66,
+          "type": "Yellow Card",
+          "player": "Ollie Harrison",
+          "team": ""
+        },
+        {
+          "minute": 67,
+          "type": "Goal",
+          "player": "Emil Riis Jakobsen",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880044",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1096,7 +1513,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png"
       },
       "score": {
-        "home": 0,
+        "home": 5,
         "away": 0
       },
       "halfTime": {
@@ -1110,16 +1527,65 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 4,
+          "type": "Goal",
+          "player": "Nahki Wells",
+          "team": ""
+        },
+        {
+          "minute": 10,
+          "type": "Yellow Card",
+          "player": "George Saville",
+          "team": ""
+        },
+        {
+          "minute": 14,
+          "type": "Yellow Card",
+          "player": "Daniel Gore",
+          "team": ""
+        },
+        {
+          "minute": 26,
+          "type": "Own Goal",
+          "player": "Kamil Conteh",
+          "team": ""
+        },
+        {
+          "minute": 37,
+          "type": "Yellow Card",
+          "player": "Mitchell Pinnock",
+          "team": ""
+        },
+        {
+          "minute": 49,
+          "type": "Goal",
+          "player": "Callum Marshall",
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Goal",
+          "player": "Nahki Wells",
+          "team": ""
+        },
+        {
+          "minute": 66,
+          "type": "Penalty - Scored",
+          "player": "Shayden Morris",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880043",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1132,7 +1598,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -1145,16 +1611,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 25,
+          "type": "Yellow Card",
+          "player": "Stephen McLaughlin",
+          "team": ""
+        },
+        {
+          "minute": 36,
+          "type": "Yellow Card",
+          "player": "Jubril Adesope Okedina",
+          "team": ""
+        },
+        {
+          "minute": 47,
+          "type": "Yellow Card",
+          "player": "Baily Cargill",
+          "team": ""
+        },
+        {
+          "minute": 51,
+          "type": "Yellow Card",
+          "player": "Patrick Kelly",
+          "team": ""
+        },
+        {
+          "minute": 55,
+          "type": "Goal",
+          "player": "Ben Touré",
+          "team": ""
+        },
+        {
+          "minute": 71,
+          "type": "Goal",
+          "player": "Patrick Kelly",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880042",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1166,8 +1669,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1180,16 +1683,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 5,
+          "type": "Yellow Card",
+          "player": "Alfie Gilchrist",
+          "team": ""
+        },
+        {
+          "minute": 25,
+          "type": "Goal",
+          "player": "Idris El Mizouni",
+          "team": ""
+        },
+        {
+          "minute": 29,
+          "type": "Yellow Card",
+          "player": "Jaze Kabia",
+          "team": ""
+        },
+        {
+          "minute": 42,
+          "type": "Goal",
+          "player": "Callum Paterson",
+          "team": ""
+        },
+        {
+          "minute": 49,
+          "type": "Goal",
+          "player": "Aaron Collins",
+          "team": ""
+        },
+        {
+          "minute": 58,
+          "type": "Yellow Card",
+          "player": "Jack Sanders",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880041",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1201,7 +1741,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/351.png"
       },
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "halfTime": {
@@ -1215,16 +1755,47 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 30,
+          "type": "Yellow Card",
+          "player": "James Gibbons",
+          "team": ""
+        },
+        {
+          "minute": 37,
+          "type": "Own Goal",
+          "player": "Liam Bennett",
+          "team": ""
+        },
+        {
+          "minute": 38,
+          "type": "Yellow Card",
+          "player": "Callum Perry",
+          "team": ""
+        },
+        {
+          "minute": 55,
+          "type": "Goal",
+          "player": "Conor Grant",
+          "team": ""
+        },
+        {
+          "minute": 61,
+          "type": "Yellow Card",
+          "player": "Kelland Watts",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880040",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1237,7 +1808,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1250,16 +1821,35 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 3,
+          "type": "Yellow Card",
+          "player": "Aribim Pepple",
+          "team": ""
+        },
+        {
+          "minute": 40,
+          "type": "Goal",
+          "player": "Harvey White",
+          "team": ""
+        },
+        {
+          "minute": 67,
+          "type": "Yellow Card",
+          "player": "Alex Hartridge",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880039",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1271,8 +1861,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1285,16 +1875,47 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 6,
+          "type": "Goal",
+          "player": "Owura Edwards",
+          "team": ""
+        },
+        {
+          "minute": 15,
+          "type": "Yellow Card",
+          "player": "Daniel Harvie",
+          "team": ""
+        },
+        {
+          "minute": 26,
+          "type": "Goal",
+          "player": "Harry Leonard",
+          "team": ""
+        },
+        {
+          "minute": 58,
+          "type": "Goal",
+          "player": "Fred Onyedinma",
+          "team": ""
+        },
+        {
+          "minute": 66,
+          "type": "Yellow Card",
+          "player": "Aaron Morley",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880038",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League One",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1307,7 +1928,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -1320,16 +1941,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 39,
+          "type": "Yellow Card",
+          "player": "Liam Fraser",
+          "team": ""
+        },
+        {
+          "minute": 41,
+          "type": "Yellow Card",
+          "player": "Paudie O'Conner",
+          "team": ""
+        },
+        {
+          "minute": 41,
+          "type": "Yellow Card",
+          "player": "Daniel Phillips",
+          "team": ""
+        },
+        {
+          "minute": 50,
+          "type": "Goal",
+          "player": "Jacob Brown",
+          "team": ""
+        },
+        {
+          "minute": 62,
+          "type": "Yellow Card",
+          "player": "Lewis Freestone",
+          "team": ""
+        },
+        {
+          "minute": 69,
+          "type": "Goal",
+          "player": "Jacob Brown",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880700",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1341,7 +1999,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png"
       },
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "halfTime": {
@@ -1355,16 +2013,29 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 31,
+          "type": "Own Goal",
+          "player": "Kane Vincent-Young",
+          "team": ""
+        },
+        {
+          "minute": 46,
+          "type": "Goal",
+          "player": "Charlie Lakin",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880699",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1376,8 +2047,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -1390,16 +2061,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 8,
+          "type": "Goal",
+          "player": "Aaron Pressley",
+          "team": ""
+        },
+        {
+          "minute": 24,
+          "type": "Goal",
+          "player": "Tai Sodje",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Yellow Card",
+          "player": "Clinton Mola",
+          "team": ""
+        },
+        {
+          "minute": 46,
+          "type": "Goal",
+          "player": "Joe Quigley",
+          "team": ""
+        },
+        {
+          "minute": 55,
+          "type": "Yellow Card",
+          "player": "Tom James",
+          "team": ""
+        },
+        {
+          "minute": 62,
+          "type": "Yellow Card",
+          "player": null,
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880698",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1411,8 +2119,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1425,16 +2133,35 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 18,
+          "type": "Goal",
+          "player": "Oliver Lynch",
+          "team": ""
+        },
+        {
+          "minute": 57,
+          "type": "Goal",
+          "player": "Jake Evans",
+          "team": ""
+        },
+        {
+          "minute": 59,
+          "type": "Yellow Card",
+          "player": "Cameron Humphreys",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880697",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1446,7 +2173,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png"
       },
       "score": {
-        "home": 0,
+        "home": 3,
         "away": 0
       },
       "halfTime": {
@@ -1460,16 +2187,53 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 3,
+          "type": "Goal",
+          "player": "Lee Bonis",
+          "team": ""
+        },
+        {
+          "minute": 22,
+          "type": "Goal",
+          "player": "Lee Bonis",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Yellow Card",
+          "player": "Elliott List",
+          "team": ""
+        },
+        {
+          "minute": 39,
+          "type": "Goal",
+          "player": "Lee Bonis",
+          "team": ""
+        },
+        {
+          "minute": 57,
+          "type": "Yellow Card",
+          "player": "Junior Eccleston",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Yellow Card",
+          "player": "Kiano Dyer",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880696",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1481,8 +2245,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -1495,16 +2259,47 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 2,
+          "type": "Goal",
+          "player": "Ronan Hale",
+          "team": ""
+        },
+        {
+          "minute": 18,
+          "type": "Goal",
+          "player": "Charlie Barker",
+          "team": ""
+        },
+        {
+          "minute": 31,
+          "type": "Yellow Card",
+          "player": "Oluwalopemiwa Aderoju",
+          "team": ""
+        },
+        {
+          "minute": 33,
+          "type": "Goal",
+          "player": "Ben Heneghan",
+          "team": ""
+        },
+        {
+          "minute": 70,
+          "type": "Goal",
+          "player": "Ronan Hale",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880695",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1517,7 +2312,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1530,51 +2325,47 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
-    },
-    {
-      "id": "espn:401880694",
-      "date": "2026-12-26T15:00:00.000Z",
-      "day": "2026-12-26",
-      "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Fleetwood Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png"
-      },
-      "away": {
-        "name": "Crewe Alexandra",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
+      "events": [
+        {
+          "minute": 2,
+          "type": "Goal",
+          "player": "Kion Etete",
+          "team": ""
+        },
+        {
+          "minute": 19,
+          "type": "Yellow Card",
+          "player": "Ciaran Brennan",
+          "team": ""
+        },
+        {
+          "minute": 30,
+          "type": "Yellow Card",
+          "player": "James Crole",
+          "team": ""
+        },
+        {
+          "minute": 52,
+          "type": "Yellow Card",
+          "player": "Harrison Biggins",
+          "team": ""
+        },
+        {
+          "minute": 69,
+          "type": "Yellow Card",
+          "player": "Harry Kite",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880693",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1586,8 +2377,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 5,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1600,16 +2391,77 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 4,
+          "type": "Yellow Card",
+          "player": "Thomas Hill",
+          "team": ""
+        },
+        {
+          "minute": 7,
+          "type": "Own Goal",
+          "player": "Gus Scott-Morriss",
+          "team": ""
+        },
+        {
+          "minute": 25,
+          "type": "Yellow Card",
+          "player": "Harry Boyes",
+          "team": ""
+        },
+        {
+          "minute": 32,
+          "type": "Goal",
+          "player": "Gus Scott-Morriss",
+          "team": ""
+        },
+        {
+          "minute": 37,
+          "type": "Yellow Card",
+          "player": "Josh Stones",
+          "team": ""
+        },
+        {
+          "minute": 40,
+          "type": "Goal",
+          "player": "Thomas Hill",
+          "team": ""
+        },
+        {
+          "minute": 44,
+          "type": "Goal",
+          "player": "Jamie Robson",
+          "team": ""
+        },
+        {
+          "minute": 59,
+          "type": "Goal",
+          "player": "Mike Fondop-Talom",
+          "team": ""
+        },
+        {
+          "minute": 62,
+          "type": "Yellow Card",
+          "player": "Hiram Boateng",
+          "team": ""
+        },
+        {
+          "minute": 64,
+          "type": "Goal",
+          "player": "Elliott Nevitt",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880692",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_HALFTIME",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1621,8 +2473,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1635,16 +2487,41 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 28,
+          "type": "Yellow Card",
+          "player": "Jayce Fitzgerald",
+          "team": ""
+        },
+        {
+          "minute": 29,
+          "type": "Goal",
+          "player": "Harvey Gilmour",
+          "team": ""
+        },
+        {
+          "minute": 33,
+          "type": "Goal",
+          "player": "Jili Buyabu",
+          "team": ""
+        },
+        {
+          "minute": 39,
+          "type": "Yellow Card",
+          "player": "Ethan Ebanks-Landell",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880691",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1656,8 +2533,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1670,16 +2547,47 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 6,
+          "type": "Yellow Card",
+          "player": "Will Aimson",
+          "team": ""
+        },
+        {
+          "minute": 14,
+          "type": "Yellow Card",
+          "player": "Géza Dávid Turi",
+          "team": ""
+        },
+        {
+          "minute": 22,
+          "type": "Yellow Card",
+          "player": "Cian Doyle",
+          "team": ""
+        },
+        {
+          "minute": 33,
+          "type": "Goal",
+          "player": "Sonny Finch",
+          "team": ""
+        },
+        {
+          "minute": 35,
+          "type": "Goal",
+          "player": "Macaulay Langstaff",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880690",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1692,7 +2600,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "halfTime": {
         "home": null,
@@ -1705,16 +2613,35 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 15,
+          "type": "Goal",
+          "player": "Ollie Palmer",
+          "team": ""
+        },
+        {
+          "minute": 21,
+          "type": "Yellow Card",
+          "player": null,
+          "team": ""
+        },
+        {
+          "minute": 36,
+          "type": "Yellow Card",
+          "player": "James Ball",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401880689",
       "date": "2026-12-26T15:00:00.000Z",
       "day": "2026-12-26",
       "league": "İngiltere League Two",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -1726,7 +2653,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png"
       },
       "score": {
-        "home": 0,
+        "home": 3,
         "away": 0
       },
       "halfTime": {
@@ -1740,16 +2667,95 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 8,
+          "type": "Goal",
+          "player": "Charlie Whitaker",
+          "team": ""
+        },
+        {
+          "minute": 17,
+          "type": "Yellow Card",
+          "player": "Stefan Mols",
+          "team": ""
+        },
+        {
+          "minute": 36,
+          "type": "Goal",
+          "player": "Charlie Whitaker",
+          "team": ""
+        },
+        {
+          "minute": 39,
+          "type": "Yellow Card",
+          "player": "Jordan Davies",
+          "team": ""
+        },
+        {
+          "minute": 44,
+          "type": "Goal",
+          "player": "Jordan Davies",
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Yellow Card",
+          "player": "Farrend Rawson",
+          "team": ""
+        }
+      ]
+    },
+    {
+      "id": "espn:401880694",
+      "date": "2026-12-26T15:30:00.000Z",
+      "day": "2026-12-26",
+      "league": "İngiltere League Two",
+      "status": "STATUS_HALFTIME",
+      "statusName": "Canlı",
+      "live": true,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Fleetwood Town",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png"
+      },
+      "away": {
+        "name": "Crewe Alexandra",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": [
+        {
+          "minute": 28,
+          "type": "Goal",
+          "player": "Andrew Cannon",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401899478",
       "date": "2026-12-26T16:15:00.000Z",
       "day": "2026-12-26",
       "league": "İtalya Serie B",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_FIRST_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
