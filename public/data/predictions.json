@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
  "scored": 442,
- "pending": 119,
+ "pending": 204,
  "rows": [
   {
    "id": 1570333,
@@ -10144,7 +10144,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10163,7 +10163,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10182,7 +10182,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10201,7 +10201,7 @@
     "d": 0.2743,
     "a": 0.4794
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10220,7 +10220,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10239,7 +10239,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10258,7 +10258,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10277,7 +10277,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10296,7 +10296,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10315,7 +10315,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10334,7 +10334,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10353,7 +10353,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10372,7 +10372,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10391,7 +10391,7 @@
     "d": 0.2654,
     "a": 0.5243
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10410,7 +10410,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10429,7 +10429,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10448,7 +10448,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10467,8 +10467,882 @@
     "d": 0.1933,
     "a": 0.7312
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401892113,
+   "slug": "sydney-fc-vs-macarthur-fc-2026-12-28",
+   "league": "feed-avustralya-a-league",
+   "date": "2026-12-28T08:00:00.000Z",
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885354,
+   "slug": "maritimo-vs-braga-2026-12-28",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-28T18:00:00.000Z",
+   "home": "Maritimo",
+   "away": "Braga",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885355,
+   "slug": "gil-vicente-vs-arouca-2026-12-28",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-28T18:45:00.000Z",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885352,
+   "slug": "fc-porto-vs-c-d-nacional-2026-12-28",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-28T20:45:00.000Z",
+   "home": "FC Porto",
+   "away": "C.D. Nacional",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401892112,
+   "slug": "melbourne-victory-vs-wellington-phoenix-2026-12-29",
+   "league": "feed-avustralya-a-league",
+   "date": "2026-12-29T08:45:00.000Z",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879666,
+   "slug": "wrexham-vs-blackburn-rovers-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T18:00:00.000Z",
+   "home": "Wrexham",
+   "away": "Blackburn Rovers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885357,
+   "slug": "casa-pia-vs-fc-famalicao-2026-12-29",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-29T18:45:00.000Z",
+   "home": "Casa Pia",
+   "away": "FC Famalicao",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879190,
+   "slug": "hull-vs-leeds-2026-12-29",
+   "league": "premier-league",
+   "date": "2026-12-29T19:30:00.000Z",
+   "home": "Hull",
+   "away": "Leeds",
+   "p": {
+    "h": 0.2354,
+    "d": 0.2719,
+    "a": 0.4927
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879186,
+   "slug": "tottenham-vs-brighton-2026-12-29",
+   "league": "premier-league",
+   "date": "2026-12-29T19:30:00.000Z",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "p": {
+    "h": 0.2943,
+    "d": 0.2817,
+    "a": 0.424
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879676,
+   "slug": "bristol-city-vs-stoke-city-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Bristol City",
+   "away": "Stoke City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879675,
+   "slug": "burnley-vs-lincoln-city-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Burnley",
+   "away": "Lincoln City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879674,
+   "slug": "derby-county-vs-sheffield-united-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Derby County",
+   "away": "Sheffield United",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879673,
+   "slug": "middlesbrough-vs-bolton-wanderers-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Middlesbrough",
+   "away": "Bolton Wanderers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879672,
+   "slug": "millwall-vs-portsmouth-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879671,
+   "slug": "norwich-city-vs-charlton-athletic-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Norwich City",
+   "away": "Charlton Athletic",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879669,
+   "slug": "swansea-city-vs-angers-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Swansea City",
+   "away": "Angers",
+   "p": {
+    "h": 0.5193,
+    "d": 0.2666,
+    "a": 0.2142
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879668,
+   "slug": "watford-vs-wolverhampton-wanderers-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Watford",
+   "away": "Wolverhampton Wanderers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879667,
+   "slug": "west-bromwich-albion-vs-preston-north-end-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "West Bromwich Albion",
+   "away": "Preston North End",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880037,
+   "slug": "afc-wimbledon-vs-luton-town-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "AFC Wimbledon",
+   "away": "Luton Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880036,
+   "slug": "barnsley-vs-burton-albion-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Barnsley",
+   "away": "Burton Albion",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880035,
+   "slug": "blackpool-vs-bradford-city-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Blackpool",
+   "away": "Bradford City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880034,
+   "slug": "bromley-vs-oxford-united-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Bromley",
+   "away": "Oxford United",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880033,
+   "slug": "cambridge-united-vs-doncaster-rovers-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Cambridge United",
+   "away": "Doncaster Rovers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880032,
+   "slug": "leyton-orient-vs-leicester-city-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Leyton Orient",
+   "away": "Leicester City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880031,
+   "slug": "plymouth-argyle-vs-milton-keynes-dons-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Plymouth Argyle",
+   "away": "Milton Keynes Dons",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880030,
+   "slug": "sheffield-wednesday-vs-mansfield-town-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Sheffield Wednesday",
+   "away": "Mansfield Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880029,
+   "slug": "stockport-county-vs-huddersfield-town-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Stockport County",
+   "away": "Huddersfield Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880028,
+   "slug": "wigan-athletic-vs-notts-county-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Wigan Athletic",
+   "away": "Notts County",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880027,
+   "slug": "wycombe-wanderers-vs-stevenage-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Wycombe Wanderers",
+   "away": "Stevenage",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880688,
+   "slug": "accrington-stanley-vs-rotherham-united-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Accrington Stanley",
+   "away": "Rotherham United",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880687,
+   "slug": "colchester-united-vs-crawley-town-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Colchester United",
+   "away": "Crawley Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880686,
+   "slug": "crewe-alexandra-vs-tranmere-rovers-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Crewe Alexandra",
+   "away": "Tranmere Rovers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880685,
+   "slug": "gillingham-vs-barnet-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Gillingham",
+   "away": "Barnet",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880684,
+   "slug": "grimsby-town-vs-oldham-athletic-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880683,
+   "slug": "newport-county-vs-shrewsbury-town-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Newport County",
+   "away": "Shrewsbury Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880682,
+   "slug": "northampton-town-vs-cheltenham-town-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Northampton Town",
+   "away": "Cheltenham Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880681,
+   "slug": "port-vale-vs-bristol-rovers-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Port Vale",
+   "away": "Bristol Rovers",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880680,
+   "slug": "rochdale-vs-salford-city-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Rochdale",
+   "away": "Salford City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880679,
+   "slug": "swindon-town-vs-exeter-city-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Swindon Town",
+   "away": "Exeter City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880678,
+   "slug": "walsall-vs-chesterfield-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "Walsall",
+   "away": "Chesterfield",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880677,
+   "slug": "york-city-vs-fleetwood-town-2026-12-29",
+   "league": "feed-ingiltere-league-two",
+   "date": "2026-12-29T19:45:00.000Z",
+   "home": "York City",
+   "away": "Fleetwood Town",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879677,
+   "slug": "birmingham-city-vs-cardiff-city-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T20:00:00.000Z",
+   "home": "Birmingham City",
+   "away": "Cardiff City",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401880026,
+   "slug": "reading-vs-peterborough-united-2026-12-29",
+   "league": "feed-ingiltere-league-one",
+   "date": "2026-12-29T20:00:00.000Z",
+   "home": "Reading",
+   "away": "Peterborough United",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879192,
+   "slug": "everton-vs-manchester-city-2026-12-29",
+   "league": "premier-league",
+   "date": "2026-12-29T20:15:00.000Z",
+   "home": "Everton",
+   "away": "Manchester City",
+   "p": {
+    "h": 0.646,
+    "d": 0.2292,
+    "a": 0.1248
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879670,
+   "slug": "southampton-vs-west-ham-united-2026-12-29",
+   "league": "feed-ingiltere-championship",
+   "date": "2026-12-29T20:15:00.000Z",
+   "home": "Southampton",
+   "away": "West Ham United",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885350,
+   "slug": "benfica-vs-sporting-cp-2026-12-29",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-29T20:45:00.000Z",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
    "hg": null,
    "ag": null,
    "actual": null,
@@ -10486,7 +11360,7 @@
     "d": 0.2637,
     "a": 0.2043
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10505,7 +11379,7 @@
     "d": 0.2729,
     "a": 0.2397
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10524,7 +11398,7 @@
     "d": 0.2105,
     "a": 0.6931
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10543,7 +11417,7 @@
     "d": 0.2655,
     "a": 0.5242
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10562,7 +11436,7 @@
     "d": 0.2817,
     "a": 0.424
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10581,7 +11455,7 @@
     "d": 0.276,
     "a": 0.4689
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10600,7 +11474,7 @@
     "d": 0.2622,
     "a": 0.5384
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10619,7 +11493,7 @@
     "d": 0.2719,
     "a": 0.4927
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10638,7 +11512,7 @@
     "d": 0.2844,
     "a": 0.3322
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10657,7 +11531,748 @@
     "d": 0.2565,
     "a": 0.5604
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557548,
+   "slug": "bournemouth-vs-aston-villa-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Bournemouth",
+   "away": "Aston Villa",
+   "p": {
+    "h": 0.3355,
+    "d": 0.2846,
+    "a": 0.3799
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557553,
+   "slug": "liverpool-vs-coventry-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "p": {
+    "h": 0.7595,
+    "d": 0.1793,
+    "a": 0.0612
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557547,
+   "slug": "arsenal-vs-ipswich-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Arsenal",
+   "away": "Ipswich",
+   "p": {
+    "h": 0.881,
+    "d": 0.101,
+    "a": 0.0179
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557551,
+   "slug": "chelsea-vs-newcastle-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "p": {
+    "h": 0.3692,
+    "d": 0.2848,
+    "a": 0.346
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557554,
+   "slug": "man-city-vs-tottenham-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Man City",
+   "away": "Tottenham",
+   "p": {
+    "h": 0.6791,
+    "d": 0.2163,
+    "a": 0.1046
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557550,
+   "slug": "brighton-vs-man-united-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Brighton",
+   "away": "Man United",
+   "p": {
+    "h": 0.6134,
+    "d": 0.2407,
+    "a": 0.146
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557549,
+   "slug": "brentford-vs-crystal-palace-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "p": {
+    "h": 0.6305,
+    "d": 0.2348,
+    "a": 0.1347
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557552,
+   "slug": "leeds-vs-everton-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Leeds",
+   "away": "Everton",
+   "p": {
+    "h": 0.5636,
+    "d": 0.2557,
+    "a": 0.1807
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557555,
+   "slug": "forest-vs-fulham-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Forest",
+   "away": "Fulham",
+   "p": {
+    "h": 0.4772,
+    "d": 0.2747,
+    "a": 0.2481
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557556,
+   "slug": "sunderland-vs-hull-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Sunderland",
+   "away": "Hull",
+   "p": {
+    "h": 0.4532,
+    "d": 0.2783,
+    "a": 0.2685
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552857,
+   "slug": "lille-vs-strasbourg-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "p": {
+    "h": 0.5502,
+    "d": 0.2592,
+    "a": 0.1906
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552859,
+   "slug": "monaco-vs-nice-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Monaco",
+   "away": "Nice",
+   "p": {
+    "h": 0.5778,
+    "d": 0.2517,
+    "a": 0.1705
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552861,
+   "slug": "toulouse-vs-angers-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Toulouse",
+   "away": "Angers",
+   "p": {
+    "h": 0.6269,
+    "d": 0.2361,
+    "a": 0.137
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552858,
+   "slug": "lorient-vs-auxerre-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "p": {
+    "h": 0.5545,
+    "d": 0.2581,
+    "a": 0.1874
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552855,
+   "slug": "brest-vs-marseille-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Brest",
+   "away": "Marseille",
+   "p": {
+    "h": 0.2817,
+    "d": 0.2802,
+    "a": 0.4382
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552862,
+   "slug": "troyes-vs-rennes-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Troyes",
+   "away": "Rennes",
+   "p": {
+    "h": 0.2166,
+    "d": 0.2672,
+    "a": 0.5162
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552860,
+   "slug": "paris-fc-vs-le-havre-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "p": {
+    "h": 0.6593,
+    "d": 0.2242,
+    "a": 0.1165
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552856,
+   "slug": "le-mans-vs-lyon-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "p": {
+    "h": 0.1942,
+    "d": 0.2604,
+    "a": 0.5454
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570512,
+   "slug": "villarreal-vs-sevilla-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "p": {
+    "h": 0.5199,
+    "d": 0.2664,
+    "a": 0.2137
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570507,
+   "slug": "malaga-vs-elche-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Malaga",
+   "away": "Elche",
+   "p": {
+    "h": 0.2714,
+    "d": 0.2787,
+    "a": 0.4499
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570504,
+   "slug": "celta-vs-depor-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Celta",
+   "away": "Depor",
+   "p": {
+    "h": 0.4912,
+    "d": 0.2722,
+    "a": 0.2366
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570506,
+   "slug": "levante-vs-valencia-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Levante",
+   "away": "Valencia",
+   "p": {
+    "h": 0.3203,
+    "d": 0.2838,
+    "a": 0.3959
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570505,
+   "slug": "espanyol-vs-barcelona-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "p": {
+    "h": 0.0452,
+    "d": 0.1608,
+    "a": 0.794
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570510,
+   "slug": "real-madrid-vs-getafe-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "p": {
+    "h": 0.8599,
+    "d": 0.1184,
+    "a": 0.0218
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570503,
+   "slug": "betis-vs-alaves-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Betis",
+   "away": "Alaves",
+   "p": {
+    "h": 0.5595,
+    "d": 0.2568,
+    "a": 0.1837
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570511,
+   "slug": "sociedad-vs-osasuna-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Sociedad",
+   "away": "Osasuna",
+   "p": {
+    "h": 0.5222,
+    "d": 0.2659,
+    "a": 0.2119
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570509,
+   "slug": "rayo-vallecano-vs-atletico-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Rayo Vallecano",
+   "away": "Atletico",
+   "p": {
+    "h": 0.1719,
+    "d": 0.2522,
+    "a": 0.5759
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1570508,
+   "slug": "santander-vs-bilbao-2027-01-03",
+   "league": "la-liga",
+   "date": "2027-01-03T16:00:00+00:00",
+   "home": "Santander",
+   "away": "Bilbao",
+   "p": {
+    "h": 0.2724,
+    "d": 0.2789,
+    "a": 0.4488
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550249,
+   "slug": "cagliari-vs-genoa-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "p": {
+    "h": 0.4008,
+    "d": 0.2835,
+    "a": 0.3156
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550256,
+   "slug": "udinese-vs-atalanta-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "p": {
+    "h": 0.2311,
+    "d": 0.2709,
+    "a": 0.4979
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550247,
+   "slug": "roma-vs-frosinone-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Roma",
+   "away": "Frosinone",
+   "p": {
+    "h": 0.6717,
+    "d": 0.2193,
+    "a": 0.109
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550248,
+   "slug": "bologna-vs-juventus-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Bologna",
+   "away": "Juventus",
+   "p": {
+    "h": 0.3668,
+    "d": 0.2849,
+    "a": 0.3484
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550251,
+   "slug": "fiorentina-vs-lazio-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "p": {
+    "h": 0.127,
+    "d": 0.2305,
+    "a": 0.6425
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550255,
+   "slug": "torino-vs-venezia-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Torino",
+   "away": "Venezia",
+   "p": {
+    "h": 0.5528,
+    "d": 0.2586,
+    "a": 0.1887
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550252,
+   "slug": "inter-vs-sassuolo-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "p": {
+    "h": 0.8485,
+    "d": 0.1276,
+    "a": 0.0239
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550254,
+   "slug": "parma-vs-napoli-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Parma",
+   "away": "Napoli",
+   "p": {
+    "h": 0.1921,
+    "d": 0.2598,
+    "a": 0.5481
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550250,
+   "slug": "como-vs-lecce-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Como",
+   "away": "Lecce",
+   "p": {
+    "h": 0.7643,
+    "d": 0.1769,
+    "a": 0.0589
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1550253,
+   "slug": "monza-vs-milan-2027-01-03",
+   "league": "serie-a",
+   "date": "2027-01-03T17:30:00+00:00",
+   "home": "Monza",
+   "away": "Milan",
+   "p": {
+    "h": 0.1825,
+    "d": 0.2563,
+    "a": 0.5612
+   },
+   "lockedOn": "2026-12-27",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552863,
+   "slug": "lens-vs-paris-sg-2027-01-03",
+   "league": "ligue-1",
+   "date": "2027-01-03T19:45:00+00:00",
+   "home": "Lens",
+   "away": "Paris SG",
+   "p": {
+    "h": 0.1333,
+    "d": 0.234,
+    "a": 0.6327
+   },
+   "lockedOn": "2026-12-27",
    "pick": "away",
    "hg": null,
    "ag": null,

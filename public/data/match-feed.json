@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:07:42.923Z",
+  "updatedAt": "2026-12-27T10:41:20.593Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-27",
@@ -12,7 +12,7 @@
       "date": "2026-12-27T09:00:00.000Z",
       "day": "2026-12-27",
       "league": "Avustralya A-League",
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_SECOND_HALF",
       "statusName": "Canlı",
       "live": true,
       "finished": false,
@@ -26,7 +26,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5325.png"
       },
       "score": {
-        "home": 1,
+        "home": 3,
         "away": 0
       },
       "halfTime": {
@@ -45,6 +45,24 @@
           "minute": 22,
           "type": "Goal",
           "player": "Ethan Alagich",
+          "team": ""
+        },
+        {
+          "minute": 54,
+          "type": "Goal",
+          "player": "Harry Crawford",
+          "team": ""
+        },
+        {
+          "minute": 66,
+          "type": "Yellow Card",
+          "player": "Panagiotis Kikianis",
+          "team": ""
+        },
+        {
+          "minute": 76,
+          "type": "Goal",
+          "player": "Jonny Yull",
           "team": ""
         }
       ]
