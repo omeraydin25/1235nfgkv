@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
  "scored": 442,
- "pending": 204,
+ "pending": 213,
  "rows": [
   {
    "id": 1570333,
@@ -10505,7 +10505,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10524,7 +10524,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10543,7 +10543,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10562,7 +10562,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10581,7 +10581,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10600,7 +10600,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10619,7 +10619,7 @@
     "d": 0.2719,
     "a": 0.4927
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10638,7 +10638,7 @@
     "d": 0.2817,
     "a": 0.424
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -10657,7 +10657,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10676,7 +10676,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10695,7 +10695,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10714,7 +10714,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10733,7 +10733,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10752,7 +10752,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10771,7 +10771,7 @@
     "d": 0.2666,
     "a": 0.2142
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10790,7 +10790,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10809,7 +10809,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10828,7 +10828,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10847,7 +10847,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10866,7 +10866,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10885,7 +10885,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10904,7 +10904,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10923,7 +10923,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10942,7 +10942,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10961,7 +10961,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10980,7 +10980,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -10999,7 +10999,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11018,7 +11018,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11037,7 +11037,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11056,7 +11056,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11075,7 +11075,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11094,7 +11094,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11113,7 +11113,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11132,7 +11132,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11151,7 +11151,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11170,7 +11170,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11189,7 +11189,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11208,7 +11208,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11227,7 +11227,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11246,7 +11246,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11265,7 +11265,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11284,7 +11284,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11303,7 +11303,7 @@
     "d": 0.2292,
     "a": 0.1248
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11322,7 +11322,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11341,7 +11341,159 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401892111,
+   "slug": "brisbane-roar-fc-vs-perth-glory-fc-2026-12-30",
+   "league": "feed-avustralya-a-league",
+   "date": "2026-12-30T08:40:00.000Z",
+   "home": "Brisbane Roar FC",
+   "away": "Perth Glory FC",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401879188,
+   "slug": "manchester-united-vs-sunderland-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:30:00.000Z",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "p": {
+    "h": 0.3097,
+    "d": 0.2831,
+    "a": 0.4072
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878296,
+   "slug": "aberdeen-vs-motherwell-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878295,
+   "slug": "dundee-united-vs-celtic-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878294,
+   "slug": "hibernian-vs-st-mirren-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878293,
+   "slug": "kilmarnock-vs-falkirk-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878292,
+   "slug": "angers-vs-dundee-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "Angers",
+   "away": "Dundee",
+   "p": {
+    "h": 0.3137,
+    "d": 0.2834,
+    "a": 0.4029
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401878291,
+   "slug": "st-johnstone-vs-heart-of-midlothian-2026-12-30",
+   "league": "premier-league",
+   "date": "2026-12-30T19:45:00.000Z",
+   "home": "St Johnstone",
+   "away": "Heart of Midlothian",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11360,7 +11512,7 @@
     "d": 0.2637,
     "a": 0.2043
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11379,7 +11531,7 @@
     "d": 0.2729,
     "a": 0.2397
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11398,7 +11550,7 @@
     "d": 0.2105,
     "a": 0.6931
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11417,7 +11569,7 @@
     "d": 0.2655,
     "a": 0.5242
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11436,7 +11588,7 @@
     "d": 0.2817,
     "a": 0.424
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11455,7 +11607,7 @@
     "d": 0.276,
     "a": 0.4689
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11474,7 +11626,7 @@
     "d": 0.2622,
     "a": 0.5384
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11493,7 +11645,7 @@
     "d": 0.2719,
     "a": 0.4927
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11512,7 +11664,7 @@
     "d": 0.2844,
     "a": 0.3322
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11531,8 +11683,27 @@
     "d": 0.2565,
     "a": 0.5604
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885356,
+   "slug": "estoril-vs-alverca-2026-12-30",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2026-12-30T20:15:00.000Z",
+   "home": "Estoril",
+   "away": "Alverca",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2026-12-28",
+   "pick": "home",
    "hg": null,
    "ag": null,
    "actual": null,
@@ -11550,7 +11721,7 @@
     "d": 0.2846,
     "a": 0.3799
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11569,7 +11740,7 @@
     "d": 0.1793,
     "a": 0.0612
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11588,7 +11759,7 @@
     "d": 0.101,
     "a": 0.0179
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11607,7 +11778,7 @@
     "d": 0.2848,
     "a": 0.346
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11626,7 +11797,7 @@
     "d": 0.2163,
     "a": 0.1046
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11645,7 +11816,7 @@
     "d": 0.2407,
     "a": 0.146
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11664,7 +11835,7 @@
     "d": 0.2348,
     "a": 0.1347
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11683,7 +11854,7 @@
     "d": 0.2557,
     "a": 0.1807
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11702,7 +11873,7 @@
     "d": 0.2747,
     "a": 0.2481
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11721,7 +11892,7 @@
     "d": 0.2783,
     "a": 0.2685
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11740,7 +11911,7 @@
     "d": 0.2592,
     "a": 0.1906
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11759,7 +11930,7 @@
     "d": 0.2517,
     "a": 0.1705
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11778,7 +11949,7 @@
     "d": 0.2361,
     "a": 0.137
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11797,7 +11968,7 @@
     "d": 0.2581,
     "a": 0.1874
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11816,7 +11987,7 @@
     "d": 0.2802,
     "a": 0.4382
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11835,7 +12006,7 @@
     "d": 0.2672,
     "a": 0.5162
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11854,7 +12025,7 @@
     "d": 0.2242,
     "a": 0.1165
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11873,7 +12044,7 @@
     "d": 0.2604,
     "a": 0.5454
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11892,7 +12063,7 @@
     "d": 0.2664,
     "a": 0.2137
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11911,7 +12082,7 @@
     "d": 0.2787,
     "a": 0.4499
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11930,7 +12101,7 @@
     "d": 0.2722,
     "a": 0.2366
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -11949,7 +12120,7 @@
     "d": 0.2838,
     "a": 0.3959
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11968,7 +12139,7 @@
     "d": 0.1608,
     "a": 0.794
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -11987,7 +12158,7 @@
     "d": 0.1184,
     "a": 0.0218
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12006,7 +12177,7 @@
     "d": 0.2568,
     "a": 0.1837
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12025,7 +12196,7 @@
     "d": 0.2659,
     "a": 0.2119
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12044,7 +12215,7 @@
     "d": 0.2522,
     "a": 0.5759
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12063,7 +12234,7 @@
     "d": 0.2789,
     "a": 0.4488
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12082,7 +12253,7 @@
     "d": 0.2835,
     "a": 0.3156
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12101,7 +12272,7 @@
     "d": 0.2709,
     "a": 0.4979
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12120,7 +12291,7 @@
     "d": 0.2193,
     "a": 0.109
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12139,7 +12310,7 @@
     "d": 0.2849,
     "a": 0.3484
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12158,7 +12329,7 @@
     "d": 0.2305,
     "a": 0.6425
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12177,7 +12348,7 @@
     "d": 0.2586,
     "a": 0.1887
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12196,7 +12367,7 @@
     "d": 0.1276,
     "a": 0.0239
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12215,7 +12386,7 @@
     "d": 0.2598,
     "a": 0.5481
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12234,7 +12405,7 @@
     "d": 0.1769,
     "a": 0.0589
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12253,7 +12424,7 @@
     "d": 0.2563,
     "a": 0.5612
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12272,7 +12443,7 @@
     "d": 0.234,
     "a": 0.6327
    },
-   "lockedOn": "2026-12-27",
+   "lockedOn": "2026-12-28",
    "pick": "away",
    "hg": null,
    "ag": null,
