@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:18:57.547Z",
+  "updatedAt": "2026-12-28T18:39:44.816Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-28",
@@ -12,9 +12,9 @@
       "date": "2026-12-28T18:00:00.000Z",
       "day": "2026-12-28",
       "league": "Portekiz Primeira Liga",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_FIRST_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
