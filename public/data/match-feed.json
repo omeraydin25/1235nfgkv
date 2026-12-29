@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:04:59.114Z",
+  "updatedAt": "2026-12-29T09:26:39.781Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-29",
@@ -12,9 +12,9 @@
       "date": "2026-12-29T08:45:00.000Z",
       "day": "2026-12-29",
       "league": "Avustralya A-League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_IN_PROGRESS",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -27,7 +27,7 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -40,7 +40,38 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 5,
+          "type": "Goal - Volley",
+          "player": "James McGarry",
+          "team": ""
+        },
+        {
+          "minute": 13,
+          "type": "Penalty - Scored",
+          "player": "Bryce Duke",
+          "team": ""
+        },
+        {
+          "minute": 18,
+          "type": "Red Card",
+          "player": "Kazuki Nagasawa",
+          "team": ""
+        },
+        {
+          "minute": 27,
+          "type": "Yellow Card",
+          "player": "Alex Rufer",
+          "team": ""
+        },
+        {
+          "minute": 37,
+          "type": "Yellow Card",
+          "player": "Bryce Duke",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401879666",
