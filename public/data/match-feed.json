@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:36:58.200Z",
+  "updatedAt": "2026-12-30T11:11:53.521Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-30",
@@ -7,96 +7,6 @@
     "through": "2027-01-01"
   },
   "fixtures": [
-    {
-      "id": "espn:401892111",
-      "date": "2026-12-30T08:40:00.000Z",
-      "day": "2026-12-30",
-      "league": "Avustralya A-League",
-      "status": "STATUS_SECOND_HALF",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Brisbane Roar FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png"
-      },
-      "away": {
-        "name": "Perth Glory FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 4,
-          "type": "Goal",
-          "player": "Giovanni De Abreu",
-          "team": ""
-        },
-        {
-          "minute": 22,
-          "type": "Goal - Header",
-          "player": "Joel King",
-          "team": ""
-        },
-        {
-          "minute": 38,
-          "type": "Yellow Card",
-          "player": "Giovanni De Abreu",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Goal - Free-kick",
-          "player": "William Freney",
-          "team": ""
-        },
-        {
-          "minute": 56,
-          "type": "Goal",
-          "player": "William Freney",
-          "team": ""
-        },
-        {
-          "minute": 65,
-          "type": "Yellow Card",
-          "player": "Henry Hore",
-          "team": ""
-        },
-        {
-          "minute": 76,
-          "type": "Yellow Card",
-          "player": "Noah Maieroni",
-          "team": ""
-        },
-        {
-          "minute": 79,
-          "type": "Yellow Card",
-          "player": "Sabit Ngor",
-          "team": ""
-        },
-        {
-          "minute": 89,
-          "type": "Yellow Card",
-          "player": "Max Court",
-          "team": ""
-        }
-      ]
-    },
     {
       "id": "espn:401878730",
       "date": "2026-12-30T19:30:00.000Z",
