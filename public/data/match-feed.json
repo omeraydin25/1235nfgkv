@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:42:35.085Z",
+  "updatedAt": "2026-12-31T19:00:34.534Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2026-12-31",
@@ -8,83 +8,13 @@
   },
   "fixtures": [
     {
-      "id": "espn:401900844",
-      "date": "2026-12-31T13:10:00.000Z",
-      "day": "2026-12-31",
-      "league": "Suudi Arabistan Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Al Ettifaq",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
-      },
-      "away": {
-        "name": "Al Fayha",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401900842",
-      "date": "2026-12-31T15:10:00.000Z",
-      "day": "2026-12-31",
-      "league": "Suudi Arabistan Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Al Kholood",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
-      },
-      "away": {
-        "name": "Al Hazem",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
       "id": "espn:401900843",
       "date": "2026-12-31T17:00:00.000Z",
       "day": "2026-12-31",
       "league": "Suudi Arabistan Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
+      "status": "STATUS_SECOND_HALF",
+      "statusName": "Canlı",
+      "live": true,
       "finished": false,
       "minute": null,
       "home": {
@@ -96,8 +26,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
       },
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "halfTime": {
         "home": null,
@@ -110,7 +40,44 @@
         "xgHome": 1.42,
         "xgAway": 1.18
       },
-      "events": []
+      "events": [
+        {
+          "minute": 29,
+          "type": "Goal",
+          "player": "Youssef En-Nesyri",
+          "team": ""
+        },
+        {
+          "minute": 43,
+          "type": "Yellow Card",
+          "player": "Abdi Faris",
+          "team": ""
+        },
+        {
+          "minute": 57,
+          "type": "Goal",
+          "player": "Abderrazak Hamdallah",
+          "team": ""
+        },
+        {
+          "minute": 88,
+          "type": "Goal",
+          "player": "Ahmed Sharahili",
+          "team": ""
+        },
+        {
+          "minute": 90,
+          "type": "Goal",
+          "player": "Mohammed Al Aqel",
+          "team": ""
+        },
+        {
+          "minute": 90,
+          "type": "Yellow Card",
+          "player": "George Ilenikhena",
+          "team": ""
+        }
+      ]
     },
     {
       "id": "espn:401892109",
