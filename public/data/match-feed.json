@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:21:24.518Z",
+  "updatedAt": "2027-01-01T11:45:13.222Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2027-01-01",
@@ -7,41 +7,6 @@
     "through": "2027-01-03"
   },
   "fixtures": [
-    {
-      "id": "espn:401892108",
-      "date": "2027-01-01T08:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "Avustralya A-League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Western Sydney Wanderers FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13696.png"
-      },
-      "away": {
-        "name": "Macarthur FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19340.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
     {
       "id": "espn:401879660",
       "date": "2027-01-01T12:30:00.000Z",
