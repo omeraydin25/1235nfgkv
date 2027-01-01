@@ -1,1571 +1,12 @@
 {
-  "updatedAt": "2027-01-01T15:56:26.470Z",
+  "updatedAt": "2027-01-01T21:53:26.897Z",
   "provider": "ESPN scoreboard",
   "dates": {
-    "today": "2027-01-01",
-    "tomorrow": "2027-01-02",
-    "through": "2027-01-03"
+    "today": "2027-01-02",
+    "tomorrow": "2027-01-03",
+    "through": "2027-01-04"
   },
   "fixtures": [
-    {
-      "id": "espn:401879665",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Birmingham City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
-      },
-      "away": {
-        "name": "Portsmouth",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4360594560862989,
-        "draw": 0.2607462338886015,
-        "away": 0.3031943100250996,
-        "xgHome": 1.4422823028537501,
-        "xgAway": 1.1577176971462497
-      },
-      "events": [
-        {
-          "minute": 17,
-          "type": "Penalty - Scored",
-          "player": "Ryan Kavuma-Mcqueen",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Yellow Card",
-          "player": "Zak Swanson",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879664",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Bristol City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
-      },
-      "away": {
-        "name": "West Ham United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.1206159411082957,
-        "draw": 0.20612264556311793,
-        "away": 0.6732614133285864,
-        "xgHome": 0.6692817688150006,
-        "xgAway": 1.9307182311849993
-      },
-      "events": [
-        {
-          "minute": 3,
-          "type": "Goal - Header",
-          "player": "Valentín Castellanos",
-          "team": ""
-        },
-        {
-          "minute": 5,
-          "type": "Yellow Card",
-          "player": "Airidas Golambeckis",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879662",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Derby County",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png"
-      },
-      "away": {
-        "name": "Blackburn Rovers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4898016010513206,
-        "draw": 0.25404801375483593,
-        "away": 0.25615038519384353,
-        "xgHome": 1.5520608368162496,
-        "xgAway": 1.0479391631837502
-      },
-      "events": [
-        {
-          "minute": 7,
-          "type": "Yellow Card",
-          "player": "Jacob Widell Zetterström",
-          "team": ""
-        },
-        {
-          "minute": 18,
-          "type": "Penalty - Scored",
-          "player": "Todd Cantwell",
-          "team": ""
-        },
-        {
-          "minute": 42,
-          "type": "Yellow Card",
-          "player": "Shane Duffy",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879661",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Middlesbrough",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
-      },
-      "away": {
-        "name": "Preston North End",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png"
-      },
-      "score": {
-        "home": 4,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.5804651119290904,
-        "draw": 0.2350642972060287,
-        "away": 0.18447059086488074,
-        "xgHome": 1.7364809265262502,
-        "xgAway": 0.8635190734737496
-      },
-      "events": [
-        {
-          "minute": 16,
-          "type": "Goal",
-          "player": "Aidan Morris",
-          "team": ""
-        },
-        {
-          "minute": 18,
-          "type": "Goal",
-          "player": "Tommy Conway",
-          "team": ""
-        },
-        {
-          "minute": 35,
-          "type": "Goal",
-          "player": "Aidan Morris",
-          "team": ""
-        },
-        {
-          "minute": 38,
-          "type": "Goal - Header",
-          "player": "Amario Cozier-Duberry",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879659",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Norwich City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
-      },
-      "away": {
-        "name": "Lincoln City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.8981761225945134,
-        "draw": 0.08397697352719903,
-        "away": 0.017846903878287565,
-        "xgHome": 2.843897094705,
-        "xgAway": 0.25
-      },
-      "events": [
-        {
-          "minute": 14,
-          "type": "Yellow Card",
-          "player": "Pelle Mattsson",
-          "team": ""
-        },
-        {
-          "minute": 28,
-          "type": "Goal",
-          "player": "Andre Brooks",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879658",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Southampton",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
-      },
-      "away": {
-        "name": "Cardiff City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.6599404872439534,
-        "draw": 0.21086297132246842,
-        "away": 0.1291965414335782,
-        "xgHome": 1.90217070006875,
-        "xgAway": 0.69782929993125
-      },
-      "events": [
-        {
-          "minute": 6,
-          "type": "Yellow Card",
-          "player": "Jack Moylan",
-          "team": ""
-        },
-        {
-          "minute": 17,
-          "type": "Yellow Card",
-          "player": "Alex Robertson",
-          "team": ""
-        },
-        {
-          "minute": 40,
-          "type": "Goal - Free-kick",
-          "player": "Ryan Manning",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401879657",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Swansea City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png"
-      },
-      "away": {
-        "name": "Charlton Athletic",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
-      },
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.542717700323263,
-        "draw": 0.2441040693554603,
-        "away": 0.21317823032127678,
-        "xgHome": 1.6594876403862504,
-        "xgAway": 0.9405123596137495
-      },
-      "events": [
-        {
-          "minute": 8,
-          "type": "Goal - Header",
-          "player": "Zan Vipotnik",
-          "team": ""
-        },
-        {
-          "minute": 25,
-          "type": "Goal",
-          "player": "Tom Iorpenda",
-          "team": ""
-        },
-        {
-          "minute": 42,
-          "type": "Goal - Volley",
-          "player": "Karlan Grant",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Goal",
-          "player": "Eom Ji-Sung",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880562",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Watford",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png"
-      },
-      "away": {
-        "name": "Queens Park Rangers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.30559708776067174,
-        "draw": 0.26098309615030246,
-        "away": 0.4334198160890259,
-        "xgHome": 1.1631528625362502,
-        "xgAway": 1.4368471374637497
-      },
-      "events": [
-        {
-          "minute": 3,
-          "type": "Goal",
-          "player": "Ilias Chair",
-          "team": ""
-        },
-        {
-          "minute": 44,
-          "type": "Yellow Card",
-          "player": "Nicolas Madsen",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880563",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "West Bromwich Albion",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png"
-      },
-      "away": {
-        "name": "Stoke City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4983509658005779,
-        "draw": 0.2526616323266844,
-        "away": 0.24898740187273766,
-        "xgHome": 1.5694252472112498,
-        "xgAway": 1.03057475278875
-      },
-      "events": [
-        {
-          "minute": 27,
-          "type": "Yellow Card",
-          "player": "Justin Devenny",
-          "team": ""
-        },
-        {
-          "minute": 39,
-          "type": "Yellow Card",
-          "player": "Rabby Nzingoula",
-          "team": ""
-        },
-        {
-          "minute": 44,
-          "type": "Yellow Card",
-          "player": "George Campbell",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Yellow Card",
-          "player": "Million Manhoef",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880564",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Wrexham",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png"
-      },
-      "away": {
-        "name": "Bolton Wanderers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.5080541440861492,
-        "draw": 0.250984262122566,
-        "away": 0.24096159379128465,
-        "xgHome": 1.5891199798574995,
-        "xgAway": 1.0108800201425003
-      },
-      "events": [
-        {
-          "minute": 15,
-          "type": "Goal",
-          "player": "Ruben Rodrigues",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880025",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "AFC Wimbledon",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png"
-      },
-      "away": {
-        "name": "Peterborough United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 19,
-          "type": "Yellow Card",
-          "player": "Harley Mills",
-          "team": ""
-        },
-        {
-          "minute": 29,
-          "type": "Goal",
-          "player": "Ethan Williams",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880024",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Barnsley",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
-      },
-      "away": {
-        "name": "Notts County",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 11,
-          "type": "Goal",
-          "player": "Luka Smyth",
-          "team": ""
-        },
-        {
-          "minute": 15,
-          "type": "Yellow Card",
-          "player": "James Gibbons",
-          "team": ""
-        },
-        {
-          "minute": 40,
-          "type": "Yellow Card",
-          "player": "Jubril Adesope Okedina",
-          "team": ""
-        },
-        {
-          "minute": 41,
-          "type": "Goal",
-          "player": "Reyes Cleary",
-          "team": ""
-        },
-        {
-          "minute": 43,
-          "type": "Yellow Card",
-          "player": "Luka Smyth",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Yellow Card",
-          "player": "Isaac Smith",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880023",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_FIRST_HALF",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Blackpool",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png"
-      },
-      "away": {
-        "name": "Doncaster Rovers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png"
-      },
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 18,
-          "type": "Yellow Card",
-          "player": "Jordan Brown",
-          "team": ""
-        },
-        {
-          "minute": 25,
-          "type": "Goal",
-          "player": "Jerry Yates",
-          "team": ""
-        },
-        {
-          "minute": 27,
-          "type": "Yellow Card",
-          "player": "Jack Senior",
-          "team": ""
-        },
-        {
-          "minute": 37,
-          "type": "Goal",
-          "player": "Neill Byrne",
-          "team": ""
-        },
-        {
-          "minute": 43,
-          "type": "Own Goal",
-          "player": "James Collins",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880022",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Bromley",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png"
-      },
-      "away": {
-        "name": "Stevenage",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 8,
-          "type": "Goal",
-          "player": "Kaelan Casey",
-          "team": ""
-        },
-        {
-          "minute": 11,
-          "type": "Yellow Card",
-          "player": "Carl Piergianni",
-          "team": ""
-        },
-        {
-          "minute": 14,
-          "type": "Yellow Card",
-          "player": "Ethon Archer",
-          "team": ""
-        },
-        {
-          "minute": 26,
-          "type": "Yellow Card",
-          "player": "Markus Ifill",
-          "team": ""
-        },
-        {
-          "minute": 36,
-          "type": "Yellow Card",
-          "player": null,
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Goal",
-          "player": "Lewis Freestone",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Yellow Card",
-          "player": null,
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880020",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Leyton Orient",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png"
-      },
-      "away": {
-        "name": "Oxford United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 8,
-          "type": "Yellow Card",
-          "player": "Idris El Mizouni",
-          "team": ""
-        },
-        {
-          "minute": 28,
-          "type": "Yellow Card",
-          "player": "Ciaron Brown",
-          "team": ""
-        },
-        {
-          "minute": 40,
-          "type": "Yellow Card",
-          "player": "Fin Stevens",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880018",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Reading",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png"
-      },
-      "away": {
-        "name": "Milton Keynes Dons",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401880017",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Sheffield Wednesday",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png"
-      },
-      "away": {
-        "name": "Huddersfield Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401880015",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Wigan Athletic",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png"
-      },
-      "away": {
-        "name": "Bradford City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 30,
-          "type": "Yellow Card",
-          "player": "Christian Saydee",
-          "team": ""
-        },
-        {
-          "minute": 39,
-          "type": "Goal",
-          "player": "Christian Saydee",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880014",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League One",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Wycombe Wanderers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png"
-      },
-      "away": {
-        "name": "Leicester City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 26,
-          "type": "Goal",
-          "player": "Emil Riis Jakobsen",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880676",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Accrington Stanley",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png"
-      },
-      "away": {
-        "name": "Shrewsbury Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401880674",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Crewe Alexandra",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png"
-      },
-      "away": {
-        "name": "Oldham Athletic",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 31,
-          "type": "Goal",
-          "player": "Mike Fondop-Talom",
-          "team": ""
-        },
-        {
-          "minute": 33,
-          "type": "Yellow Card",
-          "player": "Luke Offord",
-          "team": ""
-        },
-        {
-          "minute": 38,
-          "type": "Yellow Card",
-          "player": "Calum Agius",
-          "team": ""
-        },
-        {
-          "minute": 39,
-          "type": "Penalty - Scored",
-          "player": "Calum Kavanagh",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880672",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Grimsby Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png"
-      },
-      "away": {
-        "name": "Tranmere Rovers",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 13,
-          "type": "Goal",
-          "player": "Bobby Faulkner",
-          "team": ""
-        },
-        {
-          "minute": 19,
-          "type": "Yellow Card",
-          "player": "Tom Conlon",
-          "team": ""
-        },
-        {
-          "minute": 32,
-          "type": "Goal",
-          "player": "Charlie Whitaker",
-          "team": ""
-        },
-        {
-          "minute": 36,
-          "type": "Yellow Card",
-          "player": "Jacob Slater",
-          "team": ""
-        },
-        {
-          "minute": 38,
-          "type": "Yellow Card",
-          "player": "Jordan Davies",
-          "team": ""
-        },
-        {
-          "minute": 40,
-          "type": "Goal",
-          "player": "Iwan Morgan",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880671",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Newport County",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png"
-      },
-      "away": {
-        "name": "Barnet",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 17,
-          "type": "Yellow Card",
-          "player": "Matty Jacob",
-          "team": ""
-        },
-        {
-          "minute": 28,
-          "type": "Yellow Card",
-          "player": "Lee Jenkins",
-          "team": ""
-        },
-        {
-          "minute": 43,
-          "type": "Goal",
-          "player": "Matthew Dibley-Dias",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880669",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Port Vale",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png"
-      },
-      "away": {
-        "name": "Fleetwood Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 11,
-          "type": "Goal",
-          "player": "Ronan Coughlan",
-          "team": ""
-        },
-        {
-          "minute": 35,
-          "type": "Yellow Card",
-          "player": "Jasper Moon",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880668",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Rochdale",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png"
-      },
-      "away": {
-        "name": "Chesterfield",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 21,
-          "type": "Yellow Card",
-          "player": "Ryan Stirk",
-          "team": ""
-        },
-        {
-          "minute": 35,
-          "type": "Own Goal",
-          "player": "Kaiden Wilson",
-          "team": ""
-        },
-        {
-          "minute": 44,
-          "type": "Goal",
-          "player": "Lee Bonis",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880666",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Walsall",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png"
-      },
-      "away": {
-        "name": "Cheltenham Town",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 8,
-          "type": "Goal",
-          "player": "Jake Evans",
-          "team": ""
-        },
-        {
-          "minute": 38,
-          "type": "Yellow Card",
-          "player": "Andrew Dallas",
-          "team": ""
-        },
-        {
-          "minute": 45,
-          "type": "Goal",
-          "player": "Charlie Mccann",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401880665",
-      "date": "2027-01-01T15:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere League Two",
-      "status": "STATUS_HALFTIME",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "York City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png"
-      },
-      "away": {
-        "name": "Salford City",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 2,
-          "type": "Goal",
-          "player": "Harry Boyes",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401900840",
-      "date": "2027-01-01T16:30:00.000Z",
-      "day": "2027-01-01",
-      "league": "Suudi Arabistan Pro League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Al Nassr",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
-      },
-      "away": {
-        "name": "Al Hilal",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401879663",
-      "date": "2027-01-01T17:30:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Championship",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Burnley",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png"
-      },
-      "away": {
-        "name": "Sheffield United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.5940114554049799,
-        "draw": 0.23143278633104386,
-        "away": 0.17455575826397626,
-        "xgHome": 1.7642991485424995,
-        "xgAway": 0.8357008514575004
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401879182",
-      "date": "2027-01-01T20:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "İngiltere Premier Lig",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Leeds United",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-      },
-      "away": {
-        "name": "Everton",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4169233427514085,
-        "draw": 0.2622610702981632,
-        "away": 0.3208155869504283,
-        "xgHome": 1.40275,
-        "xgAway": 1.19725
-      },
-      "events": []
-    },
-    {
-      "id": "espn:401892107",
-      "date": "2027-01-02T04:00:00.000Z",
-      "day": "2027-01-02",
-      "league": "Avustralya A-League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Wellington Phoenix",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png"
-      },
-      "away": {
-        "name": "Newcastle Jets",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.1414892135418019,
-        "draw": 0.2171436577908846,
-        "away": 0.6413671286673135,
-        "xgHome": 0.7371875,
-        "xgAway": 1.8628125
-      },
-      "events": []
-    },
     {
       "id": "espn:401892106",
       "date": "2027-01-02T08:40:00.000Z",
@@ -4118,6 +2559,251 @@
         "away": 0.23466888072575368,
         "xgHome": 1.60474858091375,
         "xgAway": 0.9952514190862498
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883299",
+      "date": "2027-01-04T18:00:00.000Z",
+      "day": "2027-01-04",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Leganés",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17534.png"
+      },
+      "away": {
+        "name": "RC Celta Fortuna",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.2911309519976181,
+        "draw": 0.2594081695452157,
+        "away": 0.4494608784571662,
+        "xgHome": 1.1302,
+        "xgAway": 1.4697999999999998
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876664",
+      "date": "2027-01-04T19:45:00.000Z",
+      "day": "2027-01-04",
+      "league": "Fransa Ligue 2",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Annecy",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png"
+      },
+      "away": {
+        "name": "Saint-Étienne",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/178.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3677127527787526,
+        "draw": 0.26391874140384824,
+        "away": 0.3683685058173992,
+        "xgHome": 1.2993001861725002,
+        "xgAway": 1.3006998138274997
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876659",
+      "date": "2027-01-04T19:45:00.000Z",
+      "day": "2027-01-04",
+      "league": "Fransa Ligue 2",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Metz",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/177.png"
+      },
+      "away": {
+        "name": "AS Nancy Lorraine",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6088411961575318,
+        "draw": 0.22722430884963724,
+        "away": 0.16393449499283091,
+        "xgHome": 1.7949130554037498,
+        "xgAway": 0.80508694459625
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876657",
+      "date": "2027-01-04T19:45:00.000Z",
+      "day": "2027-01-04",
+      "league": "Fransa Ligue 2",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Stade de Reims",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3243.png"
+      },
+      "away": {
+        "name": "Stade Laval",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3266.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6463617641298405,
+        "draw": 0.2154922306833161,
+        "away": 0.13814600518684342,
+        "xgHome": 1.87334945676375,
+        "xgAway": 0.7266505432362499
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882756",
+      "date": "2027-01-04T20:00:00.000Z",
+      "day": "2027-01-04",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Real Betis",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      },
+      "away": {
+        "name": "Alavés",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.583297655783618,
+        "draw": 0.23432178027619885,
+        "away": 0.18238056394018315,
+        "xgHome": 1.7422874999999998,
+        "xgAway": 0.8577125000000002
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883076",
+      "date": "2027-01-04T20:00:00.000Z",
+      "day": "2027-01-04",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Eldense",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png"
+      },
+      "away": {
+        "name": "Ceuta",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.17286122728588163,
+        "draw": 0.23078394517700895,
+        "away": 0.5963548275371094,
+        "xgHome": 0.8308752288737496,
+        "xgAway": 1.76912477112625
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885400",
+      "date": "2027-01-04T20:15:00.000Z",
+      "day": "2027-01-04",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Estoril",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+      },
+      "away": {
+        "name": "Maritimo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5581090529338263,
+        "draw": 0.24061099244212922,
+        "away": 0.20127995462404444,
+        "xgHome": 1.6908083648474999,
+        "xgAway": 0.9091916351525
       },
       "events": []
     }
