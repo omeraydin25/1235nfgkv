@@ -1,119 +1,12 @@
 {
-  "updatedAt": "2026-12-31T19:00:34.534Z",
+  "updatedAt": "2027-01-01T00:25:21.290Z",
   "provider": "ESPN scoreboard",
   "dates": {
-    "today": "2026-12-31",
-    "tomorrow": "2027-01-01",
-    "through": "2027-01-02"
+    "today": "2027-01-01",
+    "tomorrow": "2027-01-02",
+    "through": "2027-01-03"
   },
   "fixtures": [
-    {
-      "id": "espn:401900843",
-      "date": "2026-12-31T17:00:00.000Z",
-      "day": "2026-12-31",
-      "league": "Suudi Arabistan Pro League",
-      "status": "STATUS_SECOND_HALF",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Al Ittihad",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
-      },
-      "away": {
-        "name": "Al Taawoun",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
-      },
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 29,
-          "type": "Goal",
-          "player": "Youssef En-Nesyri",
-          "team": ""
-        },
-        {
-          "minute": 43,
-          "type": "Yellow Card",
-          "player": "Abdi Faris",
-          "team": ""
-        },
-        {
-          "minute": 57,
-          "type": "Goal",
-          "player": "Abderrazak Hamdallah",
-          "team": ""
-        },
-        {
-          "minute": 88,
-          "type": "Goal",
-          "player": "Ahmed Sharahili",
-          "team": ""
-        },
-        {
-          "minute": 90,
-          "type": "Goal",
-          "player": "Mohammed Al Aqel",
-          "team": ""
-        },
-        {
-          "minute": 90,
-          "type": "Yellow Card",
-          "player": "George Ilenikhena",
-          "team": ""
-        }
-      ]
-    },
-    {
-      "id": "espn:401892109",
-      "date": "2027-01-01T04:00:00.000Z",
-      "day": "2027-01-01",
-      "league": "Avustralya A-League",
-      "status": "STATUS_SCHEDULED",
-      "statusName": "Scheduled",
-      "live": false,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Auckland FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22344.png"
-      },
-      "away": {
-        "name": "Adelaide United FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5321.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": []
-    },
     {
       "id": "espn:401892108",
       "date": "2027-01-01T08:00:00.000Z",
@@ -2981,6 +2874,986 @@
         "away": 0.024875186046560412,
         "xgHome": 2.4692862091037497,
         "xgAway": 0.25
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401892105",
+      "date": "2027-01-03T06:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "Avustralya A-League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Melbourne Victory",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5328.png"
+      },
+      "away": {
+        "name": "Perth Glory FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5322.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874793",
+      "date": "2027-01-03T11:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Internazionale",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+      },
+      "away": {
+        "name": "Sassuolo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.7851198414275669,
+        "draw": 0.15829429007028237,
+        "away": 0.056585868502150784,
+        "xgHome": 2.1864749999999997,
+        "xgAway": 0.41352500000000025
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401925377",
+      "date": "2027-01-03T11:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "Hindistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "East Bengal FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8897.png"
+      },
+      "away": {
+        "name": "Odisha FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878286",
+      "date": "2027-01-03T12:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Rangers",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png"
+      },
+      "away": {
+        "name": "Celtic",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3461904291834841,
+        "draw": 0.26357100338059386,
+        "away": 0.39023856743592206,
+        "xgHome": 1.2529745025787502,
+        "xgAway": 1.3470254974212497
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882747",
+      "date": "2027-01-03T13:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Villarreal",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      },
+      "away": {
+        "name": "Sevilla",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6129962087500969,
+        "draw": 0.22600160368651634,
+        "away": 0.1610021875633868,
+        "xgHome": 1.8035249999999996,
+        "xgAway": 0.7964750000000003
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883078",
+      "date": "2027-01-03T13:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Córdoba",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8447.png"
+      },
+      "away": {
+        "name": "FC Andorra",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879183",
+      "date": "2027-01-03T14:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Chelsea",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "away": {
+        "name": "Newcastle United",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4163690037215255,
+        "draw": 0.2622978940136988,
+        "away": 0.3213331022647757,
+        "xgHome": 1.4015999999999997,
+        "xgAway": 1.1984000000000001
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874830",
+      "date": "2027-01-03T14:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Como",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+      },
+      "away": {
+        "name": "Lecce",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6922745684938857,
+        "draw": 0.19901316577056133,
+        "away": 0.10871226573555291,
+        "xgHome": 1.972,
+        "xgAway": 0.628
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401874770",
+      "date": "2027-01-03T14:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Udinese",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
+      },
+      "away": {
+        "name": "Atalanta",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.27038744559424155,
+        "draw": 0.25650497272125933,
+        "away": 0.47310758168449907,
+        "xgHome": 1.0819000000000003,
+        "xgAway": 1.5180999999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876366",
+      "date": "2027-01-03T14:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "Fransa Ligue 1",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Le Mans",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
+      },
+      "away": {
+        "name": "Lyon",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.13993376087714227,
+        "draw": 0.21638044312642193,
+        "away": 0.6436857959964358,
+        "xgHome": 0.7323000000000005,
+        "xgAway": 1.8676999999999992
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401925376",
+      "date": "2027-01-03T14:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "Hindistan Super League",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bengaluru FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png"
+      },
+      "away": {
+        "name": "Kerala Blasters FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17997.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401878285",
+      "date": "2027-01-03T14:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İskoçya Premiership",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "St Mirren",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
+      },
+      "away": {
+        "name": "Aberdeen",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.40464478408785,
+        "draw": 0.2629819973499268,
+        "away": 0.33237321856222324,
+        "xgHome": 1.3772059478912502,
+        "xgAway": 1.2227940521087497
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882749",
+      "date": "2027-01-03T15:15:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Real Madrid",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "away": {
+        "name": "Getafe",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.7759491081191684,
+        "draw": 0.16277763133185988,
+        "away": 0.06127326054897171,
+        "xgHome": 2.1640500000000005,
+        "xgAway": 0.4359499999999995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883079",
+      "date": "2027-01-03T15:15:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Cádiz",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png"
+      },
+      "away": {
+        "name": "Albacete",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885353",
+      "date": "2027-01-03T15:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Moreirense",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png"
+      },
+      "away": {
+        "name": "Académico de Viseu",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.2662580670802549,
+        "draw": 0.2558323935793309,
+        "away": 0.4779095393404142,
+        "xgHome": 1.07212219239,
+        "xgAway": 1.52787780761
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876365",
+      "date": "2027-01-03T16:15:00.000Z",
+      "day": "2027-01-03",
+      "league": "Fransa Ligue 1",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Lille",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+      },
+      "away": {
+        "name": "Strasbourg",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4713836078238323,
+        "draw": 0.2567396623462733,
+        "away": 0.2718767298298944,
+        "xgHome": 1.5145875000000002,
+        "xgAway": 1.0854124999999997
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876362",
+      "date": "2027-01-03T16:15:00.000Z",
+      "day": "2027-01-03",
+      "league": "Fransa Ligue 1",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Paris FC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
+      },
+      "away": {
+        "name": "Le Havre AC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4944235029009087,
+        "draw": 0.2533092126167726,
+        "away": 0.25226728448231883,
+        "xgHome": 1.56145,
+        "xgAway": 1.0385499999999999
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401879180",
+      "date": "2027-01-03T16:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İngiltere Premier Lig",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Manchester City",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "away": {
+        "name": "Tottenham Hotspur",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.694373648915962,
+        "draw": 0.19820335028351965,
+        "away": 0.10742300080051836,
+        "xgHome": 1.9766000000000004,
+        "xgAway": 0.6233999999999996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401875020",
+      "date": "2027-01-03T17:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Parma",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
+      },
+      "away": {
+        "name": "Napoli",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.19834777222785416,
+        "draw": 0.2396963469234872,
+        "away": 0.5619558808486587,
+        "xgHome": 0.9013500000000003,
+        "xgAway": 1.6986499999999995
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882752",
+      "date": "2027-01-03T17:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Málaga",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      },
+      "away": {
+        "name": "Elche",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.3505628064605743,
+        "draw": 0.2636970134925131,
+        "away": 0.3857401800469126,
+        "xgHome": 1.2624499999999994,
+        "xgAway": 1.3375500000000005
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882751",
+      "date": "2027-01-03T17:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Racing Santander",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+      },
+      "away": {
+        "name": "Athletic Club",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.2971591992570203,
+        "draw": 0.2601081221014734,
+        "away": 0.4427326786415064,
+        "xgHome": 1.144,
+        "xgAway": 1.456
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883073",
+      "date": "2027-01-03T17:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Las Palmas",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png"
+      },
+      "away": {
+        "name": "Tenerife",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.4252548644121119,
+        "draw": 0.2616594721094312,
+        "away": 0.31308566347845695,
+        "xgHome": 1.42,
+        "xgAway": 1.18
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883071",
+      "date": "2027-01-03T17:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Real Oviedo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png"
+      },
+      "away": {
+        "name": "Castellón",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5007542177171073,
+        "draw": 0.25225644033014943,
+        "away": 0.24698934195274327,
+        "xgHome": 1.5743041839662502,
+        "xgAway": 1.0256958160337497
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401875000",
+      "date": "2027-01-03T19:45:00.000Z",
+      "day": "2027-01-03",
+      "league": "İtalya Serie A",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Bologna",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "away": {
+        "name": "Juventus",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.32922987871846293,
+        "draw": 0.26280680995428146,
+        "away": 0.4079633113272557,
+        "xgHome": 1.215875,
+        "xgAway": 1.3841249999999998
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401876359",
+      "date": "2027-01-03T19:45:00.000Z",
+      "day": "2027-01-03",
+      "league": "Fransa Ligue 1",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Lens",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+      },
+      "away": {
+        "name": "Paris Saint-Germain",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.17692511461872965,
+        "draw": 0.2323260201896015,
+        "away": 0.5907488651916688,
+        "xgHome": 0.8424124999999998,
+        "xgAway": 1.7575875
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401882755",
+      "date": "2027-01-03T20:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya La Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Celta Vigo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+      },
+      "away": {
+        "name": "Deportivo",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.6420197743672216,
+        "draw": 0.21692943323213354,
+        "away": 0.14105079240064478,
+        "xgHome": 1.8641874999999999,
+        "xgAway": 0.7358125
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401883072",
+      "date": "2027-01-03T20:00:00.000Z",
+      "day": "2027-01-03",
+      "league": "İspanya Segunda División",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Mallorca",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png"
+      },
+      "away": {
+        "name": "Sporting Gijón",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.13207734308513813,
+        "draw": 0.2123870900772688,
+        "away": 0.6555355668375931,
+        "xgHome": 0.7072081146375001,
+        "xgAway": 1.8927918853624996
+      },
+      "events": []
+    },
+    {
+      "id": "espn:401885349",
+      "date": "2027-01-03T20:30:00.000Z",
+      "day": "2027-01-03",
+      "league": "Portekiz Primeira Liga",
+      "status": "STATUS_SCHEDULED",
+      "statusName": "Scheduled",
+      "live": false,
+      "finished": false,
+      "minute": null,
+      "home": {
+        "name": "Vitória de Guimaraes",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
+      },
+      "away": {
+        "name": "Rio Ave",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "home": 0.5157563068472893,
+        "draw": 0.24957481242695706,
+        "away": 0.23466888072575368,
+        "xgHome": 1.60474858091375,
+        "xgAway": 0.9952514190862498
       },
       "events": []
     }
