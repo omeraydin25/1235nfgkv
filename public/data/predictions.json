@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
  "scored": 462,
- "pending": 309,
+ "pending": 325,
  "rows": [
   {
    "id": 1570333,
@@ -12538,7 +12538,7 @@
     "d": 0.2835,
     "a": 0.3156
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12557,7 +12557,7 @@
     "d": 0.152,
     "a": 0.0386
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12576,7 +12576,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12595,7 +12595,7 @@
     "d": 0.2522,
     "a": 0.5759
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12614,7 +12614,7 @@
     "d": 0.2849,
     "a": 0.3682
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12633,7 +12633,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12652,7 +12652,7 @@
     "d": 0.2305,
     "a": 0.6425
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12671,7 +12671,7 @@
     "d": 0.2586,
     "a": 0.1887
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12690,7 +12690,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12709,7 +12709,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12728,7 +12728,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12747,7 +12747,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12766,7 +12766,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12785,7 +12785,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12804,7 +12804,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12823,7 +12823,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12842,7 +12842,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12861,7 +12861,7 @@
     "d": 0.2849,
     "a": 0.364
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -12880,7 +12880,7 @@
     "d": 0.1597,
     "a": 0.0443
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12899,7 +12899,7 @@
     "d": 0.1003,
     "a": 0.0178
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12918,7 +12918,7 @@
     "d": 0.283,
     "a": 0.3081
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12937,7 +12937,7 @@
     "d": 0.2197,
     "a": 0.1095
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12956,7 +12956,7 @@
     "d": 0.2437,
     "a": 0.1522
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12975,7 +12975,7 @@
     "d": 0.2306,
     "a": 0.1271
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -12994,7 +12994,7 @@
     "d": 0.2486,
     "a": 0.1632
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13013,7 +13013,7 @@
     "d": 0.2725,
     "a": 0.2381
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13032,7 +13032,7 @@
     "d": 0.2745,
     "a": 0.2473
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13051,7 +13051,7 @@
     "d": 0.2838,
     "a": 0.3959
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13070,7 +13070,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13089,7 +13089,7 @@
     "d": 0.2592,
     "a": 0.1906
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13108,7 +13108,7 @@
     "d": 0.2517,
     "a": 0.1705
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13127,7 +13127,7 @@
     "d": 0.2361,
     "a": 0.137
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13146,7 +13146,7 @@
     "d": 0.2581,
     "a": 0.1874
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13165,7 +13165,7 @@
     "d": 0.2802,
     "a": 0.4382
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13184,7 +13184,7 @@
     "d": 0.2672,
     "a": 0.5162
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13203,7 +13203,7 @@
     "d": 0.2242,
     "a": 0.1165
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13222,7 +13222,7 @@
     "d": 0.2604,
     "a": 0.5454
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13241,7 +13241,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13260,7 +13260,7 @@
     "d": 0.2193,
     "a": 0.109
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13279,7 +13279,7 @@
     "d": 0.2659,
     "a": 0.2119
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13298,7 +13298,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13317,7 +13317,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13336,7 +13336,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13355,7 +13355,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13374,7 +13374,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13393,7 +13393,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13412,7 +13412,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13431,7 +13431,7 @@
     "d": 0.2563,
     "a": 0.5612
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13450,7 +13450,7 @@
     "d": 0.1608,
     "a": 0.794
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13469,7 +13469,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13488,7 +13488,7 @@
     "d": 0.2831,
     "a": 0.407
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13507,7 +13507,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13526,7 +13526,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13545,7 +13545,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13564,7 +13564,7 @@
     "d": 0.2834,
     "a": 0.4029
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13583,7 +13583,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13602,7 +13602,7 @@
     "d": 0.283,
     "a": 0.3081
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13621,7 +13621,7 @@
     "d": 0.2604,
     "a": 0.5454
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13640,7 +13640,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13659,7 +13659,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13678,7 +13678,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13697,7 +13697,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13716,7 +13716,7 @@
     "d": 0.2664,
     "a": 0.2137
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13735,7 +13735,7 @@
     "d": 0.2787,
     "a": 0.4499
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13754,7 +13754,7 @@
     "d": 0.2722,
     "a": 0.2366
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13773,7 +13773,7 @@
     "d": 0.2838,
     "a": 0.3959
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13792,7 +13792,7 @@
     "d": 0.1608,
     "a": 0.794
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13811,7 +13811,7 @@
     "d": 0.1184,
     "a": 0.0218
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13830,7 +13830,7 @@
     "d": 0.2568,
     "a": 0.1837
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13849,7 +13849,7 @@
     "d": 0.2659,
     "a": 0.2119
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13868,7 +13868,7 @@
     "d": 0.2522,
     "a": 0.5759
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13887,7 +13887,7 @@
     "d": 0.2789,
     "a": 0.4488
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13906,7 +13906,7 @@
     "d": 0.2592,
     "a": 0.1906
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13925,7 +13925,7 @@
     "d": 0.2242,
     "a": 0.1165
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13944,7 +13944,7 @@
     "d": 0.2659,
     "a": 0.5223
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -13963,7 +13963,7 @@
     "d": 0.2822,
     "a": 0.2992
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -13982,7 +13982,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14001,7 +14001,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14020,7 +14020,7 @@
     "d": 0.2835,
     "a": 0.3156
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14039,7 +14039,7 @@
     "d": 0.2709,
     "a": 0.4979
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14058,7 +14058,7 @@
     "d": 0.2193,
     "a": 0.109
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14077,7 +14077,7 @@
     "d": 0.2849,
     "a": 0.3484
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14096,7 +14096,7 @@
     "d": 0.2305,
     "a": 0.6425
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14115,7 +14115,7 @@
     "d": 0.2586,
     "a": 0.1887
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14134,7 +14134,7 @@
     "d": 0.1276,
     "a": 0.0239
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14153,7 +14153,7 @@
     "d": 0.2598,
     "a": 0.5481
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14172,7 +14172,7 @@
     "d": 0.1769,
     "a": 0.0589
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14191,7 +14191,7 @@
     "d": 0.2563,
     "a": 0.5612
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14210,7 +14210,7 @@
     "d": 0.2505,
     "a": 0.1676
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14229,7 +14229,7 @@
     "d": 0.234,
     "a": 0.6327
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14248,7 +14248,7 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14267,7 +14267,140 @@
     "d": 0.2826,
     "a": 0.3034
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401883299,
+   "slug": "leganes-vs-celta-2027-01-04",
+   "league": "feed-ispanya-segunda-division",
+   "date": "2027-01-04T18:00:00.000Z",
+   "home": "Leganés",
+   "away": "Celta",
+   "p": {
+    "h": 0.361,
+    "d": 0.2849,
+    "a": 0.3541
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401876664,
+   "slug": "annecy-vs-saint-etienne-2027-01-04",
+   "league": "feed-fransa-ligue-2",
+   "date": "2027-01-04T19:45:00.000Z",
+   "home": "Annecy",
+   "away": "Saint-Étienne",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401876659,
+   "slug": "metz-vs-as-nancy-lorraine-2027-01-04",
+   "league": "feed-fransa-ligue-2",
+   "date": "2027-01-04T19:45:00.000Z",
+   "home": "Metz",
+   "away": "AS Nancy Lorraine",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401876657,
+   "slug": "stade-de-reims-vs-stade-laval-2027-01-04",
+   "league": "feed-fransa-ligue-2",
+   "date": "2027-01-04T19:45:00.000Z",
+   "home": "Stade de Reims",
+   "away": "Stade Laval",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401882756,
+   "slug": "betis-vs-alaves-2027-01-04",
+   "league": "la-liga",
+   "date": "2027-01-04T20:00:00.000Z",
+   "home": "Betis",
+   "away": "Alaves",
+   "p": {
+    "h": 0.5595,
+    "d": 0.2568,
+    "a": 0.1837
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401883076,
+   "slug": "eldense-vs-ceuta-2027-01-04",
+   "league": "feed-ispanya-segunda-division",
+   "date": "2027-01-04T20:00:00.000Z",
+   "home": "Eldense",
+   "away": "Ceuta",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 401885400,
+   "slug": "estoril-vs-maritimo-2027-01-04",
+   "league": "feed-portekiz-primeira-liga",
+   "date": "2027-01-04T20:15:00.000Z",
+   "home": "Estoril",
+   "away": "Maritimo",
+   "p": {
+    "h": 0.414,
+    "d": 0.2826,
+    "a": 0.3034
+   },
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14286,7 +14419,7 @@
     "d": 0.2845,
     "a": 0.3807
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14305,7 +14438,7 @@
     "d": 0.282,
     "a": 0.2979
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14324,7 +14457,7 @@
     "d": 0.1967,
     "a": 0.0793
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14343,7 +14476,7 @@
     "d": 0.2271,
     "a": 0.1212
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14362,7 +14495,7 @@
     "d": 0.2809,
     "a": 0.2872
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14381,7 +14514,7 @@
     "d": 0.2387,
     "a": 0.1421
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14400,7 +14533,7 @@
     "d": 0.2848,
     "a": 0.3692
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14419,7 +14552,7 @@
     "d": 0.2841,
     "a": 0.3903
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14438,7 +14571,7 @@
     "d": 0.224,
     "a": 0.6599
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14457,7 +14590,7 @@
     "d": 0.2836,
     "a": 0.3161
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14476,7 +14609,7 @@
     "d": 0.2849,
     "a": 0.3463
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14495,7 +14628,7 @@
     "d": 0.2847,
     "a": 0.3768
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14514,7 +14647,7 @@
     "d": 0.2186,
     "a": 0.108
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14533,7 +14666,7 @@
     "d": 0.2748,
     "a": 0.4762
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14552,7 +14685,7 @@
     "d": 0.2671,
     "a": 0.2161
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14571,7 +14704,7 @@
     "d": 0.2755,
     "a": 0.4721
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14590,7 +14723,7 @@
     "d": 0.2837,
     "a": 0.3175
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14609,7 +14742,7 @@
     "d": 0.2824,
     "a": 0.4157
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -14628,7 +14761,7 @@
     "d": 0.2527,
     "a": 0.1729
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -14647,7 +14780,178 @@
     "d": 0.2498,
     "a": 0.5841
    },
-   "lockedOn": "2027-01-01",
+   "lockedOn": "2027-01-02",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575273,
+   "slug": "werder-vs-union-berlin-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Werder",
+   "away": "Union Berlin",
+   "p": {
+    "h": 0.6023,
+    "d": 0.2443,
+    "a": 0.1534
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575270,
+   "slug": "gladbach-vs-bayern-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Gladbach",
+   "away": "Bayern",
+   "p": {
+    "h": 0.0401,
+    "d": 0.1541,
+    "a": 0.8059
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575266,
+   "slug": "dortmund-vs-mainz-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Dortmund",
+   "away": "Mainz",
+   "p": {
+    "h": 0.6661,
+    "d": 0.2215,
+    "a": 0.1123
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575268,
+   "slug": "hoffenheim-vs-elversberg-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Hoffenheim",
+   "away": "Elversberg",
+   "p": {
+    "h": 0.5686,
+    "d": 0.2543,
+    "a": 0.1771
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575269,
+   "slug": "frankfurt-vs-schalke-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Frankfurt",
+   "away": "Schalke",
+   "p": {
+    "h": 0.6232,
+    "d": 0.2373,
+    "a": 0.1394
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575267,
+   "slug": "stuttgart-vs-augsburg-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Stuttgart",
+   "away": "Augsburg",
+   "p": {
+    "h": 0.4842,
+    "d": 0.2735,
+    "a": 0.2423
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575271,
+   "slug": "hamburg-vs-leverkusen-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Hamburg",
+   "away": "Leverkusen",
+   "p": {
+    "h": 0.1536,
+    "d": 0.2443,
+    "a": 0.602
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575274,
+   "slug": "paderborn-vs-rb-leipzig-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Paderborn",
+   "away": "RB Leipzig",
+   "p": {
+    "h": 0.1939,
+    "d": 0.2604,
+    "a": 0.5457
+   },
+   "lockedOn": "2027-01-02",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575272,
+   "slug": "koeln-vs-freiburg-2027-01-09",
+   "league": "bundesliga",
+   "date": "2027-01-09T14:30:00+00:00",
+   "home": "Koeln",
+   "away": "Freiburg",
+   "p": {
+    "h": 0.2236,
+    "d": 0.2691,
+    "a": 0.5073
+   },
+   "lockedOn": "2027-01-02",
    "pick": "away",
    "hg": null,
    "ag": null,

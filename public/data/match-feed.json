@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:24:52.904Z",
+  "updatedAt": "2027-01-02T10:46:01.709Z",
   "provider": "ESPN scoreboard",
   "dates": {
     "today": "2027-01-02",
@@ -7,48 +7,6 @@
     "through": "2027-01-04"
   },
   "fixtures": [
-    {
-      "id": "espn:401892106",
-      "date": "2027-01-02T08:40:00.000Z",
-      "day": "2027-01-02",
-      "league": "Avustralya A-League",
-      "status": "STATUS_FIRST_HALF",
-      "statusName": "Canlı",
-      "live": true,
-      "finished": false,
-      "minute": null,
-      "home": {
-        "name": "Sydney FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5327.png"
-      },
-      "away": {
-        "name": "Brisbane Roar FC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5326.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "halfTime": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "home": 0.4252548644121119,
-        "draw": 0.2616594721094312,
-        "away": 0.31308566347845695,
-        "xgHome": 1.42,
-        "xgAway": 1.18
-      },
-      "events": [
-        {
-          "minute": 9,
-          "type": "Goal",
-          "player": "Max Court",
-          "team": ""
-        }
-      ]
-    },
     {
       "id": "espn:401875057",
       "date": "2027-01-02T11:30:00.000Z",

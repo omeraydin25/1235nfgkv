@@ -781,43 +781,6 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Hull","Leeds",0.2035,0.2634,0.5331,1.02,1.76,https://theopenmodel.com/match/hull-vs-leeds-2026-12-30/
 2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Aston Villa","Liverpool",0.3742,0.2847,0.3411,1.43,1.35,https://theopenmodel.com/match/aston-villa-vs-liverpool-2026-12-30/
 2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Coventry","Brentford",0.1688,0.251,0.5803,0.92,1.86,https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/
-2027-01-01T08:00:00.000Z,feed-avustralya-a-league,"Scheduled","Western Sydney Wanderers FC","Macarthur FC",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/western-sydney-wanderers-fc-vs-macarthur-fc-2027-01-01/
-2027-01-01T12:30:00.000Z,feed-ingiltere-championship,"Scheduled","Millwall","Wolverhampton Wanderers",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/millwall-vs-wolverhampton-wanderers-2027-01-01/
-2027-01-01T12:50:00.000Z,feed-suudi-arabistan-pro-league,"Scheduled","Abha","Al Fateh",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/abha-vs-al-fateh-2027-01-01/
-2027-01-01T14:00:00.000Z,feed-suudi-arabistan-pro-league,"Scheduled","Neom SC","Al Ahli",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/neom-sc-vs-al-ahli-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Birmingham City","Portsmouth",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/birmingham-city-vs-portsmouth-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Bristol City","West Ham United",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/bristol-city-vs-west-ham-united-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Derby County","Blackburn Rovers",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/derby-county-vs-blackburn-rovers-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Middlesbrough","Preston North End",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/middlesbrough-vs-preston-north-end-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Norwich City","Lincoln City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/norwich-city-vs-lincoln-city-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Southampton","Cardiff City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/southampton-vs-cardiff-city-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Swansea City","Charlton Athletic",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/swansea-city-vs-charlton-athletic-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Watford","Angers",0.5193,0.2666,0.2142,1.73,1.05,https://theopenmodel.com/match/watford-vs-angers-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","West Bromwich Albion","Stoke City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/west-bromwich-albion-vs-stoke-city-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-championship,"Scheduled","Wrexham","Bolton Wanderers",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/wrexham-vs-bolton-wanderers-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","AFC Wimbledon","Peterborough United",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/afc-wimbledon-vs-peterborough-united-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Barnsley","Notts County",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/barnsley-vs-notts-county-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Blackpool","Doncaster Rovers",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/blackpool-vs-doncaster-rovers-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Bromley","Stevenage",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/bromley-vs-stevenage-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Leyton Orient","Oxford United",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/leyton-orient-vs-oxford-united-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Reading","Milton Keynes Dons",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/reading-vs-milton-keynes-dons-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Sheffield Wednesday","Huddersfield Town",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/sheffield-wednesday-vs-huddersfield-town-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Wigan Athletic","Bradford City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/wigan-athletic-vs-bradford-city-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-one,"Scheduled","Wycombe Wanderers","Leicester City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/wycombe-wanderers-vs-leicester-city-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Accrington Stanley","Shrewsbury Town",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/accrington-stanley-vs-shrewsbury-town-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Colchester United","Rotherham United",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/colchester-united-vs-rotherham-united-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Crewe Alexandra","Oldham Athletic",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/crewe-alexandra-vs-oldham-athletic-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Grimsby Town","Tranmere Rovers",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/grimsby-town-vs-tranmere-rovers-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Newport County","Barnet",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/newport-county-vs-barnet-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Port Vale","Fleetwood Town",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/port-vale-vs-fleetwood-town-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Rochdale","Chesterfield",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/rochdale-vs-chesterfield-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Swindon Town","Crawley Town",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/swindon-town-vs-crawley-town-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","Walsall","Cheltenham Town",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/walsall-vs-cheltenham-town-2027-01-01/
-2027-01-01T15:00:00.000Z,feed-ingiltere-league-two,"Scheduled","York City","Salford City",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/york-city-vs-salford-city-2027-01-01/
-2027-01-01T16:30:00.000Z,feed-suudi-arabistan-pro-league,"Scheduled","Al Nassr","Al Hilal",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/al-nassr-vs-al-hilal-2027-01-01/
-2027-01-01T17:30:00.000Z,feed-ingiltere-championship,"Scheduled","Burnley","Sheffield United",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/burnley-vs-sheffield-united-2027-01-01/
-2027-01-01T20:00:00.000Z,premier-league,"Scheduled","Leeds","Everton",0.5275,0.2647,0.2078,1.75,1.03,https://theopenmodel.com/match/leeds-vs-everton-2027-01-01/
-2027-01-02T04:00:00.000Z,feed-avustralya-a-league,"Scheduled","Wellington Phoenix","Newcastle",0.1614,0.2479,0.5908,0.9,1.88,https://theopenmodel.com/match/wellington-phoenix-vs-newcastle-2027-01-02/
 2027-01-02T08:40:00.000Z,feed-avustralya-a-league,"Scheduled","Sydney FC","Brisbane Roar FC",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/sydney-fc-vs-brisbane-roar-fc-2027-01-02/
 2027-01-02T11:30:00.000Z,serie-a,"Scheduled","Cagliari","Genoa",0.3865,0.2843,0.3292,1.45,1.33,https://theopenmodel.com/match/cagliari-vs-genoa-2027-01-02/
 2027-01-02T12:30:00.000Z,premier-league,"Scheduled","Brighton","Manchester United",0.7716,0.173,0.0554,2.29,0.5,https://theopenmodel.com/match/brighton-vs-manchester-united-2027-01-02/
@@ -911,6 +874,13 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-01-03T19:45:00+00:00,ligue-1,"Regular Season - 15","Lens","Paris SG",0.1578,0.2462,0.596,0.89,1.89,https://theopenmodel.com/match/lens-vs-paris-sg-2027-01-03/
 2027-01-03T20:00:00.000Z,feed-ispanya-segunda-division,"Scheduled","Mallorca","Sporting Gijón",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/mallorca-vs-sporting-gijon-2027-01-03/
 2027-01-03T20:30:00.000Z,feed-portekiz-primeira-liga,"Scheduled","Vitória de Guimaraes","Rio Ave",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/vitoria-de-guimaraes-vs-rio-ave-2027-01-03/
+2027-01-04T18:00:00.000Z,feed-ispanya-segunda-division,"Scheduled","Leganés","Celta",0.361,0.2849,0.3541,1.4,1.38,https://theopenmodel.com/match/leganes-vs-celta-2027-01-04/
+2027-01-04T19:45:00.000Z,feed-fransa-ligue-2,"Scheduled","Annecy","Saint-Étienne",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/annecy-vs-saint-etienne-2027-01-04/
+2027-01-04T19:45:00.000Z,feed-fransa-ligue-2,"Scheduled","Metz","AS Nancy Lorraine",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/metz-vs-as-nancy-lorraine-2027-01-04/
+2027-01-04T19:45:00.000Z,feed-fransa-ligue-2,"Scheduled","Stade de Reims","Stade Laval",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/stade-de-reims-vs-stade-laval-2027-01-04/
+2027-01-04T20:00:00.000Z,la-liga,"Scheduled","Betis","Alaves",0.5202,0.2663,0.2134,1.73,1.05,https://theopenmodel.com/match/betis-vs-alaves-2027-01-04/
+2027-01-04T20:00:00.000Z,feed-ispanya-segunda-division,"Scheduled","Eldense","Ceuta",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/eldense-vs-ceuta-2027-01-04/
+2027-01-04T20:15:00.000Z,feed-portekiz-primeira-liga,"Scheduled","Estoril","Maritimo",0.414,0.2826,0.3034,1.51,1.27,https://theopenmodel.com/match/estoril-vs-maritimo-2027-01-04/
 2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Lazio","Inter",0.3176,0.2837,0.3988,1.3,1.48,https://theopenmodel.com/match/lazio-vs-inter-2027-01-06/
 2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Sassuolo","Udinese",0.4082,0.283,0.3087,1.5,1.28,https://theopenmodel.com/match/sassuolo-vs-udinese-2027-01-06/
 2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Milan","Fiorentina",0.6667,0.2213,0.112,2.04,0.74,https://theopenmodel.com/match/milan-vs-fiorentina-2027-01-06/
